@@ -1,0 +1,11 @@
+{
+  "checked_at": "2026-12-03T02:51:27.230417+00:00",
+  "results": [
+    {
+      "endpoint": "https://maps.vk.com/osm/tools/overpass/api/status",
+      "http_status": 200,
+      "status_text": "Connected as: [redacted]\nCurrent time: 2026-12-03T02:51:27Z\nAnnounced endpoint: none\nRate limit: 8\n8 slots available now.\nCurrently running queries (pid, space limit, time limit, start time):\n",
+      "retry_after": null
+    }
+  ]
+}

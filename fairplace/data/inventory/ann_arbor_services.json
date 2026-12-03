@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "checked_on": "2026-12-02",
+  "source_name": "Food Gatherers food-assistance directory",
+  "source_url": "https://www.foodgatherers.org/find-food-food-list/",
+  "scope": "Selected Ann Arbor programs; this is not a complete service inventory.",
+  "verification": "Public directory and linked organization websites reviewed; operators not contacted and entrances not field verified.",
+  "services": [
+    {
+      "id": "directory-back-door",
+      "name": "Back Door Food Pantry",
+      "address": "2309 Packard St, Ann Arbor, MI 48104",
+      "aliases": [
+        "Back Door Food Pantry",
+        "St. Clare's Episcopal Church",
+        "Saint Clare's Episcopal Church",
+        "Temple Beth Emeth",
+        "Genesis of Ann Arbor"
+      ],
+      "service_type": "grocery_pickup",
+      "access_group": "public",
+      "eligibility": "Open to all; identification not required according to the directory.",
+      "schedule_note": "Scheduled pantry sessions; check the linked source for current availability.",
+      "organization_url": "https://www.backdoorfoodpantry.org/",
+      "lat": 42.25376041789,
+      "lon": -83.72475316086,
+      "geocoding": {
+        "provider": "US Census address geocoder",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress",
+        "matched_address": "2309 PACKARD RD, ANN ARBOR, MI, 48104",
+        "benchmark": "Public_AR_Current",
+        "method": "Address-range interpolation; entrance not field verified",
+        "checked_at": "2026-12-02T18:00:46.658140+00:00"
+      }
+    },
+    {
+      "id": "directory-st-andrews",
+      "name": "St. Andrews Church Breakfast Program",
+      "address": "306 N Division St, Ann Arbor, MI 48104",
+      "aliases": [
+        "St. Andrews Church",
+        "St. Andrew's Episcopal Church",
+        "Saint Andrew's Episcopal Church",
+        "Breakfast at St. Andrew's"
+      ],
+      "service_type": "prepared_meals",
+      "access_group": "public",
+      "eligibility": "Community breakfast program.",
+      "schedule_note": "Breakfast service; not a grocery-pickup pantry.",
+      "organization_url": "https://breakfastatstandrews.org/",
+      "lat": 42.283223831862,
+      "lon": -83.743625138042,
+      "geocoding": {
+        "provider": "US Census address geocoder",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress",
+        "matched_address": "306 N DIVISION ST, ANN ARBOR, MI, 48104",
+        "benchmark": "Public_AR_Current",
+        "method": "Address-range interpolation; entrance not field verified",
+        "checked_at": "2026-12-02T18:00:47.923971+00:00"
+      }
+    },
+    {
+      "id": "directory-trinity",
+      "name": "Trinity Lutheran Church Food Distribution",
+      "address": "1400 W Stadium Blvd, Ann Arbor, MI 48103",
+      "aliases": [
+        "Trinity Lutheran Church",
+        "Trinity Lutheran Church Food Distribution"
+      ],
+      "service_type": "grocery_pickup",
+      "access_group": "not_specified",
+      "eligibility": "The directory lists distributions without a specific audience restriction; confirm eligibility with the operator.",
+      "schedule_note": "Periodic distributions, not daily availability; confirm the current schedule.",
+      "organization_url": "https://www.trinitya2.org/",
+      "lat": 42.263893670295,
+      "lon": -83.763951578148,
+      "geocoding": {
+        "provider": "US Census address geocoder",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress",
+        "matched_address": "1400 W STADIUM BLVD, ANN ARBOR, MI, 48103",
+        "benchmark": "Public_AR_Current",
+        "method": "Address-range interpolation; entrance not field verified",
+        "checked_at": "2026-12-02T18:00:49.172811+00:00"
+      }
+    },
+    {
+      "id": "directory-bryant",
+      "name": "Bryant Community Center Food Pantry",
+      "address": "3 West Eden Ct, Ann Arbor, MI 48108",
+      "aliases": [
+        "Bryant Community Center",
+        "Bryant Community Centre",
+        "Community Action Network Bryant Community Center"
+      ],
+      "service_type": "grocery_pickup",
+      "access_group": "county_residents",
+      "eligibility": "Available to Washtenaw County residents according to Community Action Network.",
+      "schedule_note": "Scheduled food-market sessions; check current availability.",
+      "organization_url": "https://www.canwashtenaw.org/looking-for-services",
+      "lat": 42.234053712234,
+      "lon": -83.712323472021,
+      "geocoding": {
+        "provider": "US Census address geocoder",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress",
+        "matched_address": "3 W EDEN CT, ANN ARBOR, MI, 48108",
+        "benchmark": "Public_AR_Current",
+        "method": "Address-range interpolation; entrance not field verified",
+        "checked_at": "2026-12-02T18:00:50.398657+00:00"
+      }
+    },
+    {
+      "id": "directory-packard-main",
+      "name": "Packard Health Main Food Pantry",
+      "address": "2650 Carpenter Rd, Ann Arbor, MI 48108",
+      "aliases": [
+        "Packard Health Main",
+        "Packard Health",
+        "Packard Health Main Food Pantry"
+      ],
+      "service_type": "grocery_pickup",
+      "access_group": "public",
+      "eligibility": "Patients and non-patients; an adult household representative shops, with a weekly household visit limit.",
+      "schedule_note": "Clinic pantry sessions; call ahead to confirm availability.",
+      "organization_url": "https://packardhealth.org/services/food-pantry/",
+      "lat": 42.249933672751,
+      "lon": -83.680678639931,
+      "geocoding": {
+        "provider": "US Census address geocoder",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress",
+        "matched_address": "2650 CARPENTER RD, ANN ARBOR, MI, 48108",
+        "benchmark": "Public_AR_Current",
+        "method": "Address-range interpolation; entrance not field verified",
+        "checked_at": "2026-12-02T18:00:51.662841+00:00"
+      }
+    },
+    {
+      "id": "directory-packard-west",
+      "name": "Packard Health West Food Pantry",
+      "address": "1915 Pauline Blvd, Ann Arbor, MI 48103",
+      "aliases": [
+        "Packard Health West",
+        "Packard Health",
+        "Packard Health West Food Pantry"
+      ],
+      "service_type": "grocery_pickup",
+      "access_group": "public",
+      "eligibility": "Patients and non-patients; an adult household representative shops, with a weekly household visit limit.",
+      "schedule_note": "Clinic pantry sessions; call ahead to confirm availability.",
+      "organization_url": "https://packardhealth.org/services/food-pantry/",
+      "lat": 42.2673643,
+      "lon": -83.7720368,
+      "geocoding": {
+        "provider": "OpenStreetMap Nominatim",
+        "source_url": "https://www.openstreetmap.org/way/441981287",
+        "matched_address": "Packard Health West, 1915, Pauline Boulevard, Dicken, Ann Arbor, Washtenaw County, Michigan, 48103, United States",
+        "method": "Mapped address lookup; entrance not field verified",
+        "checked_at": "2026-12-02T18:02:23.910271+00:00"
+      }
+    },
+    {
+      "id": "directory-maize-blue",
+      "name": "University of Michigan Maize & Blue Cupboard",
+      "address": "417 Maynard St, Ann Arbor, MI 48109",
+      "aliases": [
+        "Maize & Blue Cupboard",
+        "Maize and Blue Cupboard",
+        "Betsy Barbour Residence Hall",
+        "Betsy Barbour House"
+      ],
+      "service_type": "grocery_pickup",
+      "access_group": "university_members",
+      "eligibility": "University of Michigan community; appointment and MCard requirements apply.",
+      "schedule_note": "Appointment-based pantry; not assumed available to all residents.",
+      "organization_url": "https://mbc.studentlife.umich.edu/",
+      "lat": 42.277541942926,
+      "lon": -83.741877591136,
+      "geocoding": {
+        "provider": "US Census address geocoder",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress",
+        "matched_address": "417 MAYNARD ST, ANN ARBOR, MI, 48109",
+        "benchmark": "Public_AR_Current",
+        "method": "Address-range interpolation; entrance not field verified",
+        "checked_at": "2026-12-02T18:00:54.190701+00:00"
+      }
+    }
+  ]
+}

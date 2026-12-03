@@ -1,0 +1,192 @@
+{
+  "started_at": "2026-12-03T04:36:37.389663+00:00",
+  "query": "Oxford, United Kingdom",
+  "stages": [
+    {
+      "stage": "population",
+      "message": "Finding WorldPop 2020 population grid",
+      "seconds": 18.474
+    },
+    {
+      "stage": "population",
+      "message": "Loading the country population grid; first use may require a download",
+      "seconds": 19.141
+    },
+    {
+      "stage": "network",
+      "message": "Loading OpenStreetMap roads and potential sites",
+      "seconds": 25.081
+    },
+    {
+      "stage": "network",
+      "message": "Using 0 of 13 road sections from cache; downloading missing sections with 4 worker(s).",
+      "seconds": 25.098
+    },
+    {
+      "stage": "network",
+      "message": "Road data: 1/13 sections ready (0 cached, 1 downloaded; 0 failed).",
+      "seconds": 29.053
+    },
+    {
+      "stage": "network",
+      "message": "Road data: 2/13 sections ready (0 cached, 2 downloaded; 0 failed).",
+      "seconds": 29.485
+    },
+    {
+      "stage": "network",
+      "message": "Road data: 3/13 sections ready (0 cached, 3 downloaded; 0 failed).",
+      "seconds": 29.797
+    },
+    {
+      "stage": "network",
+      "message": "Road data: 4/13 sections ready (0 cached, 4 downloaded; 0 failed).",
+      "seconds": 30.639
+    },
+    {
+      "stage": "network",
+      "message": "Road data: 5/13 sections ready (0 cached, 5 downloaded; 0 failed).",
+      "seconds": 31.357
+    },
+    {
+      "stage": "network",
+      "message": "Road data: 6/13 sections ready (0 cached, 6 downloaded; 0 failed).",
+      "seconds": 31.629
+    },
+    {
+      "stage": "network",
+      "message": "Road data: 7/13 sections ready (0 cached, 7 downloaded; 0 failed).",
+      "seconds": 32.011
+    },
+    {
+      "stage": "network",
+      "message": "Road data: 8/13 sections ready (0 cached, 8 downloaded; 0 failed).",
+      "seconds": 32.887
+    },
+    {
+      "stage": "network",
+      "message": "Road data: 9/13 sections ready (0 cached, 9 downloaded; 0 failed).",
+      "seconds": 33.09
+    },
+    {
+      "stage": "network",
+      "message": "Road data: 10/13 sections ready (0 cached, 10 downloaded; 0 failed).",
+      "seconds": 33.182
+    },
+    {
+      "stage": "network",
+      "message": "Road data: 11/13 sections ready (0 cached, 11 downloaded; 0 failed).",
+      "seconds": 34.116
+    },
+    {
+      "stage": "network",
+      "message": "Road data: 12/13 sections ready (0 cached, 12 downloaded; 0 failed).",
+      "seconds": 34.261
+    },
+    {
+      "stage": "network",
+      "message": "Road data: 13/13 sections ready (0 cached, 13 downloaded; 0 failed).",
+      "seconds": 34.308
+    },
+    {
+      "stage": "routing",
+      "message": "Calculating demand-to-site road-network travel times",
+      "seconds": 34.469
+    }
+  ],
+  "passed": true,
+  "area": {
+    "id": "282641829",
+    "name": "Oxford, Oxfordshire, England, United Kingdom",
+    "lat": 51.7520131,
+    "lon": -1.2578499,
+    "bbox": [
+      51.7109788,
+      -1.3042472,
+      51.7962658,
+      -1.1758134
+    ],
+    "area_km2": 84,
+    "supported": true,
+    "country_code": "gb",
+    "country": "United Kingdom",
+    "population_source": "WorldPop 2020 population grid",
+    "international": true,
+    "road_region": "europe",
+    "road_endpoint": "https://ovp.dresel.systems/api/interpreter",
+    "international_status": "experimental"
+  },
+  "population_model": "worldpop-grid",
+  "population_metadata": {
+    "id": "gbr_pop_2020_CN_1km_R2025A_UA_v1",
+    "url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2020/GBR/v1/1km_ua/constrained/gbr_pop_2020_CN_1km_R2025A_UA_v1.tif",
+    "year": 2020,
+    "country": "GBR",
+    "name": "WorldPop 2020, R2025A v1, constrained UN-adjusted population counts (~1 km)",
+    "license": "CC BY 4.0",
+    "catalog_url": "https://api.stac.worldpop.org/collections/GBR"
+  },
+  "demand_points": 84,
+  "population": 153577.47359323502,
+  "candidate_sites": 16,
+  "existing_sites": 1,
+  "existing_names": [
+    "Oxford City Fridge"
+  ],
+  "road_download": {
+    "complete": true,
+    "tiles_total": 13,
+    "tiles_cached": 0,
+    "tiles_downloaded": 13,
+    "network_requests": 13,
+    "workers": 4,
+    "seconds": 9.214,
+    "provider": "https://ovp.dresel.systems/api/interpreter"
+  },
+  "before": {
+    "mean": 13.291483578426012,
+    "p90": 12.444695643208203,
+    "cvar90": 55.96576182075014,
+    "coverage": 98.10127326871817,
+    "population": 153577.47359323502,
+    "low_vehicle_mean": null,
+    "other_vehicle_mean": null,
+    "unreachable_population": 2916.016544342041
+  },
+  "after": {
+    "mean": 8.490844690028569,
+    "p90": 5.883421863716657,
+    "cvar90": 50.881741906176714,
+    "coverage": 98.10127326871817,
+    "population": 153577.47359323502,
+    "low_vehicle_mean": null,
+    "other_vehicle_mean": null,
+    "unreachable_population": 2916.016544342041
+  },
+  "sources": [
+    {
+      "name": "WorldPop 2020, R2025A v1, constrained UN-adjusted population counts (~1 km)",
+      "url": "https://api.stac.worldpop.org/collections/GBR"
+    },
+    {
+      "name": "WorldPop population grid asset (CC BY 4.0)",
+      "url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2020/GBR/v1/1km_ua/constrained/gbr_pop_2020_CN_1km_R2025A_UA_v1.tif"
+    },
+    {
+      "name": "OpenStreetMap contributors: roads and mapped facilities (ODbL)",
+      "url": "https://www.openstreetmap.org/copyright"
+    }
+  ],
+  "warnings": [
+    "OSM food-assistance listings may be incomplete or stale. All candidate sites need availability verification.",
+    "Road sections and prepared area snapshots use a dated local cache, with expiry randomized between 23 and 24 hours for each new entry.",
+    "WorldPop 2020 modelled population counts (~1 km) are clipped by cell-center inclusion and aggregated to at most 180 demand points. Boundary totals are approximate; 2020 estimates are not current population counts.",
+    "Times are static road-network estimates with assumed speeds, no traffic, transit, operating hours, or capacity constraints.",
+    "International analysis is experimental; road completeness and food-assistance inventories require local validation.",
+    "Comparable household vehicle-access data is unavailable; vehicle-access comparisons are not reported.",
+    "257 mapped candidates were reduced to 16 geographically spread sites. Optimality applies only to this subset.",
+    "Unreachable routes and routes of 240+ minutes receive a 240-minute optimization penalty. See penalized population in the comparison table."
+  ],
+  "site_budget": 3,
+  "wall_seconds": 40.456,
+  "completed_at": "2026-12-03T04:37:17.845210+00:00"
+}

@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head><script src="/static/theme.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="The research behind FairPlace: why community food pickup locations matter, how we compare access and equity, and what the prototype can tell us.">
+  <meta name="theme-color" content="#123f36">
+  <title>Behind FairPlace — Research & purpose</title>
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/styles.css">
+  <link rel="stylesheet" href="/static/blog.css">
+  <script src="/static/navigation.js" defer></script>
+<link rel="stylesheet" href="/static/theme.css">
+</head>
+<body class="blog-page">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header">
+    <a class="brand" href="/" aria-label="FairPlace home"><svg viewBox="0 0 32 36" aria-hidden="true"><path d="M16 2C8 2 2 8 2 16c0 10 14 18 14 18s14-8 14-18C30 8 24 2 16 2Z" fill="currentColor"/><path d="M11 22V11h11v3h-7v3h6v3h-6v2Z" fill="#fff"/></svg>FairPlace<span class="brand-tag">COMMUNITY FIRST</span></a>
+    <nav aria-label="Main navigation"><a class="nav-link" href="/how-it-works">How it works</a><a class="nav-link" href="/our-approach">Our approach</a><a class="nav-link active" href="/blog" aria-current="page">Blog</a><button class="nav-example" id="header-example">Try an example</button><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false"><svg class="theme-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14A8.5 8.5 0 0 1 10 3.5 8.5 8.5 0 1 0 20.5 14Z"/></svg><svg class="theme-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg><span>Dark mode</span></button></nav>
+  </header>
+
+  <main id="main">
+    <section class="journal-intro" aria-labelledby="journal-title">
+      <p class="eyebrow"><span></span> THE FAIRPLACE BLOG</p>
+      <div class="journal-heading"><h1 id="journal-title">Good questions.<br><em>Closer communities.</em></h1><p>The ideas, choices, and research behind a more thoughtful approach to food access.</p></div>
+    </section>
+
+    <article aria-labelledby="story-title">
+      <header class="story-header">
+        <div class="story-meta"><span class="story-category">RESEARCH & PURPOSE</span><span>By Adarsh Pettappa · University of Michigan</span></div>
+        <h2 id="story-title">Why we built FairPlace</h2>
+        <p class="story-deck">A nearby service can make a difference. Choosing where it belongs is a question of access, resources, and who is still being left with the longest journey.</p>
+        <div class="research-question" id="research-question"><span>THE QUESTION GUIDING THIS PROJECT</span><p>Can we improve access for the worst-served communities without an unacceptable increase in average travel time?</p></div>
+      </header>
+
+      <div class="story-layout">
+        <aside class="story-contents" aria-label="In this article"><p>IN THIS ARTICLE</p><nav><a href="#purpose">The problem we are studying</a><a href="#website">Why a website?</a><a href="#method">How we compare locations</a><a href="#evidence">What goes into a recommendation</a><a href="#research">What the research will measure</a><a href="#limits">What comes next</a></nav><span class="research-status">Research prototype<br><small>Methods to explore, findings to establish.</small></span></aside>
+
+        <div class="story-body">
+          <section id="purpose"><p class="section-kicker">THE PURPOSE</p><h3>A better average can still leave people behind.</h3>
+            <p>Imagine a food-assistance organization with the resources to open only a few additional pickup sites. Placing them near the largest population centers may reduce average travel time, while smaller or more isolated communities continue to face long journeys.</p>
+            <p>FairPlace studies that trade-off. Its purpose is to help compare locations that improve overall access with locations that give more attention to residents facing the longest trips. The goal is to make those choices transparent and testable, rather than treating one map or one objective as the final answer.</p>
+            <p>The proposal identifies Washtenaw County, Michigan, as the intended initial case study. The website supports US areas and an experimental international workflow, with Ann Arbor providing a local US starting point.</p>
+          </section>
+
+          <section id="website"><p class="section-kicker">FROM RESEARCH TO EXPLORATION</p><h3>Why turn the idea into a website?</h3>
+            <p>A research model becomes easier to understand when people can explore its choices. FairPlace turns the workflow into a guided experience: choose an area, set a budget for new sites, select walking or driving, and decide how strongly to prioritize the people facing the longest journeys.</p>
+            <p>The website then places recommendations beside the existing service network and compares their estimated effects. It is a way to ask “what if?” and inspect the trade-offs behind a recommendation. A clearly labeled synthetic example lets people try the method without mistaking demonstration data for a real community assessment.</p>
+          </section>
+
+          <section id="method"><p class="section-kicker">THE APPROACH</p><h3>Compare three ways of choosing a site.</h3>
+            <p>All three methods use the same candidate locations, demand estimates, and travel-time inputs. That common starting point helps explain how changing the objective changes the selected sites.</p>
+            <div class="method-list">
+              <div><span class="method-mark" aria-hidden="true">A</span><div><h4>Improve average access</h4><p>The population-weighted p-median baseline minimizes average travel time to the existing and selected sites.</p></div></div>
+              <div><span class="method-mark" aria-hidden="true">B</span><div><h4>Pay attention to the longest journeys</h4><p>The equity-aware model balances average travel time with CVaR at 90%: the population-weighted average of the worst 10% of travel times.</p></div></div>
+              <div><span class="method-mark" aria-hidden="true">C</span><div><h4>Bring more people within reach</h4><p>The greedy coverage baseline adds sites one at a time to increase the population within a chosen travel-time threshold.</p></div></div>
+            </div>
+            <div class="objective"><span>THE EQUITY–EFFICIENCY TRADE-OFF</span><p>(1 − λ) × average travel time<br>+ λ × average of the worst 10% of trips</p><small>At λ = 0, prioritize the average. At λ = 1, prioritize the upper tail. Settings in between balance both.</small></div>
+            <p>The worst-served groups are identified here by modeled travel burdens, weighted by population. Household vehicle access is reported separately; it does not automatically assign a travel mode or add an extra demand weight in the current prototype.</p>
+          </section>
+
+          <section id="evidence"><p class="section-kicker">THE EVIDENCE</p><h3>A recommendation is only as useful as its inputs.</h3>
+            <p>The US workflow combines American Community Survey population and household vehicle-access estimates with OpenStreetMap roads and potential venues. The experimental international workflow uses WorldPop 2020 population grids and regional OpenStreetMap data; comparable household vehicle-access data is unavailable there. It estimates routes on the street network for separate walking and driving scenarios.</p>
+            <p>Libraries, community centers, town halls, and places of worship can be candidate venues. Their presence on a map does not mean they distribute food or have agreed to host a program. Existing food-assistance locations form a separate baseline; Ann Arbor also uses a selected directory-based inventory, with grocery pickup distinguished from meals and restricted services.</p>
+            <p>Tract representative points approximate residential demand. Travel times are estimates of access, not live traffic predictions or guarantees that a service will be open or available.</p>
+          </section>
+
+          <section id="research"><p class="section-kicker">THE RESEARCH PLAN</p><h3>Measure the trade-off. Test whether it holds.</h3>
+            <p>The proposal calls for comparisons across site budgets of 1, 2, 3, and 5 and different equity priorities. The study will examine average and 90th-percentile travel times, the worst-10% average, population within a travel-time threshold, differences between groups with lower and higher household vehicle access, and runtime.</p>
+            <p>It also proposes changing demand and travel-time assumptions to test how often recommended sites change. Those uncertainty experiments are planned research, not a completed capability of the website. The intended contribution is a reproducible local study and implementation; equity-aware facility location is an established research area.</p>
+            <p>The research should report cases where equity gains are small, unstable, or costly in average travel time as openly as cases where the methods work well. There is no single universally fair location choice.</p>
+          </section>
+
+          <section id="limits"><p class="section-kicker">THE WORK AHEAD</p><h3>A starting point for decisions, with room to improve.</h3>
+            <p>The current prototype compares a limited candidate set and uses exact enumeration within that set. It does not establish the best possible locations across an entire city. It does not yet model site capacity, opening hours, public transit, or uncertainty. USDA food-access indicators and an OR-Tools implementation appear in the proposal but are not part of the current analysis pipeline.</p>
+            <p>Before a recommendation can support an operational decision, existing-service inventories, eligibility rules, candidate availability, and local travel conditions need verification. The website exists to make those discussions more informed—not to replace the people who know the community.</p>
+            <div class="story-cta"><h4>Explore the question in your community.</h4><p>Choose an area and see how different priorities change the location choices.</p><a class="primary" href="/">Find suitable locations</a></div>
+          </section>
+
+          <section class="story-source" aria-label="Source and further reading"><h3>About this article</h3><p>Based on <cite>FairPlace: Equity-Aware Placement of Community Services</cite>, the research proposal by Adarsh Pettappa, University of Michigan. Descriptions of the current prototype reflect the implemented website; proposed extensions are identified above.</p><p>Explore the public data sources: <a href="https://www.census.gov/programs-surveys/acs" target="_blank" rel="noopener">American Community Survey</a> and <a href="https://www.openstreetmap.org/about" target="_blank" rel="noopener">OpenStreetMap</a>.</p></section>
+        </div>
+      </div>
+    </article>
+  </main>
+  <footer><a class="brand" href="/">FairPlace<span class="footer-tag">Closer to care.</span></a><p>A research prototype for thoughtful community food access.</p><a class="nav-link" href="/">Plan locations</a></footer>
+</body>
+</html>

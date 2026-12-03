@@ -1,0 +1,321 @@
+{
+  "started_at": "2026-12-03T03:02:22.164783+00:00",
+  "source_report": "road-concurrency-five-workers.json",
+  "query_timeout_seconds": 30,
+  "network_timeout_seconds": 30,
+  "client_cache_reads": false,
+  "automatic_retries": 0,
+  "phases": [
+    {
+      "phase": 1,
+      "workers": 5,
+      "wall_seconds": 35.784,
+      "query_timeout_seconds": 30,
+      "network_timeout_seconds": 30,
+      "observed_peak_active_requests": 5,
+      "successful": 7,
+      "failed": 3,
+      "requests": 10,
+      "results": [
+        {
+          "tile": "r01-c02",
+          "bbox": [
+            42.4209415,
+            -83.43743786,
+            42.43900271,
+            -83.41333571
+          ],
+          "workers": 5,
+          "phase": 1,
+          "ok": false,
+          "error": "HTTPError: HTTP Error 504: Gateway Time-out",
+          "seconds": 1.076,
+          "network_requests": 1
+        },
+        {
+          "tile": "r01-c03",
+          "bbox": [
+            42.4209415,
+            -83.41333571,
+            42.43900271,
+            -83.38923357
+          ],
+          "workers": 5,
+          "phase": 1,
+          "ok": true,
+          "cache_hit": false,
+          "elements": 2257,
+          "seconds": 11.826,
+          "network_requests": 1
+        },
+        {
+          "tile": "r01-c06",
+          "bbox": [
+            42.4209415,
+            -83.34102929,
+            42.43900271,
+            -83.31692714
+          ],
+          "workers": 5,
+          "phase": 1,
+          "ok": true,
+          "cache_hit": false,
+          "elements": 2514,
+          "seconds": 9.513,
+          "network_requests": 1
+        },
+        {
+          "tile": "r02-c01",
+          "bbox": [
+            42.43900271,
+            -83.46154,
+            42.45706393,
+            -83.43743786
+          ],
+          "workers": 5,
+          "phase": 1,
+          "ok": true,
+          "cache_hit": false,
+          "elements": 4802,
+          "seconds": 11.841,
+          "network_requests": 1
+        },
+        {
+          "tile": "r02-c02",
+          "bbox": [
+            42.43900271,
+            -83.43743786,
+            42.45706393,
+            -83.41333571
+          ],
+          "workers": 5,
+          "phase": 1,
+          "ok": true,
+          "cache_hit": false,
+          "elements": 3297,
+          "seconds": 13.711,
+          "network_requests": 1
+        },
+        {
+          "tile": "r02-c06",
+          "bbox": [
+            42.43900271,
+            -83.34102929,
+            42.45706393,
+            -83.31692714
+          ],
+          "workers": 5,
+          "phase": 1,
+          "ok": false,
+          "error": "HTTPError: HTTP Error 504: Gateway Timeout",
+          "seconds": 27.227,
+          "network_requests": 1
+        },
+        {
+          "tile": "r03-c05",
+          "bbox": [
+            42.45706393,
+            -83.36513143,
+            42.47512514,
+            -83.34102929
+          ],
+          "workers": 5,
+          "phase": 1,
+          "ok": true,
+          "cache_hit": false,
+          "elements": 3154,
+          "seconds": 12.72,
+          "network_requests": 1
+        },
+        {
+          "tile": "r05-c01",
+          "bbox": [
+            42.49318636,
+            -83.46154,
+            42.51124757,
+            -83.43743786
+          ],
+          "workers": 5,
+          "phase": 1,
+          "ok": false,
+          "error": "HTTPError: HTTP Error 504: Gateway Timeout",
+          "seconds": 28.09,
+          "network_requests": 1
+        },
+        {
+          "tile": "r06-c06",
+          "bbox": [
+            42.51124757,
+            -83.34102929,
+            42.52930879,
+            -83.31692714
+          ],
+          "workers": 5,
+          "phase": 1,
+          "ok": true,
+          "cache_hit": false,
+          "elements": 4500,
+          "seconds": 13.363,
+          "network_requests": 1
+        },
+        {
+          "tile": "r07-c02",
+          "bbox": [
+            42.52930879,
+            -83.43743786,
+            42.54737,
+            -83.41333571
+          ],
+          "workers": 5,
+          "phase": 1,
+          "ok": true,
+          "cache_hit": false,
+          "elements": 3783,
+          "seconds": 13.607,
+          "network_requests": 1
+        }
+      ]
+    },
+    {
+      "phase": 2,
+      "workers": 1,
+      "wall_seconds": 144.682,
+      "query_timeout_seconds": 30,
+      "network_timeout_seconds": 30,
+      "observed_peak_active_requests": 1,
+      "successful": 6,
+      "failed": 2,
+      "requests": 8,
+      "results": [
+        {
+          "tile": "r01-c02",
+          "bbox": [
+            42.4209415,
+            -83.43743786,
+            42.43900271,
+            -83.41333571
+          ],
+          "workers": 1,
+          "phase": 2,
+          "ok": true,
+          "cache_hit": false,
+          "elements": 4802,
+          "seconds": 10.401,
+          "network_requests": 1
+        },
+        {
+          "tile": "r01-c03",
+          "bbox": [
+            42.4209415,
+            -83.41333571,
+            42.43900271,
+            -83.38923357
+          ],
+          "workers": 1,
+          "phase": 2,
+          "ok": true,
+          "cache_hit": false,
+          "elements": 2257,
+          "seconds": 18.328,
+          "network_requests": 1
+        },
+        {
+          "tile": "r02-c01",
+          "bbox": [
+            42.43900271,
+            -83.46154,
+            42.45706393,
+            -83.43743786
+          ],
+          "workers": 1,
+          "phase": 2,
+          "ok": true,
+          "cache_hit": false,
+          "elements": 4802,
+          "seconds": 13.633,
+          "network_requests": 1
+        },
+        {
+          "tile": "r02-c06",
+          "bbox": [
+            42.43900271,
+            -83.34102929,
+            42.45706393,
+            -83.31692714
+          ],
+          "workers": 1,
+          "phase": 2,
+          "ok": false,
+          "error": "HTTPError: HTTP Error 504: Gateway Timeout",
+          "seconds": 30.569,
+          "network_requests": 1
+        },
+        {
+          "tile": "r03-c05",
+          "bbox": [
+            42.45706393,
+            -83.36513143,
+            42.47512514,
+            -83.34102929
+          ],
+          "workers": 1,
+          "phase": 2,
+          "ok": true,
+          "cache_hit": false,
+          "elements": 3154,
+          "seconds": 12.411,
+          "network_requests": 1
+        },
+        {
+          "tile": "r05-c01",
+          "bbox": [
+            42.49318636,
+            -83.46154,
+            42.51124757,
+            -83.43743786
+          ],
+          "workers": 1,
+          "phase": 2,
+          "ok": false,
+          "error": "TimeoutError: The read operation timed out",
+          "seconds": 30.513,
+          "network_requests": 1
+        },
+        {
+          "tile": "r06-c06",
+          "bbox": [
+            42.51124757,
+            -83.34102929,
+            42.52930879,
+            -83.31692714
+          ],
+          "workers": 1,
+          "phase": 2,
+          "ok": true,
+          "cache_hit": false,
+          "elements": 4500,
+          "seconds": 12.641,
+          "network_requests": 1
+        },
+        {
+          "tile": "r07-c02",
+          "bbox": [
+            42.52930879,
+            -83.43743786,
+            42.54737,
+            -83.41333571
+          ],
+          "workers": 1,
+          "phase": 2,
+          "ok": true,
+          "cache_hit": false,
+          "elements": 3783,
+          "seconds": 16.179,
+          "network_requests": 1
+        }
+      ]
+    }
+  ],
+  "limitation": "Provider conditions and provider-side cache may differ from earlier tests.",
+  "completed_at": "2026-12-03T03:05:27.639436+00:00"
+}

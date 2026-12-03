@@ -1,0 +1,392 @@
+{
+  "started_at": "2026-12-03T03:15:37.882966+00:00",
+  "endpoint": "https://ovp.dresel.systems/api-na/interpreter",
+  "provider_published_limit": 4,
+  "worker_order": [
+    3,
+    3
+  ],
+  "sample_tiles": [
+    "r03-c05",
+    "r05-c01",
+    "r01-c06",
+    "r02-c01",
+    "r02-c06",
+    "r06-c06",
+    "r07-c02",
+    "r02-c02",
+    "r01-c02",
+    "r01-c03"
+  ],
+  "query_timeout_seconds": 30,
+  "network_timeout_seconds": 30,
+  "automatic_retries": 0,
+  "client_cache_reads": false,
+  "successful_responses_cached": true,
+  "application_default_changed": false,
+  "limitations": [
+    "Small sample, not full-area preparation.",
+    "Provider-side caching and changing server load cannot be controlled."
+  ],
+  "phases": [
+    {
+      "phase": 1,
+      "workers": 3,
+      "wall_seconds": 5.209,
+      "query_timeout_seconds": 30,
+      "network_timeout_seconds": 30,
+      "observed_peak_active_requests": 3,
+      "successful": 10,
+      "failed": 0,
+      "requests": 10,
+      "results": [
+        {
+          "tile": "r01-c02",
+          "bbox": [
+            42.4209415,
+            -83.43743786,
+            42.43900271,
+            -83.41333571
+          ],
+          "workers": 3,
+          "phase": 1,
+          "ok": true,
+          "cache_hit": false,
+          "elements": 4802,
+          "osm_timestamp": "2026-12-01T20:58:13Z",
+          "seconds": 1.482,
+          "network_requests": 1
+        },
+        {
+          "tile": "r01-c03",
+          "bbox": [
+            42.4209415,
+            -83.41333571,
+            42.43900271,
+            -83.38923357
+          ],
+          "workers": 3,
+          "phase": 1,
+          "ok": true,
+          "cache_hit": false,
+          "elements": 2257,
+          "osm_timestamp": "2026-12-01T20:58:13Z",
+          "seconds": 1.122,
+          "network_requests": 1
+        },
+        {
+          "tile": "r01-c06",
+          "bbox": [
+            42.4209415,
+            -83.34102929,
+            42.43900271,
+            -83.31692714
+          ],
+          "workers": 3,
+          "phase": 1,
+          "ok": true,
+          "cache_hit": false,
+          "elements": 2514,
+          "osm_timestamp": "2026-12-01T20:58:13Z",
+          "seconds": 1.495,
+          "network_requests": 1
+        },
+        {
+          "tile": "r02-c01",
+          "bbox": [
+            42.43900271,
+            -83.46154,
+            42.45706393,
+            -83.43743786
+          ],
+          "workers": 3,
+          "phase": 1,
+          "ok": true,
+          "cache_hit": false,
+          "elements": 4802,
+          "osm_timestamp": "2026-12-01T20:58:13Z",
+          "seconds": 1.688,
+          "network_requests": 1
+        },
+        {
+          "tile": "r02-c02",
+          "bbox": [
+            42.43900271,
+            -83.43743786,
+            42.45706393,
+            -83.41333571
+          ],
+          "workers": 3,
+          "phase": 1,
+          "ok": true,
+          "cache_hit": false,
+          "elements": 3297,
+          "osm_timestamp": "2026-12-01T20:58:13Z",
+          "seconds": 1.259,
+          "network_requests": 1
+        },
+        {
+          "tile": "r02-c06",
+          "bbox": [
+            42.43900271,
+            -83.34102929,
+            42.45706393,
+            -83.31692714
+          ],
+          "workers": 3,
+          "phase": 1,
+          "ok": true,
+          "cache_hit": false,
+          "elements": 3465,
+          "osm_timestamp": "2026-12-01T20:58:13Z",
+          "seconds": 1.286,
+          "network_requests": 1
+        },
+        {
+          "tile": "r03-c05",
+          "bbox": [
+            42.45706393,
+            -83.36513143,
+            42.47512514,
+            -83.34102929
+          ],
+          "workers": 3,
+          "phase": 1,
+          "ok": true,
+          "cache_hit": false,
+          "elements": 3154,
+          "osm_timestamp": "2026-12-01T20:58:13Z",
+          "seconds": 1.619,
+          "network_requests": 1
+        },
+        {
+          "tile": "r05-c01",
+          "bbox": [
+            42.49318636,
+            -83.46154,
+            42.51124757,
+            -83.43743786
+          ],
+          "workers": 3,
+          "phase": 1,
+          "ok": true,
+          "cache_hit": false,
+          "elements": 3312,
+          "osm_timestamp": "2026-12-01T20:58:13Z",
+          "seconds": 1.493,
+          "network_requests": 1
+        },
+        {
+          "tile": "r06-c06",
+          "bbox": [
+            42.51124757,
+            -83.34102929,
+            42.52930879,
+            -83.31692714
+          ],
+          "workers": 3,
+          "phase": 1,
+          "ok": true,
+          "cache_hit": false,
+          "elements": 4429,
+          "osm_timestamp": "2026-12-01T20:58:13Z",
+          "seconds": 1.384,
+          "network_requests": 1
+        },
+        {
+          "tile": "r07-c02",
+          "bbox": [
+            42.52930879,
+            -83.43743786,
+            42.54737,
+            -83.41333571
+          ],
+          "workers": 3,
+          "phase": 1,
+          "ok": true,
+          "cache_hit": false,
+          "elements": 3783,
+          "osm_timestamp": "2026-12-01T20:58:13Z",
+          "seconds": 1.302,
+          "network_requests": 1
+        }
+      ]
+    },
+    {
+      "phase": 2,
+      "workers": 3,
+      "wall_seconds": 3.659,
+      "query_timeout_seconds": 30,
+      "network_timeout_seconds": 30,
+      "observed_peak_active_requests": 3,
+      "successful": 0,
+      "failed": 10,
+      "requests": 10,
+      "results": [
+        {
+          "tile": "r01-c02",
+          "bbox": [
+            42.4209415,
+            -83.43743786,
+            42.43900271,
+            -83.41333571
+          ],
+          "workers": 3,
+          "phase": 2,
+          "ok": false,
+          "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+          "seconds": 1.265,
+          "network_requests": 1
+        },
+        {
+          "tile": "r01-c03",
+          "bbox": [
+            42.4209415,
+            -83.41333571,
+            42.43900271,
+            -83.38923357
+          ],
+          "workers": 3,
+          "phase": 2,
+          "ok": false,
+          "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+          "seconds": 0.869,
+          "network_requests": 1
+        },
+        {
+          "tile": "r01-c06",
+          "bbox": [
+            42.4209415,
+            -83.34102929,
+            42.43900271,
+            -83.31692714
+          ],
+          "workers": 3,
+          "phase": 2,
+          "ok": false,
+          "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+          "seconds": 0.842,
+          "network_requests": 1
+        },
+        {
+          "tile": "r02-c01",
+          "bbox": [
+            42.43900271,
+            -83.46154,
+            42.45706393,
+            -83.43743786
+          ],
+          "workers": 3,
+          "phase": 2,
+          "ok": false,
+          "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+          "seconds": 1.027,
+          "network_requests": 1
+        },
+        {
+          "tile": "r02-c02",
+          "bbox": [
+            42.43900271,
+            -83.43743786,
+            42.45706393,
+            -83.41333571
+          ],
+          "workers": 3,
+          "phase": 2,
+          "ok": false,
+          "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+          "seconds": 1.077,
+          "network_requests": 1
+        },
+        {
+          "tile": "r02-c06",
+          "bbox": [
+            42.43900271,
+            -83.34102929,
+            42.45706393,
+            -83.31692714
+          ],
+          "workers": 3,
+          "phase": 2,
+          "ok": false,
+          "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+          "seconds": 0.822,
+          "network_requests": 1
+        },
+        {
+          "tile": "r03-c05",
+          "bbox": [
+            42.45706393,
+            -83.36513143,
+            42.47512514,
+            -83.34102929
+          ],
+          "workers": 3,
+          "phase": 2,
+          "ok": false,
+          "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+          "seconds": 0.87,
+          "network_requests": 1
+        },
+        {
+          "tile": "r05-c01",
+          "bbox": [
+            42.49318636,
+            -83.46154,
+            42.51124757,
+            -83.43743786
+          ],
+          "workers": 3,
+          "phase": 2,
+          "ok": false,
+          "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+          "seconds": 0.982,
+          "network_requests": 1
+        },
+        {
+          "tile": "r06-c06",
+          "bbox": [
+            42.51124757,
+            -83.34102929,
+            42.52930879,
+            -83.31692714
+          ],
+          "workers": 3,
+          "phase": 2,
+          "ok": false,
+          "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+          "seconds": 0.922,
+          "network_requests": 1
+        },
+        {
+          "tile": "r07-c02",
+          "bbox": [
+            42.52930879,
+            -83.43743786,
+            42.54737,
+            -83.41333571
+          ],
+          "workers": 3,
+          "phase": 2,
+          "ok": false,
+          "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+          "seconds": 0.888,
+          "network_requests": 1
+        }
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "workers": 3,
+      "requests": 20,
+      "successful": 10,
+      "failed": 10,
+      "total_wall_seconds": 8.868,
+      "median_request_seconds": 1.191,
+      "successful_tiles_per_minute": 67.66,
+      "observed_peak_active_requests": 3
+    }
+  ],
+  "completed_at": "2026-12-03T03:15:51.768256+00:00"
+}

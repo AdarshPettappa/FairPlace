@@ -1,0 +1,170 @@
+{
+  "started_at": "2026-12-03T02:53:58.674675+00:00",
+  "source_report": "road-concurrency-five-workers.json",
+  "original_checked_at": "2026-12-03T02:44:35.869664+00:00",
+  "endpoint": "https://maps.vk.com/osm/tools/overpass/api/interpreter",
+  "original_failed_tiles": [
+    "r01-c02",
+    "r01-c03",
+    "r02-c01",
+    "r02-c06",
+    "r03-c05",
+    "r05-c01",
+    "r06-c06",
+    "r07-c02"
+  ],
+  "workers": 1,
+  "client_cache_reads": false,
+  "automatic_retries": 0,
+  "limitation": "Provider load and provider-side caching may differ from the original test.",
+  "phase": {
+    "phase": 1,
+    "workers": 1,
+    "wall_seconds": 111.727,
+    "observed_peak_active_requests": 1,
+    "successful": 6,
+    "failed": 2,
+    "requests": 8,
+    "results": [
+      {
+        "tile": "r01-c02",
+        "bbox": [
+          42.4209415,
+          -83.43743786,
+          42.43900271,
+          -83.41333571
+        ],
+        "workers": 1,
+        "phase": 1,
+        "ok": false,
+        "error": "TimeoutError: The read operation timed out",
+        "seconds": 20.831,
+        "network_requests": 1
+      },
+      {
+        "tile": "r01-c03",
+        "bbox": [
+          42.4209415,
+          -83.41333571,
+          42.43900271,
+          -83.38923357
+        ],
+        "workers": 1,
+        "phase": 1,
+        "ok": true,
+        "cache_hit": false,
+        "elements": 2257,
+        "seconds": 12.43,
+        "network_requests": 1
+      },
+      {
+        "tile": "r02-c01",
+        "bbox": [
+          42.43900271,
+          -83.46154,
+          42.45706393,
+          -83.43743786
+        ],
+        "workers": 1,
+        "phase": 1,
+        "ok": true,
+        "cache_hit": false,
+        "elements": 4802,
+        "seconds": 8.567,
+        "network_requests": 1
+      },
+      {
+        "tile": "r02-c06",
+        "bbox": [
+          42.43900271,
+          -83.34102929,
+          42.45706393,
+          -83.31692714
+        ],
+        "workers": 1,
+        "phase": 1,
+        "ok": true,
+        "cache_hit": false,
+        "elements": 3465,
+        "seconds": 16.86,
+        "network_requests": 1
+      },
+      {
+        "tile": "r03-c05",
+        "bbox": [
+          42.45706393,
+          -83.36513143,
+          42.47512514,
+          -83.34102929
+        ],
+        "workers": 1,
+        "phase": 1,
+        "ok": true,
+        "cache_hit": false,
+        "elements": 3154,
+        "seconds": 13.671,
+        "network_requests": 1
+      },
+      {
+        "tile": "r05-c01",
+        "bbox": [
+          42.49318636,
+          -83.46154,
+          42.51124757,
+          -83.43743786
+        ],
+        "workers": 1,
+        "phase": 1,
+        "ok": false,
+        "error": "TimeoutError: The read operation timed out",
+        "seconds": 20.857,
+        "network_requests": 1
+      },
+      {
+        "tile": "r06-c06",
+        "bbox": [
+          42.51124757,
+          -83.34102929,
+          42.52930879,
+          -83.31692714
+        ],
+        "workers": 1,
+        "phase": 1,
+        "ok": true,
+        "cache_hit": false,
+        "elements": 4500,
+        "seconds": 8.748,
+        "network_requests": 1
+      },
+      {
+        "tile": "r07-c02",
+        "bbox": [
+          42.52930879,
+          -83.43743786,
+          42.54737,
+          -83.41333571
+        ],
+        "workers": 1,
+        "phase": 1,
+        "ok": true,
+        "cache_hit": false,
+        "elements": 3783,
+        "seconds": 9.759,
+        "network_requests": 1
+      }
+    ]
+  },
+  "recovered": [
+    "r01-c03",
+    "r02-c01",
+    "r02-c06",
+    "r03-c05",
+    "r06-c06",
+    "r07-c02"
+  ],
+  "still_failed": [
+    "r01-c02",
+    "r05-c01"
+  ],
+  "completed_at": "2026-12-03T02:55:50.407030+00:00"
+}

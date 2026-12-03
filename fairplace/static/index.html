@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head><script src="/static/theme.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Find promising food-distribution locations for your community. Explore how location choices improve access for the people who need it most.">
+  <meta name="theme-color" content="#123f36">
+  <title>FairPlace — Make room for better access</title>
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/styles.css">
+  <link rel="stylesheet" href="/static/inventory.css">
+  <script src="/static/app.js" defer></script>
+  <script src="/static/navigation.js" defer></script>
+<link rel="stylesheet" href="/static/theme.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header">
+    <a class="brand" href="/" aria-label="FairPlace home"><svg viewBox="0 0 32 36" aria-hidden="true"><path d="M16 2C8 2 2 8 2 16c0 10 14 18 14 18s14-8 14-18C30 8 24 2 16 2Z" fill="currentColor"/><path d="M11 22V11h11v3h-7v3h6v3h-6v2Z" fill="#fff"/></svg>FairPlace<span class="brand-tag">COMMUNITY FIRST</span></a>
+    <nav aria-label="Main navigation"><a class="nav-link" href="/how-it-works">How it works</a><a class="nav-link" href="/our-approach">Our approach</a><a class="nav-link" href="/blog">Blog</a><button class="nav-example" id="header-example">Try an example</button><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false"><svg class="theme-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14A8.5 8.5 0 0 1 10 3.5 8.5 8.5 0 1 0 20.5 14Z"/></svg><svg class="theme-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg><span>Dark mode</span></button></nav>
+  </header>
+
+  <main id="main">
+    <div class="intro-band"><span class="small-pin" aria-hidden="true">✳</span> A little closer. A lot more possible.<span class="intro-right">FOOD ACCESS, THOUGHTFULLY PLACED</span></div>
+    <div id="result-heading" class="result-heading" hidden></div>
+    <div id="metrics" class="metrics" hidden></div>
+    <div class="workspace" id="workspace">
+      <section class="content-column" aria-label="Plan your locations">
+        <div id="search-view">
+          <p class="eyebrow"><span></span> BETTER PLACES. STRONGER COMMUNITIES.</p>
+          <h1>Better access starts<br>with the <em>right place.</em></h1>
+          <p class="lead">Find where a new food pickup site could make the biggest difference. Start with your community. We’ll help you explore the possibilities.</p>
+          <form id="search-form" class="search-form">
+            <label for="area-query">Where would you like to make a difference?</label>
+            <div class="search-field"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 5 5"/></svg><input id="area-query" name="area" autocomplete="off" placeholder="Enter a city or district and country" minlength="3" maxlength="120" required><button type="submit" id="search-button">Find area</button></div>
+            <p class="field-note">Worldwide search · Areas up to 2,500 km² · International analysis is experimental and depends on data coverage</p>
+          </form>
+          <p id="search-status" class="message" role="status" aria-live="polite"></p>
+          <div id="area-options" class="area-options"></div>
+          <div class="example-invite"><span class="example-icon" aria-hidden="true">⌖</span><div><strong>Just exploring?</strong><p>See how it works with a ready-to-run example.</p></div><button id="try-example">Explore example</button></div>
+          <div class="trust-line"><span>◉ Public data</span><span>◇ Transparent trade-offs</span><span>♡ Community-minded</span></div>
+        </div>
+
+        <div id="setup-view" hidden>
+          <button class="back-button" id="change-area">Change area</button>
+          <p class="eyebrow">YOUR COMMUNITY, YOUR PRIORITIES</p>
+          <h1 class="step-title">Let’s find a<br><em>better place.</em></h1>
+          <div class="selected-area"><span aria-hidden="true">⌖</span><div><strong id="selected-name"></strong><p id="selected-description"></p></div><span id="source-tag" class="tag"></span></div>
+          <p id="preparation-status" class="message" role="status" aria-live="polite" hidden></p>
+          <details id="inventory-panel" class="inventory-panel" hidden><summary>Existing food services <span id="inventory-count"></span></summary><p>The baseline models grocery pickup. Prepared meals and university-restricted programs are listed for context. These directory records have not been field verified.</p><div id="inventory-items"></div></details>
+          <div id="connection-notice" class="notice" hidden>Live population analysis needs the Census API key configured on the local server. Start with <code>python start_local.py</code> to enter it at the terminal. The example works immediately.</div>
+          <details id="inventory-upload" class="inventory-panel" hidden><summary>Add existing food-assistance sites</summary><p>If mapped listings are missing, supply a source-documented CSV of existing services. This supplements the baseline; it does not create candidate sites or independently verify services.</p><p><a href="/static/service-inventory-template.csv" download>Download CSV column template</a>. Required: name, latitude, longitude, source_url. Optional: service_type (grocery_pickup or prepared_meals), access_group (general_public or restricted). Up to 50 sites and 50 KB.</p><label for="inventory-file">Existing-service inventory CSV</label><input id="inventory-file" type="file" accept=".csv,text/csv"><button id="apply-inventory" class="secondary" type="button">Use this inventory</button><p id="upload-status" class="message" role="status" aria-live="polite"></p></details>
+          <form id="analysis-form">
+            <fieldset><legend>How many new pickup sites?</legend><div class="segmented site-choices"><label><input type="radio" name="sites" value="1"><span>1 site</span></label><label><input type="radio" name="sites" value="2"><span>2 sites</span></label><label><input type="radio" name="sites" value="3" checked><span>3 sites</span></label><label><input type="radio" name="sites" value="5"><span>5 sites</span></label></div></fieldset>
+            <fieldset><legend>How will people get there?</legend><div class="segmented"><label><input type="radio" name="mode" value="drive" checked><span>Driving</span></label><label><input type="radio" name="mode" value="walk"><span>Walking</span></label></div></fieldset>
+            <fieldset><legend>What should we prioritize?</legend><div class="priority-options"><label><input type="radio" name="equity" value="0"><span><strong>Overall access</strong><small>Minimize average travel time.</small></span></label><label><input type="radio" name="equity" value="0.5" checked><span><strong>A balanced approach</strong><small>Balance average trips and the longest journeys.</small></span><b>RECOMMENDED</b></label><label><input type="radio" name="equity" value="1"><span><strong>The hardest-to-reach</strong><small>Prioritize the worst-served 10% of residents.</small></span></label></div></fieldset>
+            <label class="threshold-label" for="threshold">A convenient trip is within <strong><output id="threshold-value">15</output> minutes</strong></label><input id="threshold" name="threshold" type="range" min="5" max="60" step="5" value="15"><p class="field-note">Used to measure coverage and run the coverage baseline.</p>
+            <div id="setup-notice" class="notice"></div>
+            <button class="primary full" type="submit" id="analyze-button">Find suitable locations</button>
+            <p id="analysis-error" class="message error" role="alert"></p>
+          </form>
+        </div>
+
+        <div id="progress-view" class="progress-view" hidden>
+          <div class="spinner" aria-hidden="true"></div><p class="eyebrow">A MORE CONNECTED COMMUNITY</p><h1 class="step-title">Finding places.<br><em>Opening possibilities.</em></h1><p id="progress-message" class="lead" role="status" aria-live="polite"></p>
+          <ol class="progress-stages"><li data-stage="population">Prepare area and population data</li><li data-stage="network">Load roads and community sites</li><li data-stage="routing">Calculate travel times</li><li data-stage="optimization">Compare location choices</li></ol>
+          <p class="field-note">Live analysis can take several minutes. Successful road sections are saved automatically, so retries resume from cache. This page updates automatically.</p>
+        </div>
+
+        <div id="results-view" hidden>
+          <div class="recommendation-top"><h2>Promising places</h2><select id="model-select" aria-label="Recommendation model"><option value="equity">Your chosen priority</option><option value="median">Average-time baseline</option><option value="greedy">Coverage baseline</option></select></div>
+          <p class="results-subtext" id="recommendation-description"></p><div id="site-list" class="site-list"></div>
+          <div class="result-actions"><button id="adjust-button" class="primary">Adjust your plan</button><button id="download-csv" class="secondary">Download sites</button></div>
+          <button id="new-area-button" class="text-button">Explore another area</button>
+        </div>
+      </section>
+
+      <section class="map-column" aria-label="Area map">
+        <div class="map-card"><div id="map" role="region" aria-label="Interactive area and location map"></div><div class="map-top"><span class="map-pill"><span></span><span id="map-title">A closer look at your community</span></span><span id="map-badge" class="map-badge">ILLUSTRATIVE PREVIEW</span></div><div id="map-loading" class="map-note">Schematic preview · synthetic example</div><div class="map-legend"><span><i class="legend-pin"></i> Suggested site</span><span><i class="legend-dot"></i> Existing pickup</span><span><i class="legend-demand"></i> Neighborhood</span></div><div id="map-summary" class="map-summary"><span class="summary-icon">⌖</span><div><strong>Every neighborhood deserves a shorter journey.</strong><p>Explore how thoughtful placement can bring help closer.</p></div></div></div>
+        <div class="map-caption"><span>BUILT AROUND PEOPLE, GROUNDED IN DATA</span><span id="map-attribution">Example geography · not a planning recommendation</span></div>
+      </section>
+    </div>
+
+    <section id="details-section" class="details-section" hidden>
+      <div class="comparison"><p class="eyebrow">UNDERSTAND THE TRADE-OFFS</p><h2>A clearer picture of access.</h2><p>Every model uses the same sites, population, and travel estimates.</p><div class="table-scroll"><table><thead><tr><th scope="col">Access measure</th><th scope="col">Existing access</th><th scope="col">Your priority</th><th scope="col">Average-time baseline</th><th scope="col">Coverage baseline</th></tr></thead><tbody id="comparison-body"></tbody></table></div></div>
+      <div id="result-inventory" class="comparison" hidden><p class="eyebrow">THE EXISTING NETWORK</p><h2>Services behind the baseline.</h2><p>Grocery pickup is modeled separately from prepared meals and restricted programs. Directory addresses are geocoded estimates; confirm availability with the operator.</p><div id="result-inventory-items" class="inventory-grid"></div></div>
+      <div class="evidence"><div><p class="eyebrow">BEHIND THE RECOMMENDATIONS</p><h2>Useful evidence.<br>Honest limitations.</h2><p id="run-description"></p><button id="download-json" class="secondary">Download full analysis</button></div><div><h3>What to keep in mind</h3><ul id="warnings"></ul><h3>Data sources</h3><ul id="sources"></ul></div></div>
+    </section>
+
+    <section id="how-strip" class="how-strip"><div><span class="section-kicker">FROM A PLACE TO A POSSIBILITY</span><h2>A thoughtful starting point.</h2><p>Good location decisions begin with understanding who needs access, and what stands in the way.</p></div><article><span class="feature-icon">⌖</span><h3>Start with your area</h3><p>Choose a community and see the boundary you’re planning for.</p></article><article><span class="feature-icon">◎</span><h3>Put people first</h3><p>Consider travel times and communities facing the longest trips.</p></article><article><span class="feature-icon">✳</span><h3>Explore better options</h3><p>Compare potential sites and understand the difference they could make.</p></article></section>
+  </main>
+  <footer><a class="brand" href="/">FairPlace<span class="footer-tag">Closer to care.</span></a><p>A research prototype for thoughtful community food access.</p><a class="nav-link" href="/our-approach">Data & methodology</a></footer>
+
+</body>
+</html>

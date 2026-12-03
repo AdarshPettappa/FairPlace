@@ -1,0 +1,23 @@
+{
+  "checked_at": "2026-12-03T02:40:56.516803+00:00",
+  "results": [
+    {
+      "sites": 3,
+      "equity": 0.5,
+      "api_wall_seconds": 0.146,
+      "server_analysis_seconds": 0.032,
+      "prepared_cache_hit": true,
+      "road_network_requests": 0,
+      "existing_sites": 5
+    },
+    {
+      "sites": 2,
+      "equity": 1.0,
+      "api_wall_seconds": 0.06,
+      "server_analysis_seconds": 0.015,
+      "prepared_cache_hit": true,
+      "road_network_requests": 0,
+      "existing_sites": 5
+    }
+  ]
+}

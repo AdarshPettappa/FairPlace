@@ -1,0 +1,13 @@
+.info-page .info-intro{padding:64px 7% 40px;border-bottom:1px solid var(--line)}
+.info-intro h1{max-width:850px;margin-bottom:22px}
+.info-intro .lead{max-width:710px;font-size:1.125rem}
+.info-content{max-width:940px;margin:0 auto;padding:44px 7% 64px}
+.info-content section{margin-bottom:36px;scroll-margin-top:25px}
+.info-content h2{font:650 27px/1.4 var(--display);color:var(--green);letter-spacing:-.7px;margin:0 0 16px}
+.info-content p,.info-content li{font-size:1rem;line-height:1.9;color:#4f6259}
+.info-content li{margin-bottom:12px}
+.info-content .notice{padding:22px;font-size:1rem}
+.info-content .primary{display:inline-block;text-decoration:none;font-size:1rem;white-space:normal}
+.info-actions{display:flex;gap:20px;align-items:center;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:28px}
+.info-actions>a:not(.primary){font-size:1rem}
+@media(max-width:640px){.info-page .info-intro{padding:38px 6% 26px}.info-content{padding:30px 6% 44px}.info-content h2{font-size:24px}.info-page h1{font-size:40px;letter-spacing:-1.5px}}

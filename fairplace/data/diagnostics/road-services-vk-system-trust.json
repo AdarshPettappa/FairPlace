@@ -1,0 +1,21 @@
+{
+  "checked_at": "2026-12-02T17:13:54.417764+00:00",
+  "workers": 1,
+  "max_active_requests": 1,
+  "automatic_retries": 0,
+  "certificate_validation": "native-system-store",
+  "results": [
+    {
+      "endpoint": "https://maps.vk.com/osm/tools/overpass/api/interpreter",
+      "method": "GET",
+      "query": "[out:json][timeout:10];way[\"highway\"](42.279,-83.750,42.281,-83.747);out body;>;out skel qt;",
+      "http_status": 200,
+      "bytes": 63479,
+      "ok": true,
+      "elements": 411,
+      "ways": 117,
+      "remark": null,
+      "seconds": 8.59
+    }
+  ]
+}

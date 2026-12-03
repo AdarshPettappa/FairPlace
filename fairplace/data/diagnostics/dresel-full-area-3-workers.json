@@ -1,0 +1,1241 @@
+{
+  "started_at": "2026-12-03T03:27:10.556833+00:00",
+  "area": "Ann Arbor",
+  "bbox": [
+    42.204668,
+    -83.823572,
+    42.3418941,
+    -83.651807
+  ],
+  "endpoint": "https://ovp.dresel.systems/api-na/interpreter",
+  "workers": 3,
+  "planned_tiles": 49,
+  "initial_cached_tiles": 0,
+  "automatic_retries": 0,
+  "application_default_changed": false,
+  "scope": "Full buffered road area only; excludes Census, site inventory, and optimization.",
+  "limitations": [
+    "Public provider load and remote caching are uncontrolled."
+  ],
+  "phase": {
+    "phase": 1,
+    "workers": 3,
+    "wall_seconds": 34.235,
+    "query_timeout_seconds": 30,
+    "network_timeout_seconds": 30,
+    "observed_peak_active_requests": 3,
+    "successful": 49,
+    "failed": 0,
+    "requests": 49,
+    "results": [
+      {
+        "tile": "r01-c01",
+        "bbox": [
+          42.204668,
+          -83.823572,
+          42.22427173,
+          -83.79903414
+        ],
+        "workers": 3,
+        "phase": 1,
+        "ok": true,
+        "cache_hit": false,
+        "elements": 1016,
+        "osm_timestamp": "2026-12-01T20:58:13Z",
+        "response": {
+          "http_status": 200,
+          "content_type": "application/json",
+          "content_encoding": null,
+          "retry_after": null,
+          "body_bytes": 114572
+        },
+        "seconds": 1.626,
+        "network_requests": 1
+      },
+      {
+        "tile": "r01-c02",
+        "bbox": [
+          42.204668,
+          -83.79903414,
+          42.22427173,
+          -83.77449629
+        ],
+        "workers": 3,
+        "phase": 1,
+        "ok": true,
+        "cache_hit": false,
+        "elements": 3811,
+        "osm_timestamp": "2026-12-01T20:58:13Z",
+        "response": {
+          "http_status": 200,
+          "content_type": "application/json",
+          "content_encoding": null,
+          "retry_after": null,
+          "body_bytes": 442906
+        },
+        "seconds": 2.876,
+        "network_requests": 1
+      },
+      {
+        "tile": "r01-c03",
+        "bbox": [
+          42.204668,
+          -83.77449629,
+          42.22427173,
+          -83.74995843
+        ],
+        "workers": 3,
+        "phase": 1,
+        "ok": true,
+        "cache_hit": false,
+        "elements": 3131,
+        "osm_timestamp": "2026-12-01T20:58:13Z",
+        "response": {
+          "http_status": 200,
+          "content_type": "application/json",
+          "content_encoding": null,
+          "retry_after": null,
+          "body_bytes": 360933
+        },
+        "seconds": 2.205,
+        "network_requests": 1
+      },
+      {
+        "tile": "r01-c04",
+        "bbox": [
+          42.204668,
+          -83.74995843,
+          42.22427173,
+          -83.72542057
+        ],
+        "workers": 3,
+        "phase": 1,
+        "ok": true,
+        "cache_hit": false,
+        "elements": 2563,
+        "osm_timestamp": "2026-12-01T20:58:13Z",
+        "response": {
+          "http_status": 200,
+          "content_type": "application/json",
+          "content_encoding": null,
+          "retry_after": null,
+          "body_bytes": 291871
+        },
+        "seconds": 1.594,
+        "network_requests": 1
+      },
+      {
+        "tile": "r01-c05",
+        "bbox": [
+          42.204668,
+          -83.72542057,
+          42.22427173,
+          -83.70088271
+        ],
+        "workers": 3,
+        "phase": 1,
+        "ok": true,
+        "cache_hit": false,
+        "elements": 802,
+        "osm_timestamp": "2026-12-01T20:58:13Z",
+        "response": {
+          "http_status": 200,
+          "content_type": "application/json",
+          "content_encoding": null,
+          "retry_after": null,
+          "body_bytes": 89723
+        },
+        "seconds": 1.268,
+        "network_requests": 1
+      },
+      {
+        "tile": "r01-c06",
+        "bbox": [
+          42.204668,
+          -83.70088271,
+          42.22427173,
+          -83.67634486
+        ],
+        "workers": 3,
+        "phase": 1,
+        "ok": true,
+        "cache_hit": false,
+        "elements": 2537,
+        "osm_timestamp": "2026-12-01T20:58:13Z",
+        "response": {
+          "http_status": 200,
+          "content_type": "application/json",
+          "content_encoding": null,
+          "retry_after": null,
+          "body_bytes": 312882
+        },
+        "seconds": 1.944,
+        "network_requests": 1
+      },
+      {
+        "tile": "r01-c07",
+        "bbox": [
+          42.204668,
+          -83.67634486,
+          42.22427173,
+          -83.651807
+        ],
+        "workers": 3,
+        "phase": 1,
+        "ok": true,
+        "cache_hit": false,
+        "elements": 2299,
+        "osm_timestamp": "2026-12-01T20:58:13Z",
+        "response": {
+          "http_status": 200,
+          "content_type": "application/json",
+          "content_encoding": null,
+          "retry_after": null,
+          "body_bytes": 278082
+        },
+        "seconds": 1.62,
+        "network_requests": 1
+      },
+      {
+        "tile": "r02-c01",
+        "bbox": [
+          42.22427173,
+          -83.823572,
+          42.24387546,
+          -83.79903414
+        ],
+        "workers": 3,
+        "phase": 1,
+        "ok": true,
+        "cache_hit": false,
+        "elements": 730,
+        "osm_timestamp": "2026-12-01T20:58:13Z",
+        "response": {
+          "http_status": 200,
+          "content_type": "application/json",
+          "content_encoding": null,
+          "retry_after": null,
+          "body_bytes": 81668
+        },
+        "seconds": 1.342,
+        "network_requests": 1
+      },
+      {
+        "tile": "r02-c02",
+        "bbox": [
+          42.22427173,
+          -83.79903414,
+          42.24387546,
+          -83.77449629
+        ],
+        "workers": 3,
+        "phase": 1,
+        "ok": true,
+        "cache_hit": false,
+        "elements": 1799,
+        "osm_timestamp": "2026-12-01T20:58:13Z",
+        "response": {
+          "http_status": 200,
+          "content_type": "application/json",
+          "content_encoding": null,
+          "retry_after": null,
+          "body_bytes": 220743
+        },
+        "seconds": 1.532,
+        "network_requests": 1
+      },
+      {
+        "tile": "r02-c03",
+        "bbox": [
+          42.22427173,
+          -83.77449629,
+          42.24387546,
+          -83.74995843
+        ],
+        "workers": 3,
+        "phase": 1,
+        "ok": true,
+        "cache_hit": false,
+        "elements": 3916,
+        "osm_timestamp": "2026-12-01T20:58:13Z",
+        "response": {
+          "http_status": 200,
+          "content_type": "application/json",
+          "content_encoding": null,
+          "retry_after": null,
+          "body_bytes": 490837
+        },
+        "seconds": 2.079,
+        "network_requests": 1
+      },
+      {
+        "tile": "r02-c04",
+        "bbox": [
+          42.22427173,
+          -83.74995843,
+          42.24387546,
+          -83.72542057
+        ],
+        "workers": 3,
+        "phase": 1,
+        "ok": true,
+        "cache_hit": false,
+        "elements": 5466,
+        "osm_timestamp": "2026-12-01T20:58:13Z",
+        "response": {
+          "http_status": 200,
+          "content_type": "application/json",
+          "content_encoding": null,
+          "retry_after": null,
+          "body_bytes": 689632
+        },
+        "seconds": 2.348,
+        "network_requests": 1
+      },
+      {
+        "tile": "r02-c05",
+        "bbox": [
+          42.22427173,
+          -83.72542057,
+          42.24387546,
+          -83.70088271
+        ],
+        "workers": 3,
+        "phase": 1,
+        "ok": true,
+        "cache_hit": false,
+        "elements": 2746,
+        "osm_timestamp": "2026-12-01T20:58:13Z",
+        "response": {
+          "http_status": 200,
+          "content_type": "application/json",
+          "content_encoding": null,
+          "retry_after": null,
+          "body_bytes": 348413
+        },
+        "seconds": 1.965,
+        "network_requests": 1
+      },
+      {
+        "tile": "r02-c06",
+        "bbox": [
+          42.22427173,
+          -83.70088271,
+          42.24387546,
+          -83.67634486
+        ],
+        "workers": 3,
+        "phase": 1,
+        "ok": true,
+        "cache_hit": false,
+        "elements": 3817,
+        "osm_timestamp": "2026-12-01T20:58:13Z",
+        "response": {
+          "http_status": 200,
+          "content_type": "application/json",
+          "content_encoding": null,
+          "retry_after": null,
+          "body_bytes": 512941
+        },
+        "seconds": 2.286,
+        "network_requests": 1
+      },
+      {
+        "tile": "r02-c07",
+        "bbox": [
+          42.22427173,
+          -83.67634486,
+          42.24387546,
+          -83.651807
+        ],
+        "workers": 3,
+        "phase": 1,
+        "ok": true,
+        "cache_hit": false,
+        "elements": 2339,
+        "osm_timestamp": "2026-12-01T20:58:13Z",
+        "response": {
+          "http_status": 200,
+          "content_type": "application/json",
+          "content_encoding": null,
+          "retry_after": null,
+          "body_bytes": 287087
+        },
+        "seconds": 1.688,
+        "network_requests": 1
+      },
+      {
+        "tile": "r03-c01",
+        "bbox": [
+          42.24387546,
+          -83.823572,
+          42.26347919,
+          -83.79903414
+        ],
+        "workers": 3,
+        "phase": 1,
+        "ok": true,
+        "cache_hit": false,
+        "elements": 1206,
+        "osm_timestamp": "2026-12-01T20:58:13Z",
+        "response": {
+          "http_status": 200,
+          "content_type": "application/json",
+          "content_encoding": null,
+          "retry_after": null,
+          "body_bytes": 135365
+        },
+        "seconds": 1.141,
+        "network_requests": 1
+      },
+      {
+        "tile": "r03-c02",
+        "bbox": [
+          42.24387546,
+          -83.79903414,
+          42.26347919,
+          -83.77449629
+        ],
+        "workers": 3,
+        "phase": 1,
+        "ok": true,
+        "cache_hit": false,
+        "elements": 2664,
+        "osm_timestamp": "2026-12-01T20:58:13Z",
+        "response": {
+          "http_status": 200,
+          "content_type": "application/json",
+          "content_encoding": null,
+          "retry_after": null,
+          "body_bytes": 326785
+        },
+        "seconds": 1.577,
+        "network_requests": 1
+      },
+      {
+        "tile": "r03-c03",
+        "bbox": [
+          42.24387546,
+          -83.77449629,
+          42.26347919,
+          -83.74995843
+        ],
+        "workers": 3,
+        "phase": 1,
+        "ok": true,
+        "cache_hit": false,
+        "elements": 3731,
+        "osm_timestamp": "2026-12-01T20:58:13Z",
+        "response": {
+          "http_status": 200,
+          "content_type": "application/json",
+          "content_encoding": null,
+          "retry_after": null,
+          "body_bytes": 480947
+        },
+        "seconds": 1.715,
+        "network_requests": 1
+      },
+      {
+        "tile": "r03-c04",
+        "bbox": [
+          42.24387546,
+          -83.74995843,
+          42.26347919,
+          -83.72542057
+        ],
+        "workers": 3,
+        "phase": 1,
+        "ok": true,
+        "cache_hit": false,
+        "elements": 4523,
+        "osm_timestamp": "2026-12-01T20:58:13Z",
+        "response": {
+          "http_status": 200,
+          "content_type": "application/json",
+          "content_encoding": null,
+          "retry_after": null,
+          "body_bytes": 584530
+        },
+        "seconds": 1.952,
+        "network_requests": 1
+      },
+      {
+        "tile": "r03-c05",
+        "bbox": [
+          42.24387546,
+          -83.72542057,
+          42.26347919,
+          -83.70088271
+        ],
+        "workers": 3,
+        "phase": 1,
+        "ok": true,
+        "cache_hit": false,
+        "elements": 4024,
+        "osm_timestamp": "2026-12-01T20:58:13Z",
+        "response": {
+          "http_status": 200,
+          "content_type": "application/json",
+          "content_encoding": null,
+          "retry_after": null,
+          "body_bytes": 537792
+        },
+        "seconds": 1.743,
+        "network_requests": 1
+      },
+      {
+        "tile": "r03-c06",
+        "bbox": [
+          42.24387546,
+          -83.70088271,
+          42.26347919,
+          -83.67634486
+        ],
+        "workers": 3,
+        "phase": 1,
+        "ok": true,
+        "cache_hit": false,
+        "elements": 5403,
+        "osm_timestamp": "2026-12-01T20:58:13Z",
+        "response": {
+          "http_status": 200,
+          "content_type": "application/json",
+          "content_encoding": null,
+          "retry_after": null,
+          "body_bytes": 703472
+        },
+        "seconds": 1.817,
+        "network_requests": 1
+      },
+      {
+        "tile": "r03-c07",
+        "bbox": [
+          42.24387546,
+          -83.67634486,
+          42.26347919,
+          -83.651807
+        ],
+        "workers": 3,
+        "phase": 1,
+        "ok": true,
+        "cache_hit": false,
+        "elements": 4285,
+        "osm_timestamp": "2026-12-01T20:58:13Z",
+        "response": {
+          "http_status": 200,
+          "content_type": "application/json",
+          "content_encoding": null,
+          "retry_after": null,
+          "body_bytes": 542157
+        },
+        "seconds": 1.734,
+        "network_requests": 1
+      },
+      {
+        "tile": "r04-c01",
+        "bbox": [
+          42.26347919,
+          -83.823572,
+          42.28308291,
+          -83.79903414
+        ],
+        "workers": 3,
+        "phase": 1,
+        "ok": true,
+        "cache_hit": false,
+        "elements": 3080,
+        "osm_timestamp": "2026-12-01T20:58:13Z",
+        "response": {
+          "http_status": 200,
+          "content_type": "application/json",
+          "content_encoding": null,
+          "retry_after": null,
+          "body_bytes": 351546
+        },
+        "seconds": 1.677,
+        "network_requests": 1
+      },
+      {
+        "tile": "r04-c02",
+        "bbox": [
+          42.26347919,
+          -83.79903414,
+          42.28308291,
+          -83.77449629
+        ],
+        "workers": 3,
+        "phase": 1,
+        "ok": true,
+        "cache_hit": false,
+        "elements": 4601,
+        "osm_timestamp": "2026-12-01T20:58:13Z",
+        "response": {
+          "http_status": 200,
+          "content_type": "application/json",
+          "content_encoding": null,
+          "retry_after": null,
+          "body_bytes": 579790
+        },
+        "seconds": 2.223,
+        "network_requests": 1
+      },
+      {
+        "tile": "r04-c03",
+        "bbox": [
+          42.26347919,
+          -83.77449629,
+          42.28308291,
+          -83.74995843
+        ],
+        "workers": 3,
+        "phase": 1,
+        "ok": true,
+        "cache_hit": false,
+        "elements": 4097,
+        "osm_timestamp": "2026-12-01T20:58:13Z",
+        "response": {
+          "http_status": 200,
+          "content_type": "application/json",
+          "content_encoding": null,
+          "retry_after": null,
+          "body_bytes": 562504
+        },
+        "seconds": 2.113,
+        "network_requests": 1
+      },
+      {
+        "tile": "r04-c04",
+        "bbox": [
+          42.26347919,
+          -83.74995843,
+          42.28308291,
+          -83.72542057
+        ],
+        "workers": 3,
+        "phase": 1,
+        "ok": true,
+        "cache_hit": false,
+        "elements": 6888,
+        "osm_timestamp": "2026-12-01T20:58:13Z",
+        "response": {
+          "http_status": 200,
+          "content_type": "application/json",
+          "content_encoding": null,
+          "retry_after": null,
+          "body_bytes": 988234
+        },
+        "seconds": 2.705,
+        "network_requests": 1
+      },
+      {
+        "tile": "r04-c05",
+        "bbox": [
+          42.26347919,
+          -83.72542057,
+          42.28308291,
+          -83.70088271
+        ],
+        "workers": 3,
+        "phase": 1,
+        "ok": true,
+        "cache_hit": false,
+        "elements": 3058,
+        "osm_timestamp": "2026-12-01T20:58:13Z",
+        "response": {
+          "http_status": 200,
+          "content_type": "application/json",
+          "content_encoding": null,
+          "retry_after": null,
+          "body_bytes": 367733
+        },
+        "seconds": 1.515,
+        "network_requests": 1
+      },
+      {
+        "tile": "r04-c06",
+        "bbox": [
+          42.26347919,
+          -83.70088271,
+          42.28308291,
+          -83.67634486
+        ],
+        "workers": 3,
+        "phase": 1,
+        "ok": true,
+        "cache_hit": false,
+        "elements": 2524,
+        "osm_timestamp": "2026-12-01T20:58:13Z",
+        "response": {
+          "http_status": 200,
+          "content_type": "application/json",
+          "content_encoding": null,
+          "retry_after": null,
+          "body_bytes": 317099
+        },
+        "seconds": 1.587,
+        "network_requests": 1
+      },
+      {
+        "tile": "r04-c07",
+        "bbox": [
+          42.26347919,
+          -83.67634486,
+          42.28308291,
+          -83.651807
+        ],
+        "workers": 3,
+        "phase": 1,
+        "ok": true,
+        "cache_hit": false,
+        "elements": 3216,
+        "osm_timestamp": "2026-12-01T20:58:13Z",
+        "response": {
+          "http_status": 200,
+          "content_type": "application/json",
+          "content_encoding": null,
+          "retry_after": null,
+          "body_bytes": 393159
+        },
+        "seconds": 1.699,
+        "network_requests": 1
+      },
+      {
+        "tile": "r05-c01",
+        "bbox": [
+          42.28308291,
+          -83.823572,
+          42.30268664,
+          -83.79903414
+        ],
+        "workers": 3,
+        "phase": 1,
+        "ok": true,
+        "cache_hit": false,
+        "elements": 3190,
+        "osm_timestamp": "2026-12-01T20:58:13Z",
+        "response": {
+          "http_status": 200,
+          "content_type": "application/json",
+          "content_encoding": null,
+          "retry_after": null,
+          "body_bytes": 384707
+        },
+        "seconds": 1.806,
+        "network_requests": 1
+      },
+      {
+        "tile": "r05-c02",
+        "bbox": [
+          42.28308291,
+          -83.79903414,
+          42.30268664,
+          -83.77449629
+        ],
+        "workers": 3,
+        "phase": 1,
+        "ok": true,
+        "cache_hit": false,
+        "elements": 3338,
+        "osm_timestamp": "2026-12-01T20:58:13Z",
+        "response": {
+          "http_status": 200,
+          "content_type": "application/json",
+          "content_encoding": null,
+          "retry_after": null,
+          "body_bytes": 435701
+        },
+        "seconds": 2.367,
+        "network_requests": 1
+      },
+      {
+        "tile": "r05-c03",
+        "bbox": [
+          42.28308291,
+          -83.77449629,
+          42.30268664,
+          -83.74995843
+        ],
+        "workers": 3,
+        "phase": 1,
+        "ok": true,
+        "cache_hit": false,
+        "elements": 2599,
+        "osm_timestamp": "2026-12-01T20:58:13Z",
+        "response": {
+          "http_status": 200,
+          "content_type": "application/json",
+          "content_encoding": null,
+          "retry_after": null,
+          "body_bytes": 338764
+        },
+        "seconds": 1.873,
+        "network_requests": 1
+      },
+      {
+        "tile": "r05-c04",
+        "bbox": [
+          42.28308291,
+          -83.74995843,
+          42.30268664,
+          -83.72542057
+        ],
+        "workers": 3,
+        "phase": 1,
+        "ok": true,
+        "cache_hit": false,
+        "elements": 4386,
+        "osm_timestamp": "2026-12-01T20:58:13Z",
+        "response": {
+          "http_status": 200,
+          "content_type": "application/json",
+          "content_encoding": null,
+          "retry_after": null,
+          "body_bytes": 614657
+        },
+        "seconds": 2.412,
+        "network_requests": 1
+      },
+      {
+        "tile": "r05-c05",
+        "bbox": [
+          42.28308291,
+          -83.72542057,
+          42.30268664,
+          -83.70088271
+        ],
+        "workers": 3,
+        "phase": 1,
+        "ok": true,
+        "cache_hit": false,
+        "elements": 4514,
+        "osm_timestamp": "2026-12-01T20:58:13Z",
+        "response": {
+          "http_status": 200,
+          "content_type": "application/json",
+          "content_encoding": null,
+          "retry_after": null,
+          "body_bytes": 581159
+        },
+        "seconds": 2.36,
+        "network_requests": 1
+      },
+      {
+        "tile": "r05-c06",
+        "bbox": [
+          42.28308291,
+          -83.70088271,
+          42.30268664,
+          -83.67634486
+        ],
+        "workers": 3,
+        "phase": 1,
+        "ok": true,
+        "cache_hit": false,
+        "elements": 4108,
+        "osm_timestamp": "2026-12-01T20:58:13Z",
+        "response": {
+          "http_status": 200,
+          "content_type": "application/json",
+          "content_encoding": null,
+          "retry_after": null,
+          "body_bytes": 512156
+        },
+        "seconds": 2.45,
+        "network_requests": 1
+      },
+      {
+        "tile": "r05-c07",
+        "bbox": [
+          42.28308291,
+          -83.67634486,
+          42.30268664,
+          -83.651807
+        ],
+        "workers": 3,
+        "phase": 1,
+        "ok": true,
+        "cache_hit": false,
+        "elements": 2052,
+        "osm_timestamp": "2026-12-01T20:58:13Z",
+        "response": {
+          "http_status": 200,
+          "content_type": "application/json",
+          "content_encoding": null,
+          "retry_after": null,
+          "body_bytes": 232144
+        },
+        "seconds": 1.699,
+        "network_requests": 1
+      },
+      {
+        "tile": "r06-c01",
+        "bbox": [
+          42.30268664,
+          -83.823572,
+          42.32229037,
+          -83.79903414
+        ],
+        "workers": 3,
+        "phase": 1,
+        "ok": true,
+        "cache_hit": false,
+        "elements": 2373,
+        "osm_timestamp": "2026-12-01T20:58:13Z",
+        "response": {
+          "http_status": 200,
+          "content_type": "application/json",
+          "content_encoding": null,
+          "retry_after": null,
+          "body_bytes": 262001
+        },
+        "seconds": 1.356,
+        "network_requests": 1
+      },
+      {
+        "tile": "r06-c02",
+        "bbox": [
+          42.30268664,
+          -83.79903414,
+          42.32229037,
+          -83.77449629
+        ],
+        "workers": 3,
+        "phase": 1,
+        "ok": true,
+        "cache_hit": false,
+        "elements": 2890,
+        "osm_timestamp": "2026-12-01T20:58:13Z",
+        "response": {
+          "http_status": 200,
+          "content_type": "application/json",
+          "content_encoding": null,
+          "retry_after": null,
+          "body_bytes": 335101
+        },
+        "seconds": 2.045,
+        "network_requests": 1
+      },
+      {
+        "tile": "r06-c03",
+        "bbox": [
+          42.30268664,
+          -83.77449629,
+          42.32229037,
+          -83.74995843
+        ],
+        "workers": 3,
+        "phase": 1,
+        "ok": true,
+        "cache_hit": false,
+        "elements": 2300,
+        "osm_timestamp": "2026-12-01T20:58:13Z",
+        "response": {
+          "http_status": 200,
+          "content_type": "application/json",
+          "content_encoding": null,
+          "retry_after": null,
+          "body_bytes": 259050
+        },
+        "seconds": 1.921,
+        "network_requests": 1
+      },
+      {
+        "tile": "r06-c04",
+        "bbox": [
+          42.30268664,
+          -83.74995843,
+          42.32229037,
+          -83.72542057
+        ],
+        "workers": 3,
+        "phase": 1,
+        "ok": true,
+        "cache_hit": false,
+        "elements": 3018,
+        "osm_timestamp": "2026-12-01T20:58:13Z",
+        "response": {
+          "http_status": 200,
+          "content_type": "application/json",
+          "content_encoding": null,
+          "retry_after": null,
+          "body_bytes": 369665
+        },
+        "seconds": 1.934,
+        "network_requests": 1
+      },
+      {
+        "tile": "r06-c05",
+        "bbox": [
+          42.30268664,
+          -83.72542057,
+          42.32229037,
+          -83.70088271
+        ],
+        "workers": 3,
+        "phase": 1,
+        "ok": true,
+        "cache_hit": false,
+        "elements": 4003,
+        "osm_timestamp": "2026-12-01T20:58:13Z",
+        "response": {
+          "http_status": 200,
+          "content_type": "application/json",
+          "content_encoding": null,
+          "retry_after": null,
+          "body_bytes": 497737
+        },
+        "seconds": 5.715,
+        "network_requests": 1
+      },
+      {
+        "tile": "r06-c06",
+        "bbox": [
+          42.30268664,
+          -83.70088271,
+          42.32229037,
+          -83.67634486
+        ],
+        "workers": 3,
+        "phase": 1,
+        "ok": true,
+        "cache_hit": false,
+        "elements": 4000,
+        "osm_timestamp": "2026-12-01T20:58:13Z",
+        "response": {
+          "http_status": 200,
+          "content_type": "application/json",
+          "content_encoding": null,
+          "retry_after": null,
+          "body_bytes": 500382
+        },
+        "seconds": 7.418,
+        "network_requests": 1
+      },
+      {
+        "tile": "r06-c07",
+        "bbox": [
+          42.30268664,
+          -83.67634486,
+          42.32229037,
+          -83.651807
+        ],
+        "workers": 3,
+        "phase": 1,
+        "ok": true,
+        "cache_hit": false,
+        "elements": 2596,
+        "osm_timestamp": "2026-12-01T20:58:13Z",
+        "response": {
+          "http_status": 200,
+          "content_type": "application/json",
+          "content_encoding": null,
+          "retry_after": null,
+          "body_bytes": 306663
+        },
+        "seconds": 6.307,
+        "network_requests": 1
+      },
+      {
+        "tile": "r07-c01",
+        "bbox": [
+          42.32229037,
+          -83.823572,
+          42.3418941,
+          -83.79903414
+        ],
+        "workers": 3,
+        "phase": 1,
+        "ok": true,
+        "cache_hit": false,
+        "elements": 2044,
+        "osm_timestamp": "2026-12-01T20:58:13Z",
+        "response": {
+          "http_status": 200,
+          "content_type": "application/json",
+          "content_encoding": null,
+          "retry_after": null,
+          "body_bytes": 231490
+        },
+        "seconds": 1.246,
+        "network_requests": 1
+      },
+      {
+        "tile": "r07-c02",
+        "bbox": [
+          42.32229037,
+          -83.79903414,
+          42.3418941,
+          -83.77449629
+        ],
+        "workers": 3,
+        "phase": 1,
+        "ok": true,
+        "cache_hit": false,
+        "elements": 1121,
+        "osm_timestamp": "2026-12-01T20:58:13Z",
+        "response": {
+          "http_status": 200,
+          "content_type": "application/json",
+          "content_encoding": null,
+          "retry_after": null,
+          "body_bytes": 120678
+        },
+        "seconds": 1.04,
+        "network_requests": 1
+      },
+      {
+        "tile": "r07-c03",
+        "bbox": [
+          42.32229037,
+          -83.77449629,
+          42.3418941,
+          -83.74995843
+        ],
+        "workers": 3,
+        "phase": 1,
+        "ok": true,
+        "cache_hit": false,
+        "elements": 1038,
+        "osm_timestamp": "2026-12-01T20:58:13Z",
+        "response": {
+          "http_status": 200,
+          "content_type": "application/json",
+          "content_encoding": null,
+          "retry_after": null,
+          "body_bytes": 111299
+        },
+        "seconds": 1.121,
+        "network_requests": 1
+      },
+      {
+        "tile": "r07-c04",
+        "bbox": [
+          42.32229037,
+          -83.74995843,
+          42.3418941,
+          -83.72542057
+        ],
+        "workers": 3,
+        "phase": 1,
+        "ok": true,
+        "cache_hit": false,
+        "elements": 1113,
+        "osm_timestamp": "2026-12-01T20:58:13Z",
+        "response": {
+          "http_status": 200,
+          "content_type": "application/json",
+          "content_encoding": null,
+          "retry_after": null,
+          "body_bytes": 131975
+        },
+        "seconds": 1.123,
+        "network_requests": 1
+      },
+      {
+        "tile": "r07-c05",
+        "bbox": [
+          42.32229037,
+          -83.72542057,
+          42.3418941,
+          -83.70088271
+        ],
+        "workers": 3,
+        "phase": 1,
+        "ok": true,
+        "cache_hit": false,
+        "elements": 782,
+        "osm_timestamp": "2026-12-01T20:58:13Z",
+        "response": {
+          "http_status": 200,
+          "content_type": "application/json",
+          "content_encoding": null,
+          "retry_after": null,
+          "body_bytes": 93551
+        },
+        "seconds": 1.063,
+        "network_requests": 1
+      },
+      {
+        "tile": "r07-c06",
+        "bbox": [
+          42.32229037,
+          -83.70088271,
+          42.3418941,
+          -83.67634486
+        ],
+        "workers": 3,
+        "phase": 1,
+        "ok": true,
+        "cache_hit": false,
+        "elements": 875,
+        "osm_timestamp": "2026-12-01T20:58:13Z",
+        "response": {
+          "http_status": 200,
+          "content_type": "application/json",
+          "content_encoding": null,
+          "retry_after": null,
+          "body_bytes": 111376
+        },
+        "seconds": 1.477,
+        "network_requests": 1
+      },
+      {
+        "tile": "r07-c07",
+        "bbox": [
+          42.32229037,
+          -83.67634486,
+          42.3418941,
+          -83.651807
+        ],
+        "workers": 3,
+        "phase": 1,
+        "ok": true,
+        "cache_hit": false,
+        "elements": 1289,
+        "osm_timestamp": "2026-12-01T20:58:13Z",
+        "response": {
+          "http_status": 200,
+          "content_type": "application/json",
+          "content_encoding": null,
+          "retry_after": null,
+          "body_bytes": 150045
+        },
+        "seconds": 1.129,
+        "network_requests": 1
+      }
+    ]
+  },
+  "full_coverage": true,
+  "offline_replay": {
+    "seconds": 1.586,
+    "passes": 2,
+    "cache_hits": 98,
+    "network_requests": 0,
+    "identical_data": true,
+    "merged_sha256": "2a368608c14c057d5db65a7e78db721a849202bc7dbda9547dc28700c834329f"
+  },
+  "graph": {
+    "seconds": 0.751,
+    "unique_elements": 128753,
+    "nodes": 92250,
+    "directed_edges": 182554,
+    "nodes_reachable_from_center": 87899,
+    "routes": [
+      {
+        "destination": "West Ann Arbor",
+        "reachable": true,
+        "minutes": 3.115,
+        "snap_km": 0.014
+      },
+      {
+        "destination": "East Ann Arbor",
+        "reachable": true,
+        "minutes": 4.548,
+        "snap_km": 0.009
+      }
+    ]
+  },
+  "passed": true,
+  "completed_at": "2026-12-03T03:27:47.444408+00:00"
+}

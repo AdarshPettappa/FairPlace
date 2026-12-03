@@ -1,0 +1,542 @@
+{
+  "started_at": "2026-12-03T03:18:03.824847+00:00",
+  "endpoint": "https://ovp.dresel.systems/api-na/interpreter",
+  "provider_published_limit": 4,
+  "worker_order": [
+    3,
+    3
+  ],
+  "sample_tiles": [
+    "r03-c05",
+    "r05-c01",
+    "r01-c06",
+    "r02-c01",
+    "r02-c06",
+    "r06-c06",
+    "r07-c02",
+    "r02-c02",
+    "r01-c02",
+    "r01-c03"
+  ],
+  "query_timeout_seconds": 30,
+  "network_timeout_seconds": 30,
+  "automatic_retries": 0,
+  "client_cache_reads": false,
+  "successful_responses_cached": true,
+  "application_default_changed": false,
+  "limitations": [
+    "Small sample, not full-area preparation.",
+    "Provider-side caching and changing server load cannot be controlled."
+  ],
+  "phases": [
+    {
+      "phase": 1,
+      "workers": 3,
+      "wall_seconds": 10.154,
+      "query_timeout_seconds": 30,
+      "network_timeout_seconds": 30,
+      "observed_peak_active_requests": 3,
+      "successful": 10,
+      "failed": 0,
+      "requests": 10,
+      "results": [
+        {
+          "tile": "r01-c02",
+          "bbox": [
+            42.4209415,
+            -83.43743786,
+            42.43900271,
+            -83.41333571
+          ],
+          "workers": 3,
+          "phase": 1,
+          "ok": true,
+          "cache_hit": false,
+          "elements": 4802,
+          "osm_timestamp": "2026-12-01T20:58:13Z",
+          "response": {
+            "http_status": 200,
+            "content_type": "application/json",
+            "content_encoding": null,
+            "retry_after": null,
+            "body_bytes": 592217
+          },
+          "seconds": 1.59,
+          "network_requests": 1
+        },
+        {
+          "tile": "r01-c03",
+          "bbox": [
+            42.4209415,
+            -83.41333571,
+            42.43900271,
+            -83.38923357
+          ],
+          "workers": 3,
+          "phase": 1,
+          "ok": true,
+          "cache_hit": false,
+          "elements": 2257,
+          "osm_timestamp": "2026-12-01T20:58:13Z",
+          "response": {
+            "http_status": 200,
+            "content_type": "application/json",
+            "content_encoding": null,
+            "retry_after": null,
+            "body_bytes": 264515
+          },
+          "seconds": 1.236,
+          "network_requests": 1
+        },
+        {
+          "tile": "r01-c06",
+          "bbox": [
+            42.4209415,
+            -83.34102929,
+            42.43900271,
+            -83.31692714
+          ],
+          "workers": 3,
+          "phase": 1,
+          "ok": true,
+          "cache_hit": false,
+          "elements": 2514,
+          "osm_timestamp": "2026-12-01T20:58:13Z",
+          "response": {
+            "http_status": 200,
+            "content_type": "application/json",
+            "content_encoding": null,
+            "retry_after": null,
+            "body_bytes": 304931
+          },
+          "seconds": 3.222,
+          "network_requests": 1
+        },
+        {
+          "tile": "r02-c01",
+          "bbox": [
+            42.43900271,
+            -83.46154,
+            42.45706393,
+            -83.43743786
+          ],
+          "workers": 3,
+          "phase": 1,
+          "ok": true,
+          "cache_hit": false,
+          "elements": 4802,
+          "osm_timestamp": "2026-12-01T20:58:13Z",
+          "response": {
+            "http_status": 200,
+            "content_type": "application/json",
+            "content_encoding": null,
+            "retry_after": null,
+            "body_bytes": 560737
+          },
+          "seconds": 1.709,
+          "network_requests": 1
+        },
+        {
+          "tile": "r02-c02",
+          "bbox": [
+            42.43900271,
+            -83.43743786,
+            42.45706393,
+            -83.41333571
+          ],
+          "workers": 3,
+          "phase": 1,
+          "ok": true,
+          "cache_hit": false,
+          "elements": 3297,
+          "osm_timestamp": "2026-12-01T20:58:13Z",
+          "response": {
+            "http_status": 200,
+            "content_type": "application/json",
+            "content_encoding": null,
+            "retry_after": null,
+            "body_bytes": 395129
+          },
+          "seconds": 1.385,
+          "network_requests": 1
+        },
+        {
+          "tile": "r02-c06",
+          "bbox": [
+            42.43900271,
+            -83.34102929,
+            42.45706393,
+            -83.31692714
+          ],
+          "workers": 3,
+          "phase": 1,
+          "ok": true,
+          "cache_hit": false,
+          "elements": 3465,
+          "osm_timestamp": "2026-12-01T20:58:13Z",
+          "response": {
+            "http_status": 200,
+            "content_type": "application/json",
+            "content_encoding": null,
+            "retry_after": null,
+            "body_bytes": 433982
+          },
+          "seconds": 5.225,
+          "network_requests": 1
+        },
+        {
+          "tile": "r03-c05",
+          "bbox": [
+            42.45706393,
+            -83.36513143,
+            42.47512514,
+            -83.34102929
+          ],
+          "workers": 3,
+          "phase": 1,
+          "ok": true,
+          "cache_hit": false,
+          "elements": 3154,
+          "osm_timestamp": "2026-12-01T20:58:13Z",
+          "response": {
+            "http_status": 200,
+            "content_type": "application/json",
+            "content_encoding": null,
+            "retry_after": null,
+            "body_bytes": 374590
+          },
+          "seconds": 3.826,
+          "network_requests": 1
+        },
+        {
+          "tile": "r05-c01",
+          "bbox": [
+            42.49318636,
+            -83.46154,
+            42.51124757,
+            -83.43743786
+          ],
+          "workers": 3,
+          "phase": 1,
+          "ok": true,
+          "cache_hit": false,
+          "elements": 3312,
+          "osm_timestamp": "2026-12-01T20:58:13Z",
+          "response": {
+            "http_status": 200,
+            "content_type": "application/json",
+            "content_encoding": null,
+            "retry_after": null,
+            "body_bytes": 386338
+          },
+          "seconds": 7.529,
+          "network_requests": 1
+        },
+        {
+          "tile": "r06-c06",
+          "bbox": [
+            42.51124757,
+            -83.34102929,
+            42.52930879,
+            -83.31692714
+          ],
+          "workers": 3,
+          "phase": 1,
+          "ok": true,
+          "cache_hit": false,
+          "elements": 4429,
+          "osm_timestamp": "2026-12-01T20:58:13Z",
+          "response": {
+            "http_status": 200,
+            "content_type": "application/json",
+            "content_encoding": null,
+            "retry_after": null,
+            "body_bytes": 514001
+          },
+          "seconds": 1.924,
+          "network_requests": 1
+        },
+        {
+          "tile": "r07-c02",
+          "bbox": [
+            42.52930879,
+            -83.43743786,
+            42.54737,
+            -83.41333571
+          ],
+          "workers": 3,
+          "phase": 1,
+          "ok": true,
+          "cache_hit": false,
+          "elements": 3783,
+          "osm_timestamp": "2026-12-01T20:58:13Z",
+          "response": {
+            "http_status": 200,
+            "content_type": "application/json",
+            "content_encoding": null,
+            "retry_after": null,
+            "body_bytes": 431552
+          },
+          "seconds": 1.492,
+          "network_requests": 1
+        }
+      ]
+    },
+    {
+      "phase": 2,
+      "workers": 3,
+      "wall_seconds": 3.617,
+      "query_timeout_seconds": 30,
+      "network_timeout_seconds": 30,
+      "observed_peak_active_requests": 3,
+      "successful": 0,
+      "failed": 10,
+      "requests": 10,
+      "results": [
+        {
+          "tile": "r01-c02",
+          "bbox": [
+            42.4209415,
+            -83.43743786,
+            42.43900271,
+            -83.41333571
+          ],
+          "workers": 3,
+          "phase": 2,
+          "ok": false,
+          "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+          "response": {
+            "http_status": 200,
+            "content_type": "text/html; charset=utf-8",
+            "content_encoding": null,
+            "retry_after": null,
+            "body_bytes": 649,
+            "body_excerpt": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n    \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"en\" lang=\"en\">\n<head>\n  <meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\" lang=\"en\"/>\n  <title>OSM3S Response</title>\n</head>\n<body>\n\n<p>The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.</p>\n<p><strong style=\"color:#FF0000\">Error</strong>: runtime error: open64: 0 Success /osm3s_na_osm_base Dispatcher_Client::request_read_and_idx::duplicate_query </p>\n\n</body>\n</html>\n"
+          },
+          "seconds": 1.245,
+          "network_requests": 1
+        },
+        {
+          "tile": "r01-c03",
+          "bbox": [
+            42.4209415,
+            -83.41333571,
+            42.43900271,
+            -83.38923357
+          ],
+          "workers": 3,
+          "phase": 2,
+          "ok": false,
+          "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+          "response": {
+            "http_status": 200,
+            "content_type": "text/html; charset=utf-8",
+            "content_encoding": null,
+            "retry_after": null,
+            "body_bytes": 649,
+            "body_excerpt": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n    \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"en\" lang=\"en\">\n<head>\n  <meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\" lang=\"en\"/>\n  <title>OSM3S Response</title>\n</head>\n<body>\n\n<p>The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.</p>\n<p><strong style=\"color:#FF0000\">Error</strong>: runtime error: open64: 0 Success /osm3s_na_osm_base Dispatcher_Client::request_read_and_idx::duplicate_query </p>\n\n</body>\n</html>\n"
+          },
+          "seconds": 1.043,
+          "network_requests": 1
+        },
+        {
+          "tile": "r01-c06",
+          "bbox": [
+            42.4209415,
+            -83.34102929,
+            42.43900271,
+            -83.31692714
+          ],
+          "workers": 3,
+          "phase": 2,
+          "ok": false,
+          "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+          "response": {
+            "http_status": 200,
+            "content_type": "text/html; charset=utf-8",
+            "content_encoding": null,
+            "retry_after": null,
+            "body_bytes": 649,
+            "body_excerpt": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n    \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"en\" lang=\"en\">\n<head>\n  <meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\" lang=\"en\"/>\n  <title>OSM3S Response</title>\n</head>\n<body>\n\n<p>The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.</p>\n<p><strong style=\"color:#FF0000\">Error</strong>: runtime error: open64: 0 Success /osm3s_na_osm_base Dispatcher_Client::request_read_and_idx::duplicate_query </p>\n\n</body>\n</html>\n"
+          },
+          "seconds": 0.891,
+          "network_requests": 1
+        },
+        {
+          "tile": "r02-c01",
+          "bbox": [
+            42.43900271,
+            -83.46154,
+            42.45706393,
+            -83.43743786
+          ],
+          "workers": 3,
+          "phase": 2,
+          "ok": false,
+          "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+          "response": {
+            "http_status": 200,
+            "content_type": "text/html; charset=utf-8",
+            "content_encoding": null,
+            "retry_after": null,
+            "body_bytes": 649,
+            "body_excerpt": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n    \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"en\" lang=\"en\">\n<head>\n  <meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\" lang=\"en\"/>\n  <title>OSM3S Response</title>\n</head>\n<body>\n\n<p>The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.</p>\n<p><strong style=\"color:#FF0000\">Error</strong>: runtime error: open64: 0 Success /osm3s_na_osm_base Dispatcher_Client::request_read_and_idx::duplicate_query </p>\n\n</body>\n</html>\n"
+          },
+          "seconds": 0.957,
+          "network_requests": 1
+        },
+        {
+          "tile": "r02-c02",
+          "bbox": [
+            42.43900271,
+            -83.43743786,
+            42.45706393,
+            -83.41333571
+          ],
+          "workers": 3,
+          "phase": 2,
+          "ok": false,
+          "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+          "response": {
+            "http_status": 200,
+            "content_type": "text/html; charset=utf-8",
+            "content_encoding": null,
+            "retry_after": null,
+            "body_bytes": 649,
+            "body_excerpt": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n    \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"en\" lang=\"en\">\n<head>\n  <meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\" lang=\"en\"/>\n  <title>OSM3S Response</title>\n</head>\n<body>\n\n<p>The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.</p>\n<p><strong style=\"color:#FF0000\">Error</strong>: runtime error: open64: 0 Success /osm3s_na_osm_base Dispatcher_Client::request_read_and_idx::duplicate_query </p>\n\n</body>\n</html>\n"
+          },
+          "seconds": 0.892,
+          "network_requests": 1
+        },
+        {
+          "tile": "r02-c06",
+          "bbox": [
+            42.43900271,
+            -83.34102929,
+            42.45706393,
+            -83.31692714
+          ],
+          "workers": 3,
+          "phase": 2,
+          "ok": false,
+          "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+          "response": {
+            "http_status": 200,
+            "content_type": "text/html; charset=utf-8",
+            "content_encoding": null,
+            "retry_after": null,
+            "body_bytes": 649,
+            "body_excerpt": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n    \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"en\" lang=\"en\">\n<head>\n  <meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\" lang=\"en\"/>\n  <title>OSM3S Response</title>\n</head>\n<body>\n\n<p>The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.</p>\n<p><strong style=\"color:#FF0000\">Error</strong>: runtime error: open64: 0 Success /osm3s_na_osm_base Dispatcher_Client::request_read_and_idx::duplicate_query </p>\n\n</body>\n</html>\n"
+          },
+          "seconds": 0.894,
+          "network_requests": 1
+        },
+        {
+          "tile": "r03-c05",
+          "bbox": [
+            42.45706393,
+            -83.36513143,
+            42.47512514,
+            -83.34102929
+          ],
+          "workers": 3,
+          "phase": 2,
+          "ok": false,
+          "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+          "response": {
+            "http_status": 200,
+            "content_type": "text/html; charset=utf-8",
+            "content_encoding": null,
+            "retry_after": null,
+            "body_bytes": 649,
+            "body_excerpt": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n    \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"en\" lang=\"en\">\n<head>\n  <meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\" lang=\"en\"/>\n  <title>OSM3S Response</title>\n</head>\n<body>\n\n<p>The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.</p>\n<p><strong style=\"color:#FF0000\">Error</strong>: runtime error: open64: 0 Success /osm3s_na_osm_base Dispatcher_Client::request_read_and_idx::duplicate_query </p>\n\n</body>\n</html>\n"
+          },
+          "seconds": 0.883,
+          "network_requests": 1
+        },
+        {
+          "tile": "r05-c01",
+          "bbox": [
+            42.49318636,
+            -83.46154,
+            42.51124757,
+            -83.43743786
+          ],
+          "workers": 3,
+          "phase": 2,
+          "ok": false,
+          "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+          "response": {
+            "http_status": 200,
+            "content_type": "text/html; charset=utf-8",
+            "content_encoding": null,
+            "retry_after": null,
+            "body_bytes": 649,
+            "body_excerpt": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n    \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"en\" lang=\"en\">\n<head>\n  <meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\" lang=\"en\"/>\n  <title>OSM3S Response</title>\n</head>\n<body>\n\n<p>The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.</p>\n<p><strong style=\"color:#FF0000\">Error</strong>: runtime error: open64: 0 Success /osm3s_na_osm_base Dispatcher_Client::request_read_and_idx::duplicate_query </p>\n\n</body>\n</html>\n"
+          },
+          "seconds": 0.943,
+          "network_requests": 1
+        },
+        {
+          "tile": "r06-c06",
+          "bbox": [
+            42.51124757,
+            -83.34102929,
+            42.52930879,
+            -83.31692714
+          ],
+          "workers": 3,
+          "phase": 2,
+          "ok": false,
+          "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+          "response": {
+            "http_status": 200,
+            "content_type": "text/html; charset=utf-8",
+            "content_encoding": null,
+            "retry_after": null,
+            "body_bytes": 649,
+            "body_excerpt": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n    \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"en\" lang=\"en\">\n<head>\n  <meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\" lang=\"en\"/>\n  <title>OSM3S Response</title>\n</head>\n<body>\n\n<p>The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.</p>\n<p><strong style=\"color:#FF0000\">Error</strong>: runtime error: open64: 0 Success /osm3s_na_osm_base Dispatcher_Client::request_read_and_idx::duplicate_query </p>\n\n</body>\n</html>\n"
+          },
+          "seconds": 1.021,
+          "network_requests": 1
+        },
+        {
+          "tile": "r07-c02",
+          "bbox": [
+            42.52930879,
+            -83.43743786,
+            42.54737,
+            -83.41333571
+          ],
+          "workers": 3,
+          "phase": 2,
+          "ok": false,
+          "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+          "response": {
+            "http_status": 200,
+            "content_type": "text/html; charset=utf-8",
+            "content_encoding": null,
+            "retry_after": null,
+            "body_bytes": 649,
+            "body_excerpt": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n    \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"en\" lang=\"en\">\n<head>\n  <meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\" lang=\"en\"/>\n  <title>OSM3S Response</title>\n</head>\n<body>\n\n<p>The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.</p>\n<p><strong style=\"color:#FF0000\">Error</strong>: runtime error: open64: 0 Success /osm3s_na_osm_base Dispatcher_Client::request_read_and_idx::duplicate_query </p>\n\n</body>\n</html>\n"
+          },
+          "seconds": 0.878,
+          "network_requests": 1
+        }
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "workers": 3,
+      "requests": 20,
+      "successful": 10,
+      "failed": 10,
+      "total_wall_seconds": 13.771,
+      "median_request_seconds": 1.24,
+      "successful_tiles_per_minute": 43.57,
+      "observed_peak_active_requests": 3
+    }
+  ],
+  "completed_at": "2026-12-03T03:18:22.607125+00:00"
+}

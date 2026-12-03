@@ -1,0 +1,353 @@
+{
+  "checked_at": "2026-12-02T17:20:53.344073+00:00",
+  "endpoint": "https://maps.vk.com/osm/tools/overpass/api/interpreter",
+  "workers": 1,
+  "max_active_requests": 1,
+  "automatic_retries": 0,
+  "planned_tiles": 49,
+  "bbox": [
+    42.204668,
+    -83.823572,
+    42.3418941,
+    -83.651807
+  ],
+  "certificate_validation": "native-system-store",
+  "tiles": [
+    {
+      "id": "r04-c04",
+      "bbox": [
+        42.26347919,
+        -83.74995843,
+        42.28308291,
+        -83.72542057
+      ],
+      "ok": false,
+      "error": "TimeoutError: The read operation timed out",
+      "seconds": 20.547
+    },
+    {
+      "id": "r05-c04",
+      "bbox": [
+        42.28308291,
+        -83.74995843,
+        42.30268664,
+        -83.72542057
+      ],
+      "ok": false,
+      "error": "HTTPError: HTTP Error 504: Gateway Time-out",
+      "seconds": 0.907
+    },
+    {
+      "id": "r04-c03",
+      "bbox": [
+        42.26347919,
+        -83.77449629,
+        42.28308291,
+        -83.74995843
+      ],
+      "ok": true,
+      "cache_hit": false,
+      "elements": 4097,
+      "seconds": 9.296
+    },
+    {
+      "id": "r05-c03",
+      "bbox": [
+        42.28308291,
+        -83.77449629,
+        42.30268664,
+        -83.74995843
+      ],
+      "ok": true,
+      "cache_hit": false,
+      "elements": 2599,
+      "seconds": 9.038
+    },
+    {
+      "id": "r03-c04",
+      "bbox": [
+        42.24387546,
+        -83.74995843,
+        42.26347919,
+        -83.72542057
+      ],
+      "ok": true,
+      "cache_hit": false,
+      "elements": 4523,
+      "seconds": 10.15
+    },
+    {
+      "id": "r06-c04",
+      "bbox": [
+        42.30268664,
+        -83.74995843,
+        42.32229037,
+        -83.72542057
+      ],
+      "ok": true,
+      "cache_hit": false,
+      "elements": 3018,
+      "seconds": 7.001
+    },
+    {
+      "id": "r04-c05",
+      "bbox": [
+        42.26347919,
+        -83.72542057,
+        42.28308291,
+        -83.70088271
+      ],
+      "ok": true,
+      "cache_hit": false,
+      "elements": 3058,
+      "seconds": 17.652
+    },
+    {
+      "id": "r05-c05",
+      "bbox": [
+        42.28308291,
+        -83.72542057,
+        42.30268664,
+        -83.70088271
+      ],
+      "ok": true,
+      "cache_hit": false,
+      "elements": 4514,
+      "seconds": 7.171
+    },
+    {
+      "id": "r03-c03",
+      "bbox": [
+        42.24387546,
+        -83.77449629,
+        42.26347919,
+        -83.74995843
+      ],
+      "ok": true,
+      "cache_hit": false,
+      "elements": 3731,
+      "seconds": 11.597
+    },
+    {
+      "id": "r06-c03",
+      "bbox": [
+        42.30268664,
+        -83.77449629,
+        42.32229037,
+        -83.74995843
+      ],
+      "ok": true,
+      "cache_hit": false,
+      "elements": 2300,
+      "seconds": 10.445
+    },
+    {
+      "id": "r04-c02",
+      "bbox": [
+        42.26347919,
+        -83.79903414,
+        42.28308291,
+        -83.77449629
+      ],
+      "ok": false,
+      "error": "TimeoutError: The read operation timed out",
+      "seconds": 20.423
+    },
+    {
+      "id": "r02-c04",
+      "bbox": [
+        42.22427173,
+        -83.74995843,
+        42.24387546,
+        -83.72542057
+      ],
+      "ok": true,
+      "cache_hit": false,
+      "elements": 5466,
+      "seconds": 14.08
+    },
+    {
+      "id": "r05-c02",
+      "bbox": [
+        42.28308291,
+        -83.79903414,
+        42.30268664,
+        -83.77449629
+      ],
+      "ok": true,
+      "cache_hit": false,
+      "elements": 3338,
+      "seconds": 7.047
+    },
+    {
+      "id": "r07-c04",
+      "bbox": [
+        42.32229037,
+        -83.74995843,
+        42.3418941,
+        -83.72542057
+      ],
+      "ok": false,
+      "error": "TimeoutError: The read operation timed out",
+      "seconds": 20.428
+    },
+    {
+      "id": "r03-c05",
+      "bbox": [
+        42.24387546,
+        -83.72542057,
+        42.26347919,
+        -83.70088271
+      ],
+      "ok": false,
+      "error": "HTTPError: HTTP Error 504: Gateway Time-out",
+      "seconds": 0.976
+    },
+    {
+      "id": "r06-c05",
+      "bbox": [
+        42.30268664,
+        -83.72542057,
+        42.32229037,
+        -83.70088271
+      ],
+      "ok": true,
+      "cache_hit": false,
+      "elements": 4003,
+      "seconds": 8.171
+    },
+    {
+      "id": "r04-c06",
+      "bbox": [
+        42.26347919,
+        -83.70088271,
+        42.28308291,
+        -83.67634486
+      ],
+      "ok": false,
+      "error": "HTTPError: HTTP Error 504: Gateway Time-out",
+      "seconds": 0.88
+    },
+    {
+      "id": "r02-c03",
+      "bbox": [
+        42.22427173,
+        -83.77449629,
+        42.24387546,
+        -83.74995843
+      ],
+      "ok": true,
+      "cache_hit": false,
+      "elements": 3916,
+      "seconds": 8.428
+    },
+    {
+      "id": "r05-c06",
+      "bbox": [
+        42.28308291,
+        -83.70088271,
+        42.30268664,
+        -83.67634486
+      ],
+      "ok": true,
+      "cache_hit": false,
+      "elements": 4108,
+      "seconds": 7.192
+    },
+    {
+      "id": "r07-c03",
+      "bbox": [
+        42.32229037,
+        -83.77449629,
+        42.3418941,
+        -83.74995843
+      ],
+      "ok": true,
+      "cache_hit": false,
+      "elements": 1038,
+      "seconds": 9.839
+    },
+    {
+      "id": "r03-c02",
+      "bbox": [
+        42.24387546,
+        -83.79903414,
+        42.26347919,
+        -83.77449629
+      ],
+      "ok": true,
+      "cache_hit": false,
+      "elements": 2664,
+      "seconds": 13.386
+    },
+    {
+      "id": "r01-c04",
+      "bbox": [
+        42.204668,
+        -83.74995843,
+        42.22427173,
+        -83.72542057
+      ],
+      "ok": false,
+      "error": "HTTPError: HTTP Error 504: Gateway Time-out",
+      "seconds": 0.928
+    },
+    {
+      "id": "r06-c02",
+      "bbox": [
+        42.30268664,
+        -83.79903414,
+        42.32229037,
+        -83.77449629
+      ],
+      "ok": false,
+      "error": "TimeoutError: The read operation timed out",
+      "seconds": 20.418
+    },
+    {
+      "id": "r04-c01",
+      "bbox": [
+        42.26347919,
+        -83.823572,
+        42.28308291,
+        -83.79903414
+      ],
+      "ok": false,
+      "error": "HTTPError: HTTP Error 504: Gateway Time-out",
+      "seconds": 0.851
+    }
+  ],
+  "stop_reason": "Stopped after three consecutive failures to avoid hammering the provider.",
+  "first_pass": {
+    "seconds": 299.394,
+    "network_requests": 24,
+    "cache_hits": 0,
+    "successful_tiles": 15,
+    "full_coverage": false
+  },
+  "offline_replay": {
+    "seconds": 0.176,
+    "cache_hits": 15,
+    "network_requests": 0,
+    "identical_data": true
+  },
+  "graph": {
+    "unique_elements": 48973,
+    "nodes": 37474,
+    "directed_edges": 73532,
+    "nodes_reachable_from_center": 23456,
+    "routes": [
+      {
+        "destination": "West Ann Arbor",
+        "snap_km": 0.014,
+        "network_minutes": 2.76
+      },
+      {
+        "destination": "East Ann Arbor",
+        "snap_km": 0.009,
+        "network_minutes": null
+      }
+    ]
+  },
+  "completed_at": "2026-12-02T17:25:53.327465+00:00"
+}

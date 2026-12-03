@@ -1,0 +1,15 @@
+.inventory-panel{margin:0 0 24px;padding:14px;border:1px solid var(--line);border-radius:7px;background:#f3f6ef}
+.inventory-panel summary{font-size:.875rem;font-weight:650;cursor:pointer;color:var(--green)}
+.inventory-panel>p{font-size:.875rem;color:var(--muted);line-height:1.7;margin:12px 0}
+.inventory-item{position:relative;padding:14px 0;border-top:1px solid var(--line)}
+.inventory-item>strong{display:block;font-size:.9375rem;color:var(--green);margin-bottom:6px}
+.inventory-item p{font-size:.875rem;color:var(--muted);margin:6px 0;line-height:1.6}
+.inventory-item a{font-size:.875rem}
+.inventory-role{display:inline-block;font-size:.75rem;letter-spacing:.5px;background:#e2eedc;color:#315e39;padding:3px 7px;border-radius:4px;margin-bottom:5px}
+.inventory-role.context{background:#e8e8ec;color:#555967}
+.inventory-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 35px}
+.legend-context{width:8px;height:8px;border:1px solid white;border-radius:50%;background:#777b89}
+.map-card:has(#context-legend:not([hidden])) .map-summary{bottom:82px}
+@media(max-width:760px){.inventory-grid{grid-template-columns:1fr}}
+
+#inventory-upload{margin-bottom:22px}#inventory-upload input[type=file]{display:block;max-width:100%;font-size:.875rem;margin:12px 0}#inventory-upload label{display:block;font-weight:600}#inventory-upload summary{font-size:1rem}
