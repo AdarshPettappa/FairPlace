@@ -321,19 +321,6 @@ fairplace/
 └── README.md
 ```
 
-## Development Roadmap
-
-- [ ] Implement geographic data ingestion and preprocessing
-- [ ] Construct road-network travel-time matrices
-- [ ] Implement greedy facility selection
-- [ ] Implement population-weighted p-median optimization
-- [ ] Implement equity-aware CVaR optimization
-- [ ] Develop automated evaluation and robustness experiments
-- [ ] Expose optimization functionality through Flask APIs
-- [ ] Build an interactive React + MapLibre dashboard
-- [ ] Add integration tests and performance benchmarks
-- [ ] Document experimental results and key findings
-
 ## Research Goals
 
 The project investigates three questions:
@@ -348,6 +335,3 @@ FairPlace aims to produce a reproducible, data-driven framework for evaluating t
 
 **Adarsh Pettappa**
 
-M.S. Computer Science — University of Michigan
-
-Focus: Software Engineering, Backend Systems, Distributed Systems, and Optimization
