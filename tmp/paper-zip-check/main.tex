@@ -1,0 +1,299 @@
+\documentclass[10pt,twocolumn,letterpaper]{article}
+\usepackage[left=0.75in,right=0.75in,top=0.65in,bottom=0.65in,columnsep=0.25in]{geometry}
+\usepackage{amsmath,amssymb,graphicx,booktabs,tabularx,microtype}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+\usepackage[numbers,sort&compress]{natbib}
+\renewcommand{\bibfont}{\footnotesize}
+\setlength{\bibsep}{3pt}
+\usepackage[font=small,labelfont=bf]{caption}
+\setlength{\parindent}{1em}
+\setlength{\parskip}{0pt}
+\setlength{\textfloatsep}{12pt plus 2pt minus 2pt}
+\setlength{\floatsep}{10pt plus 2pt minus 2pt}
+\setcounter{topnumber}{3}
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\textfraction}{0.08}
+\renewcommand{\floatpagefraction}{0.75}
+\emergencystretch=1em
+\title{\Large\bfseries FairPlace: Engineering and Evaluating an Equity-Aware\linebreak Food-Pickup Location System}
+\author{Adarsh Pettappa\\University of Michigan\\\texttt{padarsh@umich.edu}}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+Choosing a few new food-distribution sites requires balancing average accessibility against the journeys of residents who remain farthest from assistance. We present FairPlace, an implemented geospatial decision-support website and reproducible Detroit-area pilot. The system combines aggregate population and vehicle-access estimates, source-documented existing services, OpenStreetMap roads, and plausible community venues. It compares population-weighted p-median, greedy coverage, and a mean--conditional-value-at-risk objective over a bounded candidate set. Its principal contribution is an auditable implementation and evaluation, rather than a new facility-location algorithm. Development exposed consequential systems problems: overloaded public road providers, certificate-chain failures, unreliable parallel requests, incomplete food-service inventories, and a walking point incorrectly snapped to a golf-cart network. We describe the experiments and corrections rather than treating these failures as incidental. In Dearborn, 25 tract representatives model 107,423 residents, with five existing services and 16 candidate venues. For three new sites, the balanced walking plan reduces the worst-decile mean from 47.76 to 39.02 minutes while increasing the overall mean from 20.87 to 21.02 minutes. However, coverage and low-vehicle-group outcomes can worsen. Three hundred perturbed datasets expose substantial variation in exact selected sites. The artifact includes 86 passing Python checks, 27 component tests, and locally verified production-server restart recovery. We conclude with the distinction between using aggregate data, securing a service, and providing a formal privacy guarantee.
+\end{abstract}
+
+\section{Introduction}
+Food-assistance organizations often have resources for only a few additional pickup locations. Choosing sites near large population concentrations can improve the average journey while leaving smaller or geographically separated neighborhoods with long trips. Choosing only for the longest journeys can instead impose costs elsewhere. A useful planning system should expose this trade-off and make its assumptions inspectable, rather than present a single map as an authoritative answer.
+
+FairPlace investigates this problem through a complete implementation: a guided website, public-data adapters, street-network routing, baseline and equity-aware optimizers, comparison views, and a separate reproducible experiment suite. A user selects an area, confirms its boundary, chooses a site budget and travel mode, and adjusts the emphasis on the longest journeys. New sites supplement existing services. The website explains data provenance and exports recommendations for inspection. It also provides a synthetic example that is explicitly separated from live analysis.
+
+The central research question is whether emphasizing the worst-served portion of the population improves modeled accessibility without an unacceptable average-time increase, and whether the resulting locations remain useful when inputs change. ``Unacceptable'' is a community judgment, not a threshold supplied by the optimizer. We therefore report travel-time trade-offs, threshold coverage, vehicle-access group outcomes, selection stability, and performance loss under changed inputs. A decrease in one measure does not establish that a plan is universally fair.
+
+The project initially proposed Washtenaw County as its case study. The implemented research pilot moved to Dearborn following a request to focus on the Detroit area. Dearborn was chosen before inspecting optimization outcomes because it offers a clear municipal boundary, geographic spread, tract-level data, and a city-published food-assistance directory. This scope change is documented; the results do not constitute a completed Washtenaw County study. Ann Arbor remained an important engineering test area, and Oxford served as a limited international pipeline check.
+
+The project's contribution is implementation-driven. First, it joins heterogeneous public sources into a consistent, eligibility-aware travel model without fabricating a service baseline when data are missing. Second, it turns an unreliable sequence of large public API calls into resumable, bounded, and auditable data preparation. Third, it compares deterministic plans against reoptimized alternatives under controlled stress assumptions. Fourth, it connects correctness tests and deployment mechanisms to the actual application's failure modes. None of these claims implies algorithmic novelty in facility location or a new formal privacy mechanism.
+
+The resulting findings are mixed and useful. For three walking sites, the balanced objective improves the worst-decile mean by 18.3\% relative to p-median at a 0.7\% mean-time increase. Yet the population within 15 minutes decreases, and the low-vehicle-access group does not automatically benefit. For three driving sites, the improvement is smaller in absolute terms, and the exact balanced site set survives only 7 of 50 joint stress trials. These observations motivate using FairPlace to compare a shortlist and identify questions for local validation, rather than to announce sites ready to open.
+
+\section{Related Work and Positioning}
+Classical network location separates median objectives, which minimize aggregate travel cost, from center objectives concerned with the largest burden. Hakimi's work established foundational graph-location formulations \cite{hakimi}. FairPlace uses a discrete, population-weighted p-median baseline over mapped candidate venues. Its greedy alternative incrementally maximizes population covered within a time threshold. These baselines represent different operational priorities and should not be expected to select identical facilities.
+
+Equity-aware facility location is established research. Horton et al. develop a scalable equitable-location approach using the Kolm--Pollak equally distributed equivalent, including transportation applications \cite{horton}. Their work emphasizes that the equity measure and computational formulation matter. FairPlace uses a different, readily explained upper-tail objective and deliberately restricts the candidate set to keep exhaustive comparison practical. It does not claim the scalability or objective equivalence of that formulation.
+
+Digehsara et al. study equity-driven facility location under demand uncertainty using a two-stage robust framework and column-and-constraint-generation algorithms \cite{digehsara}. FairPlace's uncertainty experiments answer a narrower question: how do already selected deterministic plans perform after assumed perturbations, compared with a fresh deterministic optimum? This is post-selection stress evaluation, not a two-stage robust optimizer. Its ranges are analyst choices rather than empirically calibrated uncertainty sets.
+
+OSMnx illustrates the value of reproducible OpenStreetMap acquisition and street-network analysis \cite{boeing}. FairPlace implements a smaller custom adapter and Dijkstra router, rather than using OSMnx as a dependency. This choice keeps the pilot's processing steps visible, but leaves important capabilities unmodeled, including turn restrictions, transit, elevation, and verified entrances. The implementation is therefore not a replacement for a mature routing engine.
+
+The privacy connection is equally specific. Differential privacy constrains how much an individual's participation can change an output distribution \cite{dworkroth}. Aggregate inputs and secured deployment do not by themselves establish this property. FairPlace currently consumes public aggregate data and does not solicit beneficiary records. Its contribution to a privacy-focused course lies in analyzing the system's data flows, minimizing collection, and distinguishing robustness, security, and formal privacy. Section~\ref{sec:privacy} makes those boundaries explicit.
+
+\section{Problem and Access Model}
+Let $i\in I$ index demand representatives, $j\in J$ candidate new sites, and $e\in E$ eligible existing services. Each representative has population weight $w_i>0$. For a selected travel mode, $t_{ij}$ is the modeled time from demand $i$ to candidate $j$, and $b_i$ is the minimum eligible existing-service time. A plan $S\subseteq J$ opens $p$ sites, yielding
+\begin{equation}
+ a_i(S)=\min\{b_i,\min_{j\in S}t_{ij}\},\qquad
+ \mu(S)=\frac{\sum_i w_i a_i(S)}{\sum_i w_i}.
+\end{equation}
+Existing services remain available in every comparison. With no opening cost or capacity limit, adding a site cannot increase any resident point's nearest-site time. Selecting exactly $p$ is therefore compatible with an ``at most $p$'' budget whenever sufficient candidates exist, although ties may make some sites redundant.
+
+\subsection{Three selection rules}
+The p-median baseline minimizes $\mu(S)$. The coverage baseline greedily adds the site with the largest incremental population within threshold $\tau$, breaking ties by mean time and then a deterministic index. Coverage is
+\begin{equation}
+ C_\tau(S)=\frac{\sum_i w_i\,\mathbf{1}[a_i(S)\leq\tau]}{\sum_i w_i}.
+\end{equation}
+The equity-aware plan minimizes a weighted combination of the mean and the upper-tail mean:
+\begin{equation}
+ F_\lambda(S)=(1-\lambda)\mu(S)+\lambda\,\mathrm{CVaR}_{0.9}(a(S)).
+\end{equation}
+Here $\lambda\in[0,1]$, with $\lambda=0$ reproducing p-median and $\lambda=0.5$ denoting the balanced plan. In discrete population-weighted data, CVaR is the mean of the largest 10\% of population mass. The implementation sorts times in descending order and includes fractional weight at the cutoff, rather than simply taking the largest few tracts. This distinction matters when tract populations differ substantially.
+
+All methods use the same demand points, candidate subset, existing services, and travel matrices. Exact enumeration evaluates every size-$p$ combination for both the mean and equity objectives. Budgets are $p\in\{1,2,3,5\}$. At 16 retained candidates the largest search is $\binom{16}{5}=4,368$ combinations, making a solver dependency unnecessary for this pilot. The proposal named OR-Tools; the implemented substitution is exact for this bounded subset, not for all venues in the city. Candidate reduction can exclude a better solution and is a substantive limitation, not merely a runtime detail.
+
+\subsection{Metrics and penalties}
+The website reports mean time, population-weighted 90th percentile, CVaR90, coverage, and group means for tracts above or below a 15\% no-vehicle-household cutoff. Vehicle ownership is a neighborhood indicator; it does not identify an individual's transport mode. Walking and driving are separate scenarios, not inferred personal assignments. A household-vehicle ratio is also not identical to the share of residents without cars.
+
+Unreachable paths and trips reaching 240 minutes receive a 240-minute optimization penalty. That value is artificial and must never be described as an observed journey. Results report affected population so the penalty's influence is visible. A later routing audit demonstrated why this safeguard alone is insufficient: a formally labeled penalty can still dominate an otherwise interpretable tail statistic. Correct routing and explicit failure reporting are both necessary.
+
+\section{System Implementation}
+\subsection{Website and service architecture}
+Figure~\ref{fig:architecture} summarizes the implemented flow. The browser is a guided HTML/JavaScript website rather than the originally proposed React dashboard. Flask validates area tokens and settings, and returns background-job identifiers immediately. Polling exposes preparation progress while expensive downloads and routing run outside HTTP request threads. The interface separates area confirmation, site budget, travel mode, equity priority, and threshold choices. Changing optimization preferences can reuse a prepared matrix; changing mode or inventory changes the preparation identity.
+
+\begin{figure}[t]
+\centering\includegraphics[width=\columnwidth]{figures/architecture.png}
+\caption{Implemented service flow. The production variant persists jobs in SQLite and enforces one analysis process; disk caches serve both preparation and reruns.}
+\label{fig:architecture}
+\end{figure}
+
+The map uses Leaflet for research overlays and a MapLibre vector background with custom light/dark styles. The display provider is separate from the server's road-analysis provider. This avoids confusing attractive map rendering with evidence that the analysis graph is complete. A vector-loading or WebGL failure falls back to raster tiles; if Leaflet is unavailable, a schematic remains usable. Dark-mode preferences persist across the main site, methodology pages, and Blog. The study report adds concise public explanations with expandable methods and downloadable evidence.
+
+The browser's asynchronous behavior required explicit defensive work. Late search, preparation, or analysis responses must not reopen a plan after the user resets or selects a different area. Mode changes cancel superseded preparation at the next progress update, retaining valid downloads. Duplicate pending requests share a job instead of creating repeated work. Failed providers produce visible errors, and live analysis never silently substitutes the synthetic example. These behaviors are important because an apparently responsive interface can otherwise display results for stale settings.
+
+\subsection{Demand and geographic scope}
+The US pipeline obtains 2024 ACS five-year population and household vehicle-access estimates and joins matching TIGERweb tract representative coordinates \cite{acs,tiger}. Only tracts whose representatives lie inside the selected polygon are included, with polygon holes respected. Their full populations are assigned to those points. This is an approximation to municipal demand, not exact clipping of population to the boundary or a household-level map. The pilot accepts bounded areas up to 2,500~km$^2$ and 180 tract representatives.
+
+The international extension uses WorldPop 2020 constrained, UN-adjusted population grids at approximately 1~km resolution, recording the selected asset and year \cite{worldpop}. Positive cells whose centers lie within the polygon are grouped to at most 180 representatives while preserving modeled population. Missing vehicle-access data remain missing. Raster files have a size cap and region selection checks continent-extract polygons. The global search interface therefore does not establish globally validated recommendations; coverage, inventory, and road quality must still be checked locally.
+
+The original Washtenaw focus shaped early testing and an Ann Arbor directory inventory. The Dearborn experiment is a separate frozen study, not a claim that searching Dearborn in the general planner automatically loads identical research inputs. This separation preserves a stable evaluation while allowing the interactive website to refresh public data. It also prevents a report from changing merely because a disk cache expires.
+
+\subsection{Existing services versus potential venues}
+OSM libraries, community centers, town halls, and places of worship are potential venues, not automatically food pantries. Existing services are identified separately using explicit food-assistance tags and source inventories. Nearby aliases are deduplicated so a church already hosting a documented distribution is not suggested again as a new site under its building name. Eligibility can mask a service for particular tract populations; prepared meals and restricted programs are not universally credited as grocery pickup.
+
+The Dearborn inventory uses municipal and operator sources \cite{dearborn,goodshepherd}. Five addresses were geocoded and retained: Good Shepherd's community pantry, a mobile drive-up distribution, St.~Vincent de Paul, Eternal Light, and Salvation Army. Three are in neighboring Dearborn Heights but within the study's near-boundary allowance. Their inclusion acknowledges that residents may cross the municipal line. Addresses use geocoding estimates, not surveyed entrances, and inclusion does not confirm current operation or general eligibility.
+
+A listed community-fridge address could not be uniquely matched and was excluded rather than assigned a guessed coordinate. A dated one-off event, a student-restricted pantry, and unlocated directory links were not generalized into public grocery service. An OSM Gleaners distribution-center listing was retained in raw acquisition evidence but excluded from the primary study because reviewed sources did not establish public grocery pickup. These decisions illustrate why a tag search alone is not a credible baseline inventory.
+
+Candidate screening also found that the Bryant and Esper library branches were listed as closed for renovations \cite{library}. They were removed before the bounded geographic subset was formed. The remaining 38 mapped candidates were reduced deterministically to 16 spatially spread venues. Most are plausible community buildings whose participation remains unconfirmed. The study makes no claim of a fully vetted candidate set, sufficient capacity, appropriate food provision, or permission to operate.
+
+\subsection{Road graphs and travel matrices}
+The adapter builds directed OSM graphs and computes shortest paths using Dijkstra's algorithm. Driving respects mapped one-way tags and numeric speed limits, with documented class-based fallback speeds. Walking uses 4.8~km/h and a separate graph. Demand points and facilities connect to their nearest retained node using straight-line distance at walking speed; a snap beyond 2~km fails explicitly. These connectors are approximations and do not verify an entrance, a safe crossing, or the absence of fences.
+
+Road acquisition buffers the study area before partitioning so routes may cross its boundary. For each destination, reverse-graph Dijkstra distances recover demand-to-site paths without recomputing a search for every demand point. Travel matrices are independent of site budget, equity weight, and coverage threshold, so a prepared snapshot can support many comparisons. All source and mode differences relevant to preparation belong in its cache identity.
+
+\section{Engineering Reliable Public-Data Preparation}
+\subsection{Provider failures were measured, not guessed}
+Early development was dominated by live-road acquisition. A small request to the default German Overpass endpoint returned HTTP~502 with a capacity/queue message, even with a single worker. Private.coffee requests timed out. Switching to the VK endpoint first exposed a certificate-chain verification failure on the Windows environment; using the native certificate store through \texttt{truststore} resolved that connection problem without disabling verification. A larger response could then be parsed into a real graph.
+
+\begin{table}[t]
+\centering\small
+\caption{Selected dated provider observations. Queries and extents differ; these are diagnostic examples, not a provider speed ranking.}
+\label{tab:providers}
+\begin{tabularx}{\columnwidth}{@{}lXr@{}}\toprule
+Provider / case & Observed result & Seconds\\\midrule
+German, tiny GET & HTTP 502, capacity message & 0.63\\
+Private.coffee, tiny GET & Client read timeout & 20.44\\
+VK, initial tiny GET & Certificate verification failure & 0.48\\
+VK, medium, native trust & Success, 35,134 elements & 12.44\\
+VK, full Ann Arbor & HTTP 504 & 0.97\\
+Dresel, three small tiles & Three successes & 1.33--1.94\\\bottomrule
+\end{tabularx}
+\end{table}
+
+Success on the medium VK extent did not imply success on the full Ann Arbor query: the latter returned a 504 in 0.97~s. Increasing both the query execution budget and client timeout to 30~s did not eliminate failures. These are different limits. The query budget controls server execution; the client timeout constrains network waits; a gateway can fail independently and earlier. An upstream 504 is not evidence that the application's own 30-second timer expired.
+
+Concurrency was therefore benchmarked before changing defaults. In an initial VK four-tile sequence with worker order 1, 2, 2, 1, successes were 3/4, 2/4, 4/4, and 4/4. A five-worker trial later succeeded on only 2 of 10 requests. With both timeouts raised to 30~s, a five-worker phase improved to 7/10, while a sequential phase still failed twice in eight requests. Parallelism was not the only explanation; server load, queueing, extent, and caching also mattered.
+
+Dresel's regional service provided a better basis for continued experiments. Its published policy limits parallel queries per IP and region and warns that availability is not guaranteed \cite{dresel}. Small tests with one and two workers initially succeeded on all ten requests, while later concurrent batches varied. A three-worker batch achieved 10/10 and an immediate repeated batch 0/10. Follow-up tests changed sampling and inspected response details. The logs do not isolate a universal cause; nominal slot availability and a successful first batch were insufficient to establish sustained throughput. The implementation ultimately caps road work at four requests and avoids simultaneous cross-provider fallback.
+
+\subsection{Partitioning, completeness, and replay}
+Large requests were replaced with smaller, independently cached sections. The study-area buffer is applied once before splitting, not added repeatedly to each tile. Responses are merged by OSM element identity. Partial JSON, server remarks, malformed payloads, and corrupt cache hashes are rejected. An incomplete network is not passed to the optimizer simply because some routes can be computed from it.
+
+This distinction mattered in the VK sequential-cache diagnostic. Fifteen of 49 planned tiles were saved after 24 requests and about 299~s, before the diagnostic stopped. Offline replay correctly reused those 15 tiles, but the resulting graph was incomplete. Successful replay established cache integrity, not adequate geographic coverage. A later Dresel full-area experiment downloaded all 49 sections with three workers in 34.235~s; two offline passes used 98 cache hits and zero network calls in 1.586~s. The full graph contained 92,250 nodes and 182,554 directed edges.
+
+\begin{table}[t]
+\centering\small
+\caption{Ann Arbor section tuning with four workers. Every listed run recovered the same 128,753 merged elements and matching graph. The 16-section observation was from a preceding run.}
+\label{tab:tiles}
+\begin{tabular}{@{}rrr@{}}\toprule
+Sections & Download wall time (s) & Successful requests\\\midrule
+12 & 16.412 & 12/12\\
+13 & 14.039 & 13/13\\
+14 & 18.766 & 14/14\\
+15 & 20.859 & 15/15\\
+16 (earlier) & 15.322 & 16/16\\\bottomrule
+\end{tabular}
+\end{table}
+
+Fewer requests did not always mean less wall time. A four-worker 16-section run took 15.322~s, whereas nine larger sections took 20.563~s. Larger queries can take longer or become stragglers, reducing parallel utilization. Follow-up tests of 12--15 sections selected 13 as a practical observed setting (Table~\ref{tab:tiles}). This is empirical tuning on uncontrolled public infrastructure, not proof of an optimal partition. The production layout uses strips containing 4, 4, and 5 sections; large areas subdivide oversized sections further.
+
+The downloader saves each valid response immediately. It stops after repeated completed-request failures or a five-minute pass budget, while allowing already running requests to finish and save useful work. A later attempt resumes missing sections. No policy can make the first download instantaneous: caching removes repeated work, not the cold-start acquisition requirement. Progress messages distinguish cached, downloaded, and missing sections so users can see what remains.
+
+\subsection{Bounded caches and prepared reuse}
+Road and prepared-matrix caches use bounded storage and least-recently-used eviction. Each new entry receives a fixed expiration uniformly between 23 and 24 hours. Reads update recency without extending freshness. The road cache is capped at 1~GB, prepared matrices at 256~MB, and population rasters at 256~MB. General public-data JSON is separately bounded at 128~MB. Mode, area, inventory, and relevant routing-code changes prevent incompatible prepared reuse.
+
+Prepared snapshots avoid population requests, road parsing, graph construction, and routing when only optimization preferences change. In a saved Ann Arbor timing check, prepared-cache requests completed at the API in 0.146 and 0.060~s with zero road requests; corresponding server analysis times were 0.032 and 0.015~s. These are warm runs on another area, not Dearborn cold-start timings or deployment latency guarantees. The distinction prevents an attractive cached demo from obscuring first-use costs.
+
+\section{Experimental Methodology}
+\subsection{Frozen Dearborn inputs}
+The main study uses 25 tract representatives totaling 107,423 residents, five source-documented existing services, and the same 16 retained candidates in both travel modes. These are whole-tract represented populations, not an independently established exact city total. The protocol fixes budgets 1, 2, 3, and 5; equity weights 0, 0.25, 0.5, 0.75, and 1; and a 15-minute coverage threshold. Forty equity-weight configurations plus sixteen baseline configurations yield 56 nominal comparisons. Some configurations coincide by construction or select the same sites; they are not 56 independent statistical observations.
+
+Research snapshots preserve population, locations, matrices, source metadata, code hashes, and protocol identity outside the expiring website cache. Subsequent analyses run offline. A vectorized exhaustive evaluator accelerates repeated experiments and is checked against the website's independent enumeration on small randomized instances, including fractional-tail CVaR. Floating-point tolerances and deterministic tie ordering avoid declaring a numerical tie to be a substantive methodological difference.
+
+\subsection{Perturbations and stability}
+We create 50 replicates for each of demand-only, travel-only, and joint perturbations in each mode: 300 perturbed datasets. Seed 598 is used for walking and 599 for driving. Demand receives independent raw multipliers drawn uniformly from $[0.8,1.2]$, then is renormalized to preserve total population. The normalization means final individual multipliers need not remain within that raw interval. This tests changed spatial allocation, not population-growth forecasting.
+
+Travel perturbations multiply all destinations for a demand point by a common neighborhood factor in $[0.8,1.2]$ and each destination by a factor in $[0.9,1.1]$. Existing and new sites are both perturbed; unchanged 240-minute penalties remain penalties. These factors allow correlated changes within a neighborhood and relative changes among destinations. They do not simulate traffic on road edges or recompute a physically consistent road network. The ranges are stress assumptions, not calibrated confidence bounds.
+
+Each perturbed dataset is evaluated across all budgets and equity weights, producing 6,000 policy evaluations summarized in 120 rows. For each, we both reoptimize and evaluate the original nominal plan under the same changed inputs. Exact-set stability measures the fraction of trials reproducing the original site set. Jaccard overlap measures partial agreement. Regret is the original plan's perturbed objective minus the reoptimized objective, reported in objective-minute units. It is not an additional per-person observed trip duration.
+
+Two additional sensitivities yield 80 comparisons. A conservative inventory retains only the operator-documented Good Shepherd pantry, removing uncertain listings. This is a stress case, not a newly verified true inventory. A vehicle-policy sensitivity doubles optimization weights in tracts at or above the no-vehicle cutoff, then reports outcomes under the original population weights. This separates a policy choice in selection from a changed evaluation population.
+
+\subsection{Routing correction as a controlled revision}
+The initial walking matrix assigned one tract, representing 3,046 residents (2.84\%), a 240-minute penalty to every available destination. Investigation showed the tract point snapped about 21~m to a 735-node isolated golf-course component. Its incident OSM way was tagged \texttt{golf=cartpath} without explicit pedestrian access. Cart paths need not connect to public roads \cite{cartpath}. This was a graph/snap artifact, not evidence that the tract's residents actually faced four-hour walks.
+
+The corrected rule excludes golf-cart paths from walking unless explicit \texttt{foot=yes}, \texttt{designated}, or \texttt{permissive} access is mapped; ordinary denials still apply. The point then snaps about 78~m to a connected residential road. The original snapshots and results were archived. Using frozen OSM elements, the walking matrices and experiments were regenerated without changing population, candidate identities, inventory, or study geometry. All 25 demand points now reach at least one site, and nominal plans have zero penalized population. This fixes the computational artifact while retaining the connector approximation: entrances and physical barriers remain unverified.
+
+\section{Results and Supporting Evidence}
+\subsection{Accessibility and the price of tail improvement}
+Before new sites, the walking scenario has mean 36.57 minutes, CVaR90 68.28 minutes, and 10.6\% coverage. Driving has mean 4.63 minutes and CVaR90 6.95 minutes, with all represented residents already within 15 minutes. These are simplified modeled times and service-availability assumptions. In particular, short driving times do not establish that residents possess a vehicle or can use every service.
+
+\begin{table*}[t]
+\centering\small
+\caption{Corrected Dearborn results. A = average-focused p-median; B = balanced mean/CVaR ($\lambda=0.5$). Means and tails are minutes; coverage is population within 15 minutes (\%). All rows retain 107,423 represented residents and have zero penalized population.}
+\label{tab:access}
+\input{tables/access.tex}
+\end{table*}
+
+Table~\ref{tab:access} shows that equity emphasis is not uniformly costly or uniformly beneficial. For one new site, the balanced choice coincides with p-median in both modes. With three walking sites, CVaR90 falls from 47.76 to 39.02 minutes, an 18.3\% reduction, while the mean increases from 20.87 to 21.02 minutes, approximately 0.7\%. With five walking sites, the tail improves from 31.55 to 29.45 minutes, but the mean increases from 17.17 to 17.90 minutes. The larger budget improves absolute accessibility, yet the additional policy trade-off remains visible.
+
+For three driving sites, the tail falls from 5.24 to 4.90 minutes (6.6\%), while the mean grows from 3.24 to 3.38 minutes (4.4\%). The absolute interpretation is more modest than percentages alone suggest: roughly 21 seconds saved in the worst-decile mean and eight seconds added to the overall mean. For five driving sites the balanced setting again matches p-median, although larger equity weights can choose another compromise. These findings support reporting complete policy curves instead of treating one balanced setting as a uniquely fair answer.
+
+\begin{figure*}[t]
+\centering\includegraphics[width=\textwidth]{figures/tradeoffs.png}
+\caption{Three-site mean--tail trade-offs from the tested equity weights (point labels). Lower is better on both axes. Coincident settings are grouped. The plotted settings are not a complete Pareto-frontier enumeration; tail-only ties can retain a mean-dominated equivalent-tail solution.}
+\label{fig:tradeoffs}
+\end{figure*}
+
+Figure~\ref{fig:tradeoffs} illustrates an important tie issue. When $\lambda=1$, the objective does not reward mean reduction once the tail is tied. Deterministic selection may therefore retain an equal-tail but higher-mean solution. The report marks nondominance among reported models; it does not assert that every connected point is Pareto efficient or that every possible compromise has been discovered. A lexicographic secondary mean objective would refine these ties in future work without changing the primary tail criterion.
+
+\subsection{Coverage and vehicle access reveal competing goals}
+The three-site balanced walking plan reduces 15-minute coverage from 38.3\% to 29.2\%. Greedy coverage at this budget happens to match p-median's plan and metrics. With five sites, greedy coverage reaches 50.5\%, exceeding the balanced plan's 38.9\%, but its mean and tail are worse (19.62 and 45.13 minutes). Reducing extreme journeys does not necessarily move the largest number of people across a fixed threshold. Reporting only CVaR would conceal this operational trade-off.
+
+\begin{figure*}[t]
+\centering\includegraphics[width=\textwidth]{figures/walking-map.png}
+\caption{Three-site walking plans after the routing correction. Circle size reflects tract population and color is modeled travel time on a common scale. Stars are selected venues and squares existing services. Representative points approximate tract demand; the map does not show household locations or verified pickup entrances.}
+\label{fig:map}
+\end{figure*}
+
+The vehicle-access comparison is similarly cautionary. At three walking sites, the low-vehicle group's mean is 29.67 minutes under p-median and 32.67 under the balanced objective, even while the citywide tail improves. Doubling low-vehicle tract weights changes the selected set and reduces that group's mean to 17.19 minutes; evaluated with original population weights, the overall mean becomes 21.46 and the tail 40.20 minutes. These are different definitions of priority. A travel-tail objective does not automatically protect a socioeconomic group.
+
+In driving, the corresponding low-vehicle-group mean grows from 4.45 to 4.61 minutes at the balanced setting. Extra vehicle-access weighting changes selected sites but does not improve that rounded group mean relative to the nominal balanced plan. The result is not evidence that vehicle disadvantage is irrelevant; it shows that the particular indicator, candidate subset, mode scenario, and objective can interact unexpectedly. A richer household-access model would be needed to infer personal accessibility.
+
+The selected locations make the contrast concrete. The three-site walking p-median set contains Dearborn Free Methodist Church, Saint Alphonsus Church, and Hill Memorial Church. The balanced set replaces the latter two with ACCESS Youth \& Family Services Center and the Islamic Institute of Knowledge. The balanced driving set instead contains Masjid Al-Salam, Dearborn Free Methodist Church, and the Islamic Institute of Knowledge. These names describe modeled alternatives, not confirmed partnerships or operating recommendations.
+
+\subsection{Stability and regret}
+Table~\ref{tab:stress} separates changes in population from changes in travel assumptions. At three sites and $\lambda=0.5$, walking exact-set stability is 98\% under demand-only stress but 46\% under travel-only stress and 52\% under joint stress. Driving is less stable: 74\%, 16\%, and 14\%, respectively. Under these chosen perturbations, destination travel differences matter more to site identity than modest redistributed demand. This is an observation about the specified model, not a general causal ranking of real-world uncertainty sources.
+
+\begin{table*}[t]
+\centering\small
+\caption{Three-site balanced-plan stability over 50 replicates per row. Regret compares the fixed original choice with a reoptimized choice on the same perturbed inputs, in objective-minute units. Quantiles summarize stress scenarios, not confidence intervals.}
+\label{tab:stress}
+\input{tables/stress.tex}
+\end{table*}
+
+\begin{figure*}[t]
+\centering\includegraphics[width=\textwidth]{figures/stability.png}
+\caption{Exact-set stability under joint stress across all tested budgets and equity weights. Each point summarizes 50 trials sharing the same protocol. Stability need not improve monotonically with budget or equity emphasis.}
+\label{fig:stability}
+\end{figure*}
+
+Low exact-set stability does not always imply a large performance loss. Three-site driving joint stress has mean Jaccard overlap 0.474, median regret 0.117, and 95th-percentile regret 0.358 objective minutes. Walking joint stress has overlap 0.694, essentially zero median regret, but a 95th percentile of 3.189. The upper tail of regret matters: a plan can be near optimal in many trials and perform appreciably worse in a minority. Figure~\ref{fig:stability} also shows that no simple monotonic relationship between equity weight and exact stability holds across budgets.
+
+Inventory sensitivity changes both walking and driving three-site balanced selections when only Good Shepherd remains. The resulting walking mean and tail are 24.45 and 44.43 minutes; driving gives 3.64 and 5.61. Removing uncertain services is therefore not a cosmetic baseline change. Conversely, this sensitivity cannot discover omitted services or confirm that the retained pantry admits all residents in either travel mode. It quantifies one direction of inventory uncertainty while leaving local verification necessary.
+
+\section{Verification and Deployment Preparation}
+\subsection{Tests tied to actual failure modes}
+The final refreshed audit passes 86 Python checks: 62 classified as unit tests, 20 integration tests, two system-fixture tests, and two HTML contract tests. A separate DOM component suite passes 27 checks. One system fixture exercises all 48 combinations of four budgets, two modes, three equity priorities, and two coverage thresholds. These counts describe test cases or parameter combinations, not independent field observations.
+
+Optimizer tests include weighted fractional-tail CVaR, agreement with independent brute force, monotonicity when adding sites, and rejection of nonfinite populations. Geographic tests cover directed routes, walking/driving distinctions, polygon holes, strict snapping behavior, and cache/mode separation. The golf-cart regression constructs an isolated cart path nearer than a public street and verifies that demand can use the retained street network; explicit pedestrian-access tags are separately tested. A study regression confirms unchanged demand, site identities, geometry, and driving snapshots after correction, plus preserved population and original evidence.
+
+API and integration checks exercise malformed payloads, queue bounds, cancellation, deduplication, source-inventory merging, CSV validation, visible provider failures, exports, and signed area state. Cache checks include corrupted hashes, resumed partial downloads, four-request concurrency, expiry jitter, LRU bounds, and zero-network replay. Component tests execute actual page scripts against a DOM with mocked APIs: they cover stale responses after reset, upload failures, theme persistence, map fallbacks, model switching, and non-JSON server errors. Deterministic tests deliberately mock public APIs so an external outage is not mistaken for an optimizer regression.
+
+Saved live-system checks separately cover the synthetic example, Ann Arbor, and Oxford in walking and driving modes, including exports. Their timestamps are retained: refreshing the aggregate audit does not pretend those earlier network runs were executed again. Dearborn's frozen live inputs support the research evaluation; the latest controlled experiments are offline reruns. No claim is made that every country, browser, mobile device, or production-scale load has been tested.
+
+\subsection{From a local prototype to a deployable artifact}
+The initial Flask development server deliberately rejected nonlocal hosts and stored jobs in process memory. That was appropriate for development but incompatible with public hosting and result persistence. The production entry point uses Waitress, one process with threaded HTTP handling and one analysis worker. Exact allowed hostnames, a stable signing secret, HTTPS enforcement, origin checks, bounded request bodies, and explicit trusted-proxy configuration replace implicit assumptions about localhost \cite{flask,waitress}.
+
+SQLite persists job inputs, status, and results. On restart, queued and interrupted jobs resume through the analysis worker, reusing valid download/preparation caches when possible. Requested cancellations remain cancellations. An operating-system lock prevents two workers from owning the same data directory. This is a single-instance design, not distributed coordination across independent disks. Terminal results expire after 24 hours, with retention bounded to 100 jobs and 128~MB of serialized payloads; individual payloads are capped at 16~MB. SQLite and WAL introduce additional disk overhead.
+
+Persistent request counters enforce client and global limits. Per client per minute, the defaults allow 240 API requests, six searches, and twelve POST requests. Global limits permit sixty searches and thirty newly admitted jobs per minute, with at most three queued/running jobs and two concurrent searches occupying HTTP threads. Counters use keyed hashes of client addresses. Trusted-proxy settings matter because accepting spoofed forwarding headers would undermine those limits. Rate limiting does not establish availability against an attack or unlimited capacity on upstream services.
+
+A real Waitress probe was rerun for the final paper preparation. It launches an isolated loopback server, recovers a seeded interrupted synthetic job, submits an analysis, restarts the server, and checks identical persisted results and stable signed tokens. It also checks host/origin rejection, request limits, HTTPS forwarding, and client-specific limits through a simulated trusted proxy. This is stronger evidence than a mocked persistence test, but it is still a local system check, not a public-host or internet-load experiment.
+
+The artifact includes a non-root Dockerfile, explicit runtime configuration, and GitHub CI for Python checks, components, restart probing, and container building. Production does not read a repository \texttt{.env}; image preparation excludes credentials and downloaded caches. Repository secret handling still requires review before public release. Docker is unavailable in the development environment, so the container build and hosted deployment are not claimed as completed. GitHub Pages cannot run the Flask backend; a connected server/container host and persistent volume are still required \cite{githubpages}.
+
+\section{Privacy and Connection to the Course}\label{sec:privacy}
+This project connects to the course's tension between useful discovery and personal-data exposure through a concrete full-stack decision. Fine-grained beneficiary addresses could improve routing and demand estimates, but would reveal where potentially vulnerable households live and seek assistance. FairPlace avoids collecting those records: its primary demand inputs are published tract aggregates, and inventory uploads describe public facilities. This reduces collection while sacrificing spatial precision and individual eligibility information. The golf-course representative-point artifact is one reminder that coarser data can materially affect downstream decisions.
+
+The privacy boundary extends beyond the population table. A city search is sent to a geocoder; browser map requests reveal a viewport and network metadata to display providers; hosting infrastructure can retain access logs. Persistent job state includes selected geography and uploaded public-site inventories. Keyed IP hashes for rate limiting are pseudonymous operational identifiers, not proof of anonymity. API credentials, signing keys, job access links, logs, backups, and proxy trust are therefore part of the privacy/security analysis, even when the optimization dataset contains no names.
+
+The course's emphasis on a precise privacy definition is important here. For neighboring datasets $D,D'$ differing in one individual's record, an $(\epsilon,\delta)$-differentially private mechanism satisfies
+\begin{equation}
+ \Pr[M(D)\in A]\leq e^\epsilon\Pr[M(D')\in A]+\delta
+\end{equation}
+for every measurable output set $A$ \cite{dworkroth}. FairPlace does not implement or prove this guarantee. Its population/travel stress multipliers measure decision sensitivity; they are not calibrated DP noise, and no privacy budget is accounted for. ACS aggregate releases have their own Census confidentiality safeguards \cite{acsprivacy}; this paper does not equate their protection with an independently proved guarantee for the application or conflate ACS with every decennial Census product.
+
+If a future deployment required private beneficiary demand, the appropriate extension would first define adjacency, contribution bounds, intended outputs, and the adversary. One possible design is to release a properly protected demand summary and apply optimization as post-processing, while accounting for repeated releases. It would still need an analysis of how disclosure protection changes equity and site stability. Cryptographic aggregation could address a different requirement---combining organizations' inputs without revealing raw records---but no such protocol is implemented here. HTTPS, signed state, and least-collection principles serve different purposes from either guarantee.
+
+Finally, the course's focus on LLMs and agentic systems is relevant as a design boundary. The current planner uses deterministic routing and optimization, not an LLM. If a language-model assistant were added to explain results or ingest directories, its access to queries, inventories, logs, and persistent state would need explicit limits. Retrieved pages should be treated as data, not instructions authorizing actions. An explanation assistant should not infer household needs, contact providers, or change deployment settings without the appropriate authorization. The course connection is thus an end-to-end threat-modeling lesson grounded in an implemented system, with formal privacy mechanisms left as carefully scoped future work.
+
+\section{Limitations and Future Work}
+The largest remaining uncertainty is operational. Public directories can omit services, current eligibility can differ from descriptions, and a drive-up program may not admit walk-up visitors. Monthly distributions and appointment-based services are treated as simultaneously available nearest destinations. Capacity, schedules, food quantity, cultural suitability, transit, and participation permission are not optimized. The selected candidate buildings remain unapproved. Field validation should precede any site-opening decision, with input from residents and providers rather than merely another optimization run.
+
+The demand model also limits interpretation. Whole-tract representative points ignore within-tract population patterns and barriers; the corrected 78~m connector remains a geometric assumption. WorldPop extends search coverage using historical modeled population and lacks comparable vehicle-access fields in this implementation. USDA food-access indicators proposed initially are not integrated, so population is potential demand rather than a measure of food insecurity. A finer-grained and locally validated study could change both rankings and group outcomes.
+
+Computational scope is intentionally narrow. The 16-site subset makes exact enumeration inspectable, but geographic reduction is not a guarantee of retaining the best venues. Larger studies should compare candidate-screening policies and an integer solver, add feasible capacity and eligibility constraints, and refine equal-tail ties with a secondary mean objective. Full Pareto exploration and a broader range of equity definitions would help explain when one group's gain conflicts with another's. Negative results should remain visible rather than be removed by selecting a favorable setting.
+
+The evaluation is reproducible but not statistically representative of all deployment conditions. Provider benchmarks were run sequentially under changing upstream load and potentially warm server caches; the successful 13-section layout is a practical configuration, not a general speed theorem. Fifty stress replicates per setting cannot establish comprehensive robustness. Travel perturbations are not traffic simulation, and the conservative inventory scenario omits unknown missing additions. Future work should calibrate scenarios, vary access thresholds, repeat provider measurements, test more areas, and run hosted load/recovery checks before scaling beyond one instance.
+
+\section{Conclusion}
+FairPlace turns a facility-location proposal into a working website and auditable local study. The main engineering lessons are that network completeness, service eligibility, cache semantics, asynchronous state, and routing interpretation can matter as much as the optimization formula. Public-provider failures motivated measured concurrency and resumable preparation; a golf-cart snap artifact required preserving and revising the research evidence rather than explaining away an extreme result.
+
+The corrected Dearborn pilot demonstrates meaningful modeled walking-tail improvements for some budgets, but also reduced threshold coverage, uneven vehicle-group effects, and unstable exact site sets. These findings support comparative planning with explicit assumptions, not a universally fair or operationally validated recommendation. Tested persistence and server controls prepare the code for a small hosted demonstration; container and public-host validation remain next steps. In the course's terms, useful data analysis requires both careful implementation and precise statements about what the data, security controls, and privacy claims actually establish.
+
+\paragraph{Artifact and reproducibility.}
+The accompanying source package includes this \LaTeX{} manuscript, generated figure/table assets, measured-result CSVs, curated provider diagnostics, routing revision evidence, and a README. Research inputs and diagnostics are dated December 2--4, 2026. Full comparison data are separate from the paper's compact tables. No API key, signing secret, runtime database, or confidential household record is included.
+
+\bibliographystyle{unsrtnat}
+\bibliography{references}
+\end{document}

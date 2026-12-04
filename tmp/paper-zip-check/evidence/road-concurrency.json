@@ -1,0 +1,345 @@
+{
+  "checked_at": "2026-12-02T17:27:20.555291+00:00",
+  "endpoint": "https://maps.vk.com/osm/tools/overpass/api/interpreter",
+  "sample_tiles": [
+    "r04-c04",
+    "r04-c03",
+    "r05-c04",
+    "r06-c05"
+  ],
+  "worker_order": [
+    1,
+    2,
+    2,
+    1
+  ],
+  "client_cache_reads": false,
+  "successful_responses_cached": true,
+  "automatic_retries": 0,
+  "limitations": [
+    "Small sample; provider load may change between phases.",
+    "Provider-side caching is outside our control."
+  ],
+  "phases": [
+    {
+      "phase": 1,
+      "workers": 1,
+      "wall_seconds": 30.711,
+      "observed_peak_active_requests": 1,
+      "successful": 3,
+      "failed": 1,
+      "requests": 4,
+      "results": [
+        {
+          "tile": "r04-c03",
+          "bbox": [
+            42.26347919,
+            -83.77449629,
+            42.28308291,
+            -83.74995843
+          ],
+          "workers": 1,
+          "phase": 1,
+          "ok": true,
+          "cache_hit": false,
+          "elements": 4097,
+          "seconds": 11.268,
+          "network_requests": 1
+        },
+        {
+          "tile": "r04-c04",
+          "bbox": [
+            42.26347919,
+            -83.74995843,
+            42.28308291,
+            -83.72542057
+          ],
+          "workers": 1,
+          "phase": 1,
+          "ok": false,
+          "error": "HTTPError: HTTP Error 504: Gateway Time-out",
+          "seconds": 1.097,
+          "network_requests": 1
+        },
+        {
+          "tile": "r05-c04",
+          "bbox": [
+            42.28308291,
+            -83.74995843,
+            42.30268664,
+            -83.72542057
+          ],
+          "workers": 1,
+          "phase": 1,
+          "ok": true,
+          "cache_hit": false,
+          "elements": 4391,
+          "seconds": 8.165,
+          "network_requests": 1
+        },
+        {
+          "tile": "r06-c05",
+          "bbox": [
+            42.30268664,
+            -83.72542057,
+            42.32229037,
+            -83.70088271
+          ],
+          "workers": 1,
+          "phase": 1,
+          "ok": true,
+          "cache_hit": false,
+          "elements": 4003,
+          "seconds": 10.178,
+          "network_requests": 1
+        }
+      ]
+    },
+    {
+      "phase": 2,
+      "workers": 2,
+      "wall_seconds": 29.298,
+      "observed_peak_active_requests": 2,
+      "successful": 2,
+      "failed": 2,
+      "requests": 4,
+      "results": [
+        {
+          "tile": "r04-c03",
+          "bbox": [
+            42.26347919,
+            -83.77449629,
+            42.28308291,
+            -83.74995843
+          ],
+          "workers": 2,
+          "phase": 2,
+          "ok": true,
+          "cache_hit": false,
+          "elements": 4097,
+          "seconds": 9.603,
+          "network_requests": 1
+        },
+        {
+          "tile": "r04-c04",
+          "bbox": [
+            42.26347919,
+            -83.74995843,
+            42.28308291,
+            -83.72542057
+          ],
+          "workers": 2,
+          "phase": 2,
+          "ok": false,
+          "error": "TimeoutError: The read operation timed out",
+          "seconds": 20.769,
+          "network_requests": 1
+        },
+        {
+          "tile": "r05-c04",
+          "bbox": [
+            42.28308291,
+            -83.74995843,
+            42.30268664,
+            -83.72542057
+          ],
+          "workers": 2,
+          "phase": 2,
+          "ok": false,
+          "error": "HTTPError: HTTP Error 504: Gateway Time-out",
+          "seconds": 0.891,
+          "network_requests": 1
+        },
+        {
+          "tile": "r06-c05",
+          "bbox": [
+            42.30268664,
+            -83.72542057,
+            42.32229037,
+            -83.70088271
+          ],
+          "workers": 2,
+          "phase": 2,
+          "ok": true,
+          "cache_hit": false,
+          "elements": 4003,
+          "seconds": 18.8,
+          "network_requests": 1
+        }
+      ]
+    },
+    {
+      "phase": 3,
+      "workers": 2,
+      "wall_seconds": 29.72,
+      "observed_peak_active_requests": 2,
+      "successful": 4,
+      "failed": 0,
+      "requests": 4,
+      "results": [
+        {
+          "tile": "r04-c03",
+          "bbox": [
+            42.26347919,
+            -83.77449629,
+            42.28308291,
+            -83.74995843
+          ],
+          "workers": 2,
+          "phase": 3,
+          "ok": true,
+          "cache_hit": false,
+          "elements": 4097,
+          "seconds": 12.039,
+          "network_requests": 1
+        },
+        {
+          "tile": "r04-c04",
+          "bbox": [
+            42.26347919,
+            -83.74995843,
+            42.28308291,
+            -83.72542057
+          ],
+          "workers": 2,
+          "phase": 3,
+          "ok": true,
+          "cache_hit": false,
+          "elements": 6888,
+          "seconds": 10.786,
+          "network_requests": 1
+        },
+        {
+          "tile": "r05-c04",
+          "bbox": [
+            42.28308291,
+            -83.74995843,
+            42.30268664,
+            -83.72542057
+          ],
+          "workers": 2,
+          "phase": 3,
+          "ok": true,
+          "cache_hit": false,
+          "elements": 4391,
+          "seconds": 18.93,
+          "network_requests": 1
+        },
+        {
+          "tile": "r06-c05",
+          "bbox": [
+            42.30268664,
+            -83.72542057,
+            42.32229037,
+            -83.70088271
+          ],
+          "workers": 2,
+          "phase": 3,
+          "ok": true,
+          "cache_hit": false,
+          "elements": 4003,
+          "seconds": 10.572,
+          "network_requests": 1
+        }
+      ]
+    },
+    {
+      "phase": 4,
+      "workers": 1,
+      "wall_seconds": 40.772,
+      "observed_peak_active_requests": 1,
+      "successful": 4,
+      "failed": 0,
+      "requests": 4,
+      "results": [
+        {
+          "tile": "r04-c03",
+          "bbox": [
+            42.26347919,
+            -83.77449629,
+            42.28308291,
+            -83.74995843
+          ],
+          "workers": 1,
+          "phase": 4,
+          "ok": true,
+          "cache_hit": false,
+          "elements": 4097,
+          "seconds": 8.586,
+          "network_requests": 1
+        },
+        {
+          "tile": "r04-c04",
+          "bbox": [
+            42.26347919,
+            -83.74995843,
+            42.28308291,
+            -83.72542057
+          ],
+          "workers": 1,
+          "phase": 4,
+          "ok": true,
+          "cache_hit": false,
+          "elements": 6888,
+          "seconds": 10.148,
+          "network_requests": 1
+        },
+        {
+          "tile": "r05-c04",
+          "bbox": [
+            42.28308291,
+            -83.74995843,
+            42.30268664,
+            -83.72542057
+          ],
+          "workers": 1,
+          "phase": 4,
+          "ok": true,
+          "cache_hit": false,
+          "elements": 4391,
+          "seconds": 9.589,
+          "network_requests": 1
+        },
+        {
+          "tile": "r06-c05",
+          "bbox": [
+            42.30268664,
+            -83.72542057,
+            42.32229037,
+            -83.70088271
+          ],
+          "workers": 1,
+          "phase": 4,
+          "ok": true,
+          "cache_hit": false,
+          "elements": 4003,
+          "seconds": 12.444,
+          "network_requests": 1
+        }
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "workers": 1,
+      "requests": 8,
+      "successful": 7,
+      "failed": 1,
+      "total_wall_seconds": 71.483,
+      "median_request_seconds": 9.869,
+      "successful_tiles_per_minute": 5.88,
+      "observed_peak_active_requests": 1
+    },
+    {
+      "workers": 2,
+      "requests": 8,
+      "successful": 6,
+      "failed": 2,
+      "total_wall_seconds": 59.018,
+      "median_request_seconds": 11.412,
+      "successful_tiles_per_minute": 6.1,
+      "observed_peak_active_requests": 2
+    }
+  ],
+  "completed_at": "2026-12-02T17:29:46.069892+00:00"
+}

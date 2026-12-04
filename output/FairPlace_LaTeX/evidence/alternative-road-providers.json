@@ -1,0 +1,72 @@
+{
+  "checked_at": "2026-12-03T03:10:09.138659+00:00",
+  "workers": 1,
+  "query_timeout_seconds": 30,
+  "network_timeout_seconds": 30,
+  "client_cache_reads": false,
+  "automatic_retries": 0,
+  "results": [
+    {
+      "provider": "Dresel North America",
+      "endpoint": "https://ovp.dresel.systems/api-na/interpreter",
+      "tile": "r05-c01",
+      "bbox": [
+        42.49318636,
+        -83.46154,
+        42.51124757,
+        -83.43743786
+      ],
+      "ok": true,
+      "elements": 3312,
+      "graph_nodes": 2317,
+      "osm_timestamp": "2026-12-01T20:58:13Z",
+      "seconds": 1.935
+    },
+    {
+      "provider": "Dresel North America",
+      "endpoint": "https://ovp.dresel.systems/api-na/interpreter",
+      "tile": "r02-c06",
+      "bbox": [
+        42.43900271,
+        -83.34102929,
+        42.45706393,
+        -83.31692714
+      ],
+      "ok": true,
+      "elements": 3465,
+      "graph_nodes": 2743,
+      "osm_timestamp": "2026-12-01T20:58:13Z",
+      "seconds": 1.637
+    },
+    {
+      "provider": "Dresel North America",
+      "endpoint": "https://ovp.dresel.systems/api-na/interpreter",
+      "tile": "r01-c06",
+      "bbox": [
+        42.4209415,
+        -83.34102929,
+        42.43900271,
+        -83.31692714
+      ],
+      "ok": true,
+      "elements": 2514,
+      "graph_nodes": 2013,
+      "osm_timestamp": "2026-12-01T20:58:13Z",
+      "seconds": 1.328
+    },
+    {
+      "provider": "Private.coffee",
+      "endpoint": "https://overpass.private.coffee/api/interpreter",
+      "tile": "r05-c01",
+      "bbox": [
+        42.49318636,
+        -83.46154,
+        42.51124757,
+        -83.43743786
+      ],
+      "ok": false,
+      "error": "TimeoutError: The read operation timed out",
+      "seconds": 30.709
+    }
+  ]
+}

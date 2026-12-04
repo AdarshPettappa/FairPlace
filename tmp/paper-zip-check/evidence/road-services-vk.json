@@ -1,0 +1,16 @@
+{
+  "checked_at": "2026-12-02T17:12:09.727554+00:00",
+  "workers": 1,
+  "max_active_requests": 1,
+  "automatic_retries": 0,
+  "results": [
+    {
+      "endpoint": "https://maps.vk.com/osm/tools/overpass/api/interpreter",
+      "method": "GET",
+      "query": "[out:json][timeout:10];way[\"highway\"](42.279,-83.750,42.281,-83.747);out body;>;out skel qt;",
+      "ok": false,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1082)>",
+      "seconds": 0.48
+    }
+  ]
+}

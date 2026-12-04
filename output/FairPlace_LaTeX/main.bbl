@@ -1,0 +1,130 @@
+\begin{thebibliography}{17}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Hakimi(1964)]{hakimi}
+S.~L. Hakimi.
+\newblock Optimum locations of switching centers and the absolute centers and
+  medians of a graph.
+\newblock \emph{Operations Research}, 12\penalty0 (3):\penalty0 450--459, 1964.
+\newblock \doi{10.1287/opre.12.3.450}.
+
+\bibitem[Horton et~al.(2025)Horton, Murrell, Skipper, Speakman, and
+  Logan]{horton}
+Drew Horton, Joshua Murrell, Daphne Skipper, Emily Speakman, and Tom Logan.
+\newblock A scalable optimization approach for equitable facility location:
+  Methodology and transportation applications.
+\newblock \emph{Transportation Research Part B: Methodological}, 201:\penalty0
+  103319, 2025.
+\newblock \doi{10.1016/j.trb.2025.103319}.
+
+\bibitem[Digehsara et~al.(2025)Digehsara, Ji, Ardestani-Jaafari, and
+  Bidkhori]{digehsara}
+Amin~Ahmadi Digehsara, Menglei Ji, Amir Ardestani-Jaafari, and Hoda Bidkhori.
+\newblock Equity-driven facility location: A two-stage robust optimization
+  approach.
+\newblock \emph{Computers \& Operations Research}, 176:\penalty0 106920, 2025.
+\newblock \doi{10.1016/j.cor.2024.106920}.
+
+\bibitem[Boeing(2017)]{boeing}
+Geoff Boeing.
+\newblock {OSMnx}: New methods for acquiring, constructing, analyzing, and
+  visualizing complex street networks.
+\newblock \emph{Computers, Environment and Urban Systems}, 65:\penalty0
+  126--139, 2017.
+\newblock \doi{10.1016/j.compenvurbsys.2017.05.004}.
+
+\bibitem[Dwork and Roth(2014)]{dworkroth}
+Cynthia Dwork and Aaron Roth.
+\newblock The algorithmic foundations of differential privacy.
+\newblock \emph{Foundations and Trends in Theoretical Computer Science},
+  9\penalty0 (3--4), 2014.
+\newblock \doi{10.1561/0400000042}.
+\newblock URL \url{https://www.cis.upenn.edu/~aaroth/Papers/privacybook.pdf}.
+
+\bibitem[{U.S. Census Bureau}(n.d.{\natexlab{a}})]{acs}
+{U.S. Census Bureau}.
+\newblock American community survey: Data via {API}, n.d.{\natexlab{a}}.
+\newblock URL
+  \url{https://www.census.gov/programs-surveys/acs/data/data-via-api.html}.
+\newblock Accessed December 4, 2026. FairPlace uses 2024 ACS five-year tables
+  B01003 and B08201.
+
+\bibitem[{U.S. Census Bureau}(n.d.{\natexlab{b}})]{tiger}
+{U.S. Census Bureau}.
+\newblock {TIGERweb}: {ACS} 2024 census tract geography, n.d.{\natexlab{b}}.
+\newblock URL
+  \url{https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_ACS2024/MapServer}.
+\newblock Accessed December 4, 2026.
+
+\bibitem[{WorldPop}(n.d.)]{worldpop}
+{WorldPop}.
+\newblock Worldpop {STAC} catalog, n.d.
+\newblock URL \url{https://api.stac.worldpop.org/}.
+\newblock Accessed December 4, 2026. International pilot: 2020 constrained
+  UN-adjusted approximately 1 km population counts, R2025A v1.
+
+\bibitem[{City of Dearborn}(2025)]{dearborn}
+{City of Dearborn}.
+\newblock Local organizations providing food assistance, 2025.
+\newblock URL
+  \url{https://dearborn.gov/local-organizations-providing-food-assistance}.
+\newblock Published October 31, 2025; reviewed December 4, 2026.
+
+\bibitem[{Good Shepherd United Methodist Church}(n.d.)]{goodshepherd}
+{Good Shepherd United Methodist Church}.
+\newblock Monthly food pantry, n.d.
+\newblock URL \url{https://dearborngsumc.org/food-pantry/}.
+\newblock Reviewed December 4, 2026.
+
+\bibitem[{Dearborn Public Library}(n.d.)]{library}
+{Dearborn Public Library}.
+\newblock Hours and locations, n.d.
+\newblock URL \url{https://dearbornlibrary.org/about/}.
+\newblock Reviewed December 4, 2026; Bryant and Esper renovation closures
+  recorded for the study.
+
+\bibitem[{ovp.dresel.systems}(n.d.)]{dresel}
+{ovp.dresel.systems}.
+\newblock Frequently asked questions, n.d.
+\newblock URL \url{https://ovp.dresel.systems/en/faq.html}.
+\newblock Accessed December 4, 2026.
+
+\bibitem[{OpenStreetMap contributors}(n.d.)]{cartpath}
+{OpenStreetMap contributors}.
+\newblock Tag: golf=cartpath, n.d.
+\newblock URL \url{https://wiki.openstreetmap.org/wiki/Tag:golf%3Dcartpath}.
+\newblock Accessed December 4, 2026.
+
+\bibitem[{Pallets Projects}(n.d.)]{flask}
+{Pallets Projects}.
+\newblock Deploying to production: {Flask} documentation, n.d.
+\newblock URL \url{https://flask.palletsprojects.com/en/stable/deploying/}.
+\newblock Accessed December 4, 2026.
+
+\bibitem[{The Pylons Project}(n.d.)]{waitress}
+{The Pylons Project}.
+\newblock Arguments to waitress.serve, n.d.
+\newblock URL
+  \url{https://docs.pylonsproject.org/projects/waitress/en/stable/arguments.html}.
+\newblock Accessed December 4, 2026.
+
+\bibitem[{GitHub}(n.d.)]{githubpages}
+{GitHub}.
+\newblock What is {GitHub Pages}?, n.d.
+\newblock URL
+  \url{https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages}.
+\newblock Accessed December 4, 2026.
+
+\bibitem[{U.S. Census Bureau}(n.d.{\natexlab{c}})]{acsprivacy}
+{U.S. Census Bureau}.
+\newblock How does the census bureau protect my american community survey
+  information?, n.d.{\natexlab{c}}.
+\newblock URL
+  \url{https://www.census.gov/help/topics/faq.i-am-concerned-about-identity-theft.html}.
+\newblock Accessed December 4, 2026.
+
+\end{thebibliography}

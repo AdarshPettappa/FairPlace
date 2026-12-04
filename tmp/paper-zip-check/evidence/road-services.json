@@ -1,0 +1,41 @@
+{
+  "checked_at": "2026-12-02T17:08:31.338379+00:00",
+  "results": [
+    {
+      "endpoint": "https://overpass-api.de/api/interpreter",
+      "method": "GET",
+      "query": "[out:json][timeout:10];way[\"highway\"](42.279,-83.750,42.281,-83.747);out body;>;out skel qt;",
+      "ok": false,
+      "http_status": 502,
+      "error": "HTTP Error 502: Bad Gateway",
+      "response_excerpt": "# 502 Gateway Timeout\n\nThis Overpass API server is currently at capacity. All query workers are busy\nand the request queue is full.\n\n## What to do\n\nRetry your request using exponential backoff: wait a short interval, then retry.\nIf the request fails again, double the wait time and retry again.\n\n## For heavy or automated use\n\nThis public endpoint is intended for browser-based and human-operated too",
+      "seconds": 0.63
+    },
+    {
+      "endpoint": "https://overpass-api.de/api/interpreter",
+      "method": "POST",
+      "query": "[out:json][timeout:10];way[\"highway\"](42.279,-83.750,42.281,-83.747);out body;>;out skel qt;",
+      "ok": false,
+      "http_status": 502,
+      "error": "HTTP Error 502: Bad Gateway",
+      "response_excerpt": "# 502 Gateway Timeout\n\nThis Overpass API server is currently at capacity. All query workers are busy\nand the request queue is full.\n\n## What to do\n\nRetry your request using exponential backoff: wait a short interval, then retry.\nIf the request fails again, double the wait time and retry again.\n\n## For heavy or automated use\n\nThis public endpoint is intended for browser-based and human-operated too",
+      "seconds": 0.51
+    },
+    {
+      "endpoint": "https://overpass.private.coffee/api/interpreter",
+      "method": "GET",
+      "query": "[out:json][timeout:10];way[\"highway\"](42.279,-83.750,42.281,-83.747);out body;>;out skel qt;",
+      "ok": false,
+      "error": "TimeoutError: The read operation timed out",
+      "seconds": 20.44
+    },
+    {
+      "endpoint": "https://overpass.private.coffee/api/interpreter",
+      "method": "POST",
+      "query": "[out:json][timeout:10];way[\"highway\"](42.279,-83.750,42.281,-83.747);out body;>;out skel qt;",
+      "ok": false,
+      "error": "TimeoutError: The read operation timed out",
+      "seconds": 20.27
+    }
+  ]
+}

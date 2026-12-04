@@ -1,0 +1,51 @@
+{
+  "checked_at": "2026-12-02T17:17:22.031063+00:00",
+  "workers": 1,
+  "max_active_requests": 1,
+  "automatic_retries": 0,
+  "certificate_validation": "native-system-store",
+  "results": [
+    {
+      "endpoint": "https://maps.vk.com/osm/tools/overpass/api/interpreter",
+      "method": "GET",
+      "size": "medium",
+      "query": "[out:json][timeout:90];\n    (way[\"highway\"][\"highway\"!~\"^(footway|path|steps|pedestrian|cycleway|bridleway|construction|proposed|raceway)$\"][\"area\"!=\"yes\"](42.252,-83.784,42.308,-83.706););out body;>;out skel qt;\n    (nwr[\"amenity\"~\"^(community_centre|library|townhall|place_of_worship)$\"](42.252,-83.784,42.308,-83.706);\n     nwr[\"social_facility\"~\"^(food_bank|food_pantry|soup_kitchen)$\"](42.252,-83.784,42.308,-83.706);\n     nwr[\"amenity\"=\"food_bank\"](42.252,-83.784,42.308,-83.706););out body center;",
+      "http_status": 200,
+      "bytes": 4712434,
+      "ok": true,
+      "elements": 35134,
+      "ways": 5860,
+      "remark": null,
+      "mapped_food_facilities": 0,
+      "mapped_candidate_features": 69,
+      "graph_nodes": 27427,
+      "directed_edges": 54335,
+      "graph_build_seconds": 0.092,
+      "reachable_from_center": 26488,
+      "sample_routes": [
+        {
+          "destination": "West Ann Arbor",
+          "snap_km": 0.014,
+          "network_minutes": 3.12
+        },
+        {
+          "destination": "East Ann Arbor",
+          "snap_km": 0.073,
+          "network_minutes": 4.49
+        }
+      ],
+      "seconds": 12.44
+    },
+    {
+      "endpoint": "https://maps.vk.com/osm/tools/overpass/api/interpreter",
+      "method": "GET",
+      "size": "ann-arbor",
+      "query": "[out:json][timeout:90];\n    (way[\"highway\"][\"highway\"!~\"^(footway|path|steps|pedestrian|cycleway|bridleway|construction|proposed|raceway)$\"][\"area\"!=\"yes\"](42.204668,-83.823572,42.3418941,-83.651807););out body;>;out skel qt;\n    (nwr[\"amenity\"~\"^(community_centre|library|townhall|place_of_worship)$\"](42.204668,-83.823572,42.3418941,-83.651807);\n     nwr[\"social_facility\"~\"^(food_bank|food_pantry|soup_kitchen)$\"](42.204668,-83.823572,42.3418941,-83.651807);\n     nwr[\"amenity\"=\"food_bank\"](42.204668,-83.823572,42.3418941,-83.651807););out body center;",
+      "ok": false,
+      "http_status": 504,
+      "error": "HTTP Error 504: Gateway Time-out",
+      "response_excerpt": "<html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n",
+      "seconds": 0.97
+    }
+  ]
+}

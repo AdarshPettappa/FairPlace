@@ -1,0 +1,44 @@
+{
+  "study": "Dearborn food-pickup accessibility pilot",
+  "chosen_on": "2026-12-04",
+  "selection_reason": "Detroit-area municipality with a clear boundary, meaningful geographic spread, Census demand data, and a city-published service directory. Chosen before inspecting optimization outcomes.",
+  "budgets": [1, 2, 3, 5],
+  "equity_weights": [0, 0.25, 0.5, 0.75, 1],
+  "modes": ["walk", "drive"],
+  "threshold_minutes": 15,
+  "seed": 598,
+  "replicates": 50,
+  "demand_relative_range": 0.2,
+  "travel_relative_range": 0.2,
+  "site_relative_range": 0.1,
+  "exclude_candidate_names": ["Bryant", "Esper"],
+  "sources": [
+    {"title": "City of Dearborn food-assistance resources", "url": "https://dearborn.gov/local-organizations-providing-food-assistance", "note": "Published 2025-10-31; reviewed 2026-12-04. Selected inventory, not an exhaustive contemporary directory."},
+    {"title": "Good Shepherd monthly pantry", "url": "https://dearborngsumc.org/food-pantry/", "note": "Operator describes monthly drive-up groceries at 1570 Mason."},
+    {"title": "Dearborn library locations", "url": "https://dearbornlibrary.org/about/", "note": "Bryant and Esper listed closed for renovations; exclude from candidate pool."},
+    {"title": "Census Dearborn profile", "url": "https://www.census.gov/quickfacts/fact/table/dearborncitymichigan/RHI725224", "note": "Context only; optimization uses tract-level ACS rather than citywide poverty as demand."}
+  ],
+  "services": [
+    {"id": "study-good-shepherd", "name": "Dearborn Community Food Pantry / Good Shepherd UMC", "address": "1570 Mason St, Dearborn, MI", "aliases": ["Good Shepherd United Methodist Church"], "source_url": "https://dearborngsumc.org/food-pantry/", "schedule_note": "Third Saturday, 9-10am; drive-up. Walking access is a geographic scenario, not confirmed walk-up admission.", "uncertain": false},
+    {"id": "study-mobile", "name": "Dearborn mobile drive-up distribution", "address": "15801 Michigan Ave, Dearborn, MI", "source_url": "https://dearborn.gov/local-organizations-providing-food-assistance", "schedule_note": "Mobile distribution; dates and continued operation need confirmation. Drive-up does not establish walk-up admission.", "uncertain": true},
+    {"id": "study-fridge", "name": "Dearborn Community Fridge", "address": "1176 Abbey Lane, Dearborn, MI", "source_url": "https://dearborn.gov/local-organizations-providing-food-assistance", "schedule_note": "City lists 24/7; stock and continued operation unknown; not equivalent to a full pantry.", "uncertain": true},
+    {"id": "study-svdp", "name": "St. Vincent de Paul Food Pantry", "address": "20710 Colgate, Dearborn Heights, MI", "source_url": "https://dearborn.gov/local-organizations-providing-food-assistance", "schedule_note": "City lists Monday/Wednesday; eligibility and current operation need confirmation.", "uncertain": true},
+    {"id": "study-eternal", "name": "Eternal Light food distribution", "address": "5752 N Telegraph Rd, Dearborn Heights, MI", "source_url": "https://dearborn.gov/local-organizations-providing-food-assistance", "schedule_note": "City lists Tuesday/Wednesday/Saturday; eligibility and current operation need confirmation.", "uncertain": true},
+    {"id": "study-salvation", "name": "Salvation Army Dearborn Heights", "address": "26700 W Warren St, Dearborn Heights, MI", "source_url": "https://dearborn.gov/local-organizations-providing-food-assistance", "schedule_note": "Appointment required; current eligibility and availability need confirmation.", "uncertain": true}
+  ],
+  "context_exclusions": [
+    "UM-Dearborn student pantry: student eligibility cannot be assigned to the general population.",
+    "FirstWorks November 14, 2025 event: dated event, no continuing schedule established.",
+    "Unlocated Forgotten Harvest agencies: directory link alone does not establish a specific service location."
+  ],
+  "limitations": [
+    "No operator contact, entrance survey, or guaranteed candidate permission; study is exploratory.",
+    "Schedules, eligibility, food quantity, capacity, and cultural suitability are not optimized.",
+    "Nearby services are retained only within the website's boundary-padding rule; farther services can still matter.",
+    "Selected source inventory and OSM may omit services. The conservative inventory scenario tests removal, not unknown missing additions.",
+    "Demand perturbations preserve total population; all uncertainty ranges are analyst stress assumptions, not estimated confidence intervals.",
+    "Tract representatives and a maximum of 16 OSM candidates limit resolution and optimality.",
+    "Closed library exclusions precede the existing 16-site reduction; remaining candidates are plausible venues, not approved sites.",
+    "Walking and driving are separate geographic access scenarios; drive-up pantry walking admission is unconfirmed."
+  ]
+}

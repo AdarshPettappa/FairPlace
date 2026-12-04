@@ -1,0 +1,206 @@
+{
+  "checked_at": "2026-12-03T02:44:35.869664+00:00",
+  "endpoint": "https://maps.vk.com/osm/tools/overpass/api/interpreter",
+  "area": "farmington-hills",
+  "initially_uncached": true,
+  "sample_tiles": [
+    "r03-c05",
+    "r05-c01",
+    "r01-c06",
+    "r02-c01",
+    "r02-c06",
+    "r06-c06",
+    "r07-c02",
+    "r02-c02",
+    "r01-c02",
+    "r01-c03"
+  ],
+  "worker_order": [
+    5
+  ],
+  "client_cache_reads": false,
+  "successful_responses_cached": true,
+  "automatic_retries": 0,
+  "limitations": [
+    "Small sample; provider load may change between phases.",
+    "Provider-side caching is outside our control."
+  ],
+  "phases": [
+    {
+      "phase": 1,
+      "workers": 5,
+      "wall_seconds": 11.299,
+      "observed_peak_active_requests": 5,
+      "successful": 2,
+      "failed": 8,
+      "requests": 10,
+      "results": [
+        {
+          "tile": "r01-c02",
+          "bbox": [
+            42.4209415,
+            -83.43743786,
+            42.43900271,
+            -83.41333571
+          ],
+          "workers": 5,
+          "phase": 1,
+          "ok": false,
+          "error": "HTTPError: HTTP Error 504: Gateway Time-out",
+          "seconds": 0.998,
+          "network_requests": 1
+        },
+        {
+          "tile": "r01-c03",
+          "bbox": [
+            42.4209415,
+            -83.41333571,
+            42.43900271,
+            -83.38923357
+          ],
+          "workers": 5,
+          "phase": 1,
+          "ok": false,
+          "error": "HTTPError: HTTP Error 504: Gateway Time-out",
+          "seconds": 1.363,
+          "network_requests": 1
+        },
+        {
+          "tile": "r01-c06",
+          "bbox": [
+            42.4209415,
+            -83.34102929,
+            42.43900271,
+            -83.31692714
+          ],
+          "workers": 5,
+          "phase": 1,
+          "ok": true,
+          "cache_hit": false,
+          "elements": 2514,
+          "seconds": 8.929,
+          "network_requests": 1
+        },
+        {
+          "tile": "r02-c01",
+          "bbox": [
+            42.43900271,
+            -83.46154,
+            42.45706393,
+            -83.43743786
+          ],
+          "workers": 5,
+          "phase": 1,
+          "ok": false,
+          "error": "HTTPError: HTTP Error 504: Gateway Time-out",
+          "seconds": 1.434,
+          "network_requests": 1
+        },
+        {
+          "tile": "r02-c02",
+          "bbox": [
+            42.43900271,
+            -83.43743786,
+            42.45706393,
+            -83.41333571
+          ],
+          "workers": 5,
+          "phase": 1,
+          "ok": true,
+          "cache_hit": false,
+          "elements": 3297,
+          "seconds": 9.198,
+          "network_requests": 1
+        },
+        {
+          "tile": "r02-c06",
+          "bbox": [
+            42.43900271,
+            -83.34102929,
+            42.45706393,
+            -83.31692714
+          ],
+          "workers": 5,
+          "phase": 1,
+          "ok": false,
+          "error": "HTTPError: HTTP Error 504: Gateway Time-out",
+          "seconds": 1.789,
+          "network_requests": 1
+        },
+        {
+          "tile": "r03-c05",
+          "bbox": [
+            42.45706393,
+            -83.36513143,
+            42.47512514,
+            -83.34102929
+          ],
+          "workers": 5,
+          "phase": 1,
+          "ok": false,
+          "error": "HTTPError: HTTP Error 504: Gateway Time-out",
+          "seconds": 2.099,
+          "network_requests": 1
+        },
+        {
+          "tile": "r05-c01",
+          "bbox": [
+            42.49318636,
+            -83.46154,
+            42.51124757,
+            -83.43743786
+          ],
+          "workers": 5,
+          "phase": 1,
+          "ok": false,
+          "error": "HTTPError: HTTP Error 504: Gateway Time-out",
+          "seconds": 2.437,
+          "network_requests": 1
+        },
+        {
+          "tile": "r06-c06",
+          "bbox": [
+            42.51124757,
+            -83.34102929,
+            42.52930879,
+            -83.31692714
+          ],
+          "workers": 5,
+          "phase": 1,
+          "ok": false,
+          "error": "HTTPError: HTTP Error 504: Gateway Time-out",
+          "seconds": 1.677,
+          "network_requests": 1
+        },
+        {
+          "tile": "r07-c02",
+          "bbox": [
+            42.52930879,
+            -83.43743786,
+            42.54737,
+            -83.41333571
+          ],
+          "workers": 5,
+          "phase": 1,
+          "ok": false,
+          "error": "HTTPError: HTTP Error 504: Gateway Time-out",
+          "seconds": 0.968,
+          "network_requests": 1
+        }
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "workers": 5,
+      "requests": 10,
+      "successful": 2,
+      "failed": 8,
+      "total_wall_seconds": 11.299,
+      "median_request_seconds": 1.733,
+      "successful_tiles_per_minute": 10.62,
+      "observed_peak_active_requests": 5
+    }
+  ],
+  "completed_at": "2026-12-03T02:44:47.173220+00:00"
+}

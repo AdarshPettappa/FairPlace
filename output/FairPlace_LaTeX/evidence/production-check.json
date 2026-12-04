@@ -1,0 +1,7 @@
+{
+  "run_started_at": "2026-12-04T08:24:12.138844+00:00",
+  "command": "python tests/probe_production.py",
+  "exit_code": 0,
+  "stdout": "PASS: real Waitress startup, interrupted-job recovery, API analysis, persisted results after restart, stable signed tokens, host/origin rejection, rate limiting, and trusted-proxy HTTPS/client-IP handling.\n",
+  "scope": "Local real-Waitress test; no public hosting or Docker image validation claimed."
+}
