@@ -63,7 +63,7 @@ def solve(matrix, existing, demand, p, equity, threshold):
     if any(len(row) != n for row in matrix):
         raise ValueError('Travel-time rows must have equal length.')
     weights = [d['population'] for d in demand]
-    if any(w <= 0 for w in weights) or not 1 <= p <= n or not 0 <= equity <= 1:
+    if any(not math.isfinite(w) or w <= 0 for w in weights) or not 1 <= p <= n or not 0 <= equity <= 1:
         raise ValueError('Invalid population, site budget, or equity weight.')
     if any(not math.isfinite(t) or t < 0 for row in matrix for t in row) or any(not math.isfinite(t) or t < 0 for t in existing):
         raise ValueError('Travel times must be finite and nonnegative.')

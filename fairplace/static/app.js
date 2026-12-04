@@ -12,7 +12,9 @@ const shortName = (area) => area.name.split(',').slice(0,2).join(',');
 
 async function api(path, options={}) {
   const response = await fetch(path, {...options,headers:{'Content-Type':'application/json',...options.headers}});
-  const data = await response.json();
+  let data;
+  try { data = await response.json(); }
+  catch (_) { throw new Error(`The server returned an unreadable response (HTTP ${response.status}). Please retry.`); }
   if (!response.ok) throw new Error(data.error || 'The request could not be completed.');
   return data;
 }
@@ -176,17 +178,19 @@ $('adjust-button').addEventListener('click',() => {
 $('analysis-form').addEventListener('submit',async (event) => {
   event.preventDefault();
   const fields = new FormData(event.currentTarget);
+  const area=state.area;
   $('analyze-button').disabled = true;
   setMessage('analysis-error','');
   try {
-    const job = await api('/api/analyses',{method:'POST',body:JSON.stringify({area_token:state.area.token,
+    const job = await api('/api/analyses',{method:'POST',body:JSON.stringify({area_token:area.token,
       sites:Number(fields.get('sites')),mode:fields.get('mode'),equity:Number(fields.get('equity')),threshold:Number(fields.get('threshold'))})});
+    if(state.area!==area)return;
     state.job = job.id;
     showView('progress');
     $('progress-message').textContent='Preparing your analysis…';
     pollJob(job.id);
     window.scrollTo({top:0,behavior:'smooth'});
-  } catch (error) { setMessage('analysis-error',error.message,true); }
+  } catch (error) { if(state.area===area)setMessage('analysis-error',error.message,true); }
   finally { $('analyze-button').disabled = false; }
 });
 
@@ -202,13 +206,16 @@ async function pollJob(id) {
     });
     if (job.status==='failed') throw new Error(job.message);
     if (job.status==='complete') {
-      state.result=await api(`/api/analyses/${id}/results`);
+      const result=await api(`/api/analyses/${id}/results`);
+      if(id!==state.job)return;
+      state.result=result;
       state.model='equity'; $('model-select').value='equity';
       renderResults();
       return;
     }
     state.polling=setTimeout(() => pollJob(id),1200);
   } catch(error) {
+    if(id!==state.job)return;
     showView('setup');
     setMessage('analysis-error',error.message,true);
   }
@@ -283,13 +290,23 @@ function renderMap(area,selected,existing,demand,preview,times=[],contextService
   const L=window.L;
   if(!state.map) {
     $('map').replaceChildren();
-    state.map=L.map('map',{zoomControl:false,scrollWheelZoom:false,attributionControl:true});
+    state.map=L.map('map',{zoomControl:false,scrollWheelZoom:false,attributionControl:true,minZoom:2,maxZoom:19});
     L.control.zoom({position:'topright'}).addTo(state.map);
-    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(state.map).on('tileerror',()=>{$('map-loading').textContent='Basemap unavailable · location overlays remain visible';});
+    if(window.FairPlaceBasemap)state.basemap=window.FairPlaceBasemap.attach(L,state.map,message=>{$('map-loading').textContent=message;});
+    else L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(state.map);
+    const recenter=L.control({position:'topright'});
+    recenter.onAdd=()=>{
+      const control=L.DomUtil.create('div','leaflet-bar map-recenter');
+      control.innerHTML='<button type="button" aria-label="Fit selected area" title="Fit selected area"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/><path d="M12 2v4m0 12v4M2 12h4m12 0h4"/></svg></button>';
+      L.DomEvent.disableClickPropagation(control);
+      control.querySelector('button').addEventListener('click',()=>{if(lastMapArgs)renderMap(...lastMapArgs);});
+      return control;
+    };
+    recenter.addTo(state.map);
   }
   if(state.layers)state.map.removeLayer(state.layers);
   state.layers=L.layerGroup().addTo(state.map);
-  const boundary=L.geoJSON(area.geometry,{style:{color:'#458365',weight:2,dashArray:'5 5',fillColor:'#79a26f',fillOpacity:.07}}).addTo(state.layers);
+  const boundary=L.geoJSON(area.geometry,{style:{color:'#3188d6',weight:2,dashArray:'5 7',fillColor:'#74b8ed',fillOpacity:.045}}).addTo(state.layers);
   demand.forEach((d,i)=>L.circleMarker([d.lat,d.lon],{radius:Math.max(3,Math.min(11,Math.sqrt(d.population)/6)),color:'transparent',fillColor:times[i]>30?'#db9863':'#829f66',fillOpacity:.35}).bindPopup(`<div class="map-popup"><strong>${escapeHTML(d.name)}</strong><br>${number(d.population)} modeled residents${times[i]!=null?`<br>Travel: ${timeText(times[i])}`:''}</div>`).addTo(state.layers));
   existing.forEach(site=>L.circleMarker([site.lat,site.lon],{radius:6,color:'#fff',weight:2,fillColor:'#de956a',fillOpacity:1}).bindPopup(`<strong>${escapeHTML(site.name)}</strong><br>${escapeHTML(site.address || 'Existing pickup listing')}<br><small>${escapeHTML(site.baseline_note || '')}</small>${site.source_url?`<br><a href="${escapeHTML(site.source_url)}" target="_blank" rel="noopener">Source listing</a>`:''}`).addTo(state.layers));
   contextServices.forEach(site=>L.circleMarker([site.lat,site.lon],{radius:6,color:'#fff',weight:2,fillColor:'#777b89',fillOpacity:1}).bindPopup(`<strong>${escapeHTML(site.name)}</strong><br>${escapeHTML(site.address)}<br><small>${escapeHTML(site.baseline_note)}</small><br><a href="${escapeHTML(site.source_url)}" target="_blank" rel="noopener">Source listing</a>`).addTo(state.layers));

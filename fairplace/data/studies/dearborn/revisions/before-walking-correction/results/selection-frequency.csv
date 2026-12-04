@@ -1,0 +1,1921 @@
+mode,scenario,budget,equity,candidate_id,candidate_name,selection_percent
+walk,demand,1,0,osm-node-10754576061,Masjid Al-Salam,0.0
+walk,demand,1,0,osm-way-443393173,Dearborn Free Methodist Church,0.0
+walk,demand,1,0,osm-way-227831305,Warrendale Community Church,0.0
+walk,demand,1,0,osm-way-485446988,Saint Martha’s Church,0.0
+walk,demand,1,0,osm-way-313983817,Saint Alphonsus Church,0.0
+walk,demand,1,0,osm-way-511357233,ACCESS Youth & Family Services Center,0.0
+walk,demand,1,0,osm-way-241731047,First United Methodist Church,0.0
+walk,demand,1,0,osm-way-229334816,Henry Ford Centennial Library,0.0
+walk,demand,1,0,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+walk,demand,1,0,osm-way-1276571375,American Muslim Center,0.0
+walk,demand,1,0,osm-node-354013729,Hill Memorial Church,0.0
+walk,demand,1,0,osm-way-315559925,Dearborn Covenant Church,0.0
+walk,demand,1,0,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+walk,demand,1,0,osm-way-330079973,St Kateri Tekakwitha,0.0
+walk,demand,1,0,osm-way-58365917,Mardigian Library,0.0
+walk,demand,1,0,osm-way-229468332,Islamic Institute of Knowledge,100.0
+walk,demand,1,0.25,osm-node-10754576061,Masjid Al-Salam,0.0
+walk,demand,1,0.25,osm-way-443393173,Dearborn Free Methodist Church,0.0
+walk,demand,1,0.25,osm-way-227831305,Warrendale Community Church,0.0
+walk,demand,1,0.25,osm-way-485446988,Saint Martha’s Church,0.0
+walk,demand,1,0.25,osm-way-313983817,Saint Alphonsus Church,0.0
+walk,demand,1,0.25,osm-way-511357233,ACCESS Youth & Family Services Center,0.0
+walk,demand,1,0.25,osm-way-241731047,First United Methodist Church,0.0
+walk,demand,1,0.25,osm-way-229334816,Henry Ford Centennial Library,0.0
+walk,demand,1,0.25,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+walk,demand,1,0.25,osm-way-1276571375,American Muslim Center,0.0
+walk,demand,1,0.25,osm-node-354013729,Hill Memorial Church,0.0
+walk,demand,1,0.25,osm-way-315559925,Dearborn Covenant Church,0.0
+walk,demand,1,0.25,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+walk,demand,1,0.25,osm-way-330079973,St Kateri Tekakwitha,0.0
+walk,demand,1,0.25,osm-way-58365917,Mardigian Library,0.0
+walk,demand,1,0.25,osm-way-229468332,Islamic Institute of Knowledge,100.0
+walk,demand,1,0.5,osm-node-10754576061,Masjid Al-Salam,0.0
+walk,demand,1,0.5,osm-way-443393173,Dearborn Free Methodist Church,0.0
+walk,demand,1,0.5,osm-way-227831305,Warrendale Community Church,0.0
+walk,demand,1,0.5,osm-way-485446988,Saint Martha’s Church,0.0
+walk,demand,1,0.5,osm-way-313983817,Saint Alphonsus Church,0.0
+walk,demand,1,0.5,osm-way-511357233,ACCESS Youth & Family Services Center,0.0
+walk,demand,1,0.5,osm-way-241731047,First United Methodist Church,0.0
+walk,demand,1,0.5,osm-way-229334816,Henry Ford Centennial Library,0.0
+walk,demand,1,0.5,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+walk,demand,1,0.5,osm-way-1276571375,American Muslim Center,0.0
+walk,demand,1,0.5,osm-node-354013729,Hill Memorial Church,0.0
+walk,demand,1,0.5,osm-way-315559925,Dearborn Covenant Church,0.0
+walk,demand,1,0.5,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+walk,demand,1,0.5,osm-way-330079973,St Kateri Tekakwitha,0.0
+walk,demand,1,0.5,osm-way-58365917,Mardigian Library,0.0
+walk,demand,1,0.5,osm-way-229468332,Islamic Institute of Knowledge,100.0
+walk,demand,1,0.75,osm-node-10754576061,Masjid Al-Salam,18.0
+walk,demand,1,0.75,osm-way-443393173,Dearborn Free Methodist Church,0.0
+walk,demand,1,0.75,osm-way-227831305,Warrendale Community Church,0.0
+walk,demand,1,0.75,osm-way-485446988,Saint Martha’s Church,0.0
+walk,demand,1,0.75,osm-way-313983817,Saint Alphonsus Church,0.0
+walk,demand,1,0.75,osm-way-511357233,ACCESS Youth & Family Services Center,0.0
+walk,demand,1,0.75,osm-way-241731047,First United Methodist Church,0.0
+walk,demand,1,0.75,osm-way-229334816,Henry Ford Centennial Library,0.0
+walk,demand,1,0.75,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+walk,demand,1,0.75,osm-way-1276571375,American Muslim Center,0.0
+walk,demand,1,0.75,osm-node-354013729,Hill Memorial Church,58.0
+walk,demand,1,0.75,osm-way-315559925,Dearborn Covenant Church,0.0
+walk,demand,1,0.75,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+walk,demand,1,0.75,osm-way-330079973,St Kateri Tekakwitha,0.0
+walk,demand,1,0.75,osm-way-58365917,Mardigian Library,0.0
+walk,demand,1,0.75,osm-way-229468332,Islamic Institute of Knowledge,24.0
+walk,demand,1,1,osm-node-10754576061,Masjid Al-Salam,100.0
+walk,demand,1,1,osm-way-443393173,Dearborn Free Methodist Church,0.0
+walk,demand,1,1,osm-way-227831305,Warrendale Community Church,0.0
+walk,demand,1,1,osm-way-485446988,Saint Martha’s Church,0.0
+walk,demand,1,1,osm-way-313983817,Saint Alphonsus Church,0.0
+walk,demand,1,1,osm-way-511357233,ACCESS Youth & Family Services Center,0.0
+walk,demand,1,1,osm-way-241731047,First United Methodist Church,0.0
+walk,demand,1,1,osm-way-229334816,Henry Ford Centennial Library,0.0
+walk,demand,1,1,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+walk,demand,1,1,osm-way-1276571375,American Muslim Center,0.0
+walk,demand,1,1,osm-node-354013729,Hill Memorial Church,0.0
+walk,demand,1,1,osm-way-315559925,Dearborn Covenant Church,0.0
+walk,demand,1,1,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+walk,demand,1,1,osm-way-330079973,St Kateri Tekakwitha,0.0
+walk,demand,1,1,osm-way-58365917,Mardigian Library,0.0
+walk,demand,1,1,osm-way-229468332,Islamic Institute of Knowledge,0.0
+walk,demand,2,0,osm-node-10754576061,Masjid Al-Salam,0.0
+walk,demand,2,0,osm-way-443393173,Dearborn Free Methodist Church,50.0
+walk,demand,2,0,osm-way-227831305,Warrendale Community Church,0.0
+walk,demand,2,0,osm-way-485446988,Saint Martha’s Church,0.0
+walk,demand,2,0,osm-way-313983817,Saint Alphonsus Church,34.0
+walk,demand,2,0,osm-way-511357233,ACCESS Youth & Family Services Center,14.0
+walk,demand,2,0,osm-way-241731047,First United Methodist Church,0.0
+walk,demand,2,0,osm-way-229334816,Henry Ford Centennial Library,0.0
+walk,demand,2,0,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+walk,demand,2,0,osm-way-1276571375,American Muslim Center,0.0
+walk,demand,2,0,osm-node-354013729,Hill Memorial Church,34.0
+walk,demand,2,0,osm-way-315559925,Dearborn Covenant Church,0.0
+walk,demand,2,0,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+walk,demand,2,0,osm-way-330079973,St Kateri Tekakwitha,0.0
+walk,demand,2,0,osm-way-58365917,Mardigian Library,2.0
+walk,demand,2,0,osm-way-229468332,Islamic Institute of Knowledge,66.0
+walk,demand,2,0.25,osm-node-10754576061,Masjid Al-Salam,22.0
+walk,demand,2,0.25,osm-way-443393173,Dearborn Free Methodist Church,0.0
+walk,demand,2,0.25,osm-way-227831305,Warrendale Community Church,0.0
+walk,demand,2,0.25,osm-way-485446988,Saint Martha’s Church,0.0
+walk,demand,2,0.25,osm-way-313983817,Saint Alphonsus Church,12.0
+walk,demand,2,0.25,osm-way-511357233,ACCESS Youth & Family Services Center,78.0
+walk,demand,2,0.25,osm-way-241731047,First United Methodist Church,0.0
+walk,demand,2,0.25,osm-way-229334816,Henry Ford Centennial Library,0.0
+walk,demand,2,0.25,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+walk,demand,2,0.25,osm-way-1276571375,American Muslim Center,0.0
+walk,demand,2,0.25,osm-node-354013729,Hill Memorial Church,0.0
+walk,demand,2,0.25,osm-way-315559925,Dearborn Covenant Church,0.0
+walk,demand,2,0.25,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+walk,demand,2,0.25,osm-way-330079973,St Kateri Tekakwitha,0.0
+walk,demand,2,0.25,osm-way-58365917,Mardigian Library,0.0
+walk,demand,2,0.25,osm-way-229468332,Islamic Institute of Knowledge,88.0
+walk,demand,2,0.5,osm-node-10754576061,Masjid Al-Salam,22.0
+walk,demand,2,0.5,osm-way-443393173,Dearborn Free Methodist Church,0.0
+walk,demand,2,0.5,osm-way-227831305,Warrendale Community Church,0.0
+walk,demand,2,0.5,osm-way-485446988,Saint Martha’s Church,0.0
+walk,demand,2,0.5,osm-way-313983817,Saint Alphonsus Church,12.0
+walk,demand,2,0.5,osm-way-511357233,ACCESS Youth & Family Services Center,78.0
+walk,demand,2,0.5,osm-way-241731047,First United Methodist Church,0.0
+walk,demand,2,0.5,osm-way-229334816,Henry Ford Centennial Library,0.0
+walk,demand,2,0.5,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+walk,demand,2,0.5,osm-way-1276571375,American Muslim Center,0.0
+walk,demand,2,0.5,osm-node-354013729,Hill Memorial Church,0.0
+walk,demand,2,0.5,osm-way-315559925,Dearborn Covenant Church,0.0
+walk,demand,2,0.5,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+walk,demand,2,0.5,osm-way-330079973,St Kateri Tekakwitha,0.0
+walk,demand,2,0.5,osm-way-58365917,Mardigian Library,0.0
+walk,demand,2,0.5,osm-way-229468332,Islamic Institute of Knowledge,88.0
+walk,demand,2,0.75,osm-node-10754576061,Masjid Al-Salam,22.0
+walk,demand,2,0.75,osm-way-443393173,Dearborn Free Methodist Church,0.0
+walk,demand,2,0.75,osm-way-227831305,Warrendale Community Church,0.0
+walk,demand,2,0.75,osm-way-485446988,Saint Martha’s Church,0.0
+walk,demand,2,0.75,osm-way-313983817,Saint Alphonsus Church,12.0
+walk,demand,2,0.75,osm-way-511357233,ACCESS Youth & Family Services Center,78.0
+walk,demand,2,0.75,osm-way-241731047,First United Methodist Church,0.0
+walk,demand,2,0.75,osm-way-229334816,Henry Ford Centennial Library,0.0
+walk,demand,2,0.75,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+walk,demand,2,0.75,osm-way-1276571375,American Muslim Center,0.0
+walk,demand,2,0.75,osm-node-354013729,Hill Memorial Church,0.0
+walk,demand,2,0.75,osm-way-315559925,Dearborn Covenant Church,0.0
+walk,demand,2,0.75,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+walk,demand,2,0.75,osm-way-330079973,St Kateri Tekakwitha,0.0
+walk,demand,2,0.75,osm-way-58365917,Mardigian Library,0.0
+walk,demand,2,0.75,osm-way-229468332,Islamic Institute of Knowledge,88.0
+walk,demand,2,1,osm-node-10754576061,Masjid Al-Salam,100.0
+walk,demand,2,1,osm-way-443393173,Dearborn Free Methodist Church,0.0
+walk,demand,2,1,osm-way-227831305,Warrendale Community Church,0.0
+walk,demand,2,1,osm-way-485446988,Saint Martha’s Church,0.0
+walk,demand,2,1,osm-way-313983817,Saint Alphonsus Church,100.0
+walk,demand,2,1,osm-way-511357233,ACCESS Youth & Family Services Center,0.0
+walk,demand,2,1,osm-way-241731047,First United Methodist Church,0.0
+walk,demand,2,1,osm-way-229334816,Henry Ford Centennial Library,0.0
+walk,demand,2,1,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+walk,demand,2,1,osm-way-1276571375,American Muslim Center,0.0
+walk,demand,2,1,osm-node-354013729,Hill Memorial Church,0.0
+walk,demand,2,1,osm-way-315559925,Dearborn Covenant Church,0.0
+walk,demand,2,1,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+walk,demand,2,1,osm-way-330079973,St Kateri Tekakwitha,0.0
+walk,demand,2,1,osm-way-58365917,Mardigian Library,0.0
+walk,demand,2,1,osm-way-229468332,Islamic Institute of Knowledge,0.0
+walk,demand,3,0,osm-node-10754576061,Masjid Al-Salam,0.0
+walk,demand,3,0,osm-way-443393173,Dearborn Free Methodist Church,92.0
+walk,demand,3,0,osm-way-227831305,Warrendale Community Church,0.0
+walk,demand,3,0,osm-way-485446988,Saint Martha’s Church,0.0
+walk,demand,3,0,osm-way-313983817,Saint Alphonsus Church,76.0
+walk,demand,3,0,osm-way-511357233,ACCESS Youth & Family Services Center,28.0
+walk,demand,3,0,osm-way-241731047,First United Methodist Church,0.0
+walk,demand,3,0,osm-way-229334816,Henry Ford Centennial Library,0.0
+walk,demand,3,0,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+walk,demand,3,0,osm-way-1276571375,American Muslim Center,0.0
+walk,demand,3,0,osm-node-354013729,Hill Memorial Church,76.0
+walk,demand,3,0,osm-way-315559925,Dearborn Covenant Church,0.0
+walk,demand,3,0,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+walk,demand,3,0,osm-way-330079973,St Kateri Tekakwitha,0.0
+walk,demand,3,0,osm-way-58365917,Mardigian Library,4.0
+walk,demand,3,0,osm-way-229468332,Islamic Institute of Knowledge,24.0
+walk,demand,3,0.25,osm-node-10754576061,Masjid Al-Salam,14.0
+walk,demand,3,0.25,osm-way-443393173,Dearborn Free Methodist Church,100.0
+walk,demand,3,0.25,osm-way-227831305,Warrendale Community Church,0.0
+walk,demand,3,0.25,osm-way-485446988,Saint Martha’s Church,0.0
+walk,demand,3,0.25,osm-way-313983817,Saint Alphonsus Church,6.0
+walk,demand,3,0.25,osm-way-511357233,ACCESS Youth & Family Services Center,86.0
+walk,demand,3,0.25,osm-way-241731047,First United Methodist Church,0.0
+walk,demand,3,0.25,osm-way-229334816,Henry Ford Centennial Library,0.0
+walk,demand,3,0.25,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+walk,demand,3,0.25,osm-way-1276571375,American Muslim Center,0.0
+walk,demand,3,0.25,osm-node-354013729,Hill Memorial Church,0.0
+walk,demand,3,0.25,osm-way-315559925,Dearborn Covenant Church,0.0
+walk,demand,3,0.25,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+walk,demand,3,0.25,osm-way-330079973,St Kateri Tekakwitha,0.0
+walk,demand,3,0.25,osm-way-58365917,Mardigian Library,0.0
+walk,demand,3,0.25,osm-way-229468332,Islamic Institute of Knowledge,94.0
+walk,demand,3,0.5,osm-node-10754576061,Masjid Al-Salam,12.0
+walk,demand,3,0.5,osm-way-443393173,Dearborn Free Methodist Church,100.0
+walk,demand,3,0.5,osm-way-227831305,Warrendale Community Church,0.0
+walk,demand,3,0.5,osm-way-485446988,Saint Martha’s Church,0.0
+walk,demand,3,0.5,osm-way-313983817,Saint Alphonsus Church,4.0
+walk,demand,3,0.5,osm-way-511357233,ACCESS Youth & Family Services Center,88.0
+walk,demand,3,0.5,osm-way-241731047,First United Methodist Church,0.0
+walk,demand,3,0.5,osm-way-229334816,Henry Ford Centennial Library,0.0
+walk,demand,3,0.5,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+walk,demand,3,0.5,osm-way-1276571375,American Muslim Center,0.0
+walk,demand,3,0.5,osm-node-354013729,Hill Memorial Church,0.0
+walk,demand,3,0.5,osm-way-315559925,Dearborn Covenant Church,0.0
+walk,demand,3,0.5,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+walk,demand,3,0.5,osm-way-330079973,St Kateri Tekakwitha,0.0
+walk,demand,3,0.5,osm-way-58365917,Mardigian Library,0.0
+walk,demand,3,0.5,osm-way-229468332,Islamic Institute of Knowledge,96.0
+walk,demand,3,0.75,osm-node-10754576061,Masjid Al-Salam,10.0
+walk,demand,3,0.75,osm-way-443393173,Dearborn Free Methodist Church,100.0
+walk,demand,3,0.75,osm-way-227831305,Warrendale Community Church,0.0
+walk,demand,3,0.75,osm-way-485446988,Saint Martha’s Church,0.0
+walk,demand,3,0.75,osm-way-313983817,Saint Alphonsus Church,2.0
+walk,demand,3,0.75,osm-way-511357233,ACCESS Youth & Family Services Center,90.0
+walk,demand,3,0.75,osm-way-241731047,First United Methodist Church,0.0
+walk,demand,3,0.75,osm-way-229334816,Henry Ford Centennial Library,0.0
+walk,demand,3,0.75,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+walk,demand,3,0.75,osm-way-1276571375,American Muslim Center,0.0
+walk,demand,3,0.75,osm-node-354013729,Hill Memorial Church,0.0
+walk,demand,3,0.75,osm-way-315559925,Dearborn Covenant Church,0.0
+walk,demand,3,0.75,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+walk,demand,3,0.75,osm-way-330079973,St Kateri Tekakwitha,0.0
+walk,demand,3,0.75,osm-way-58365917,Mardigian Library,0.0
+walk,demand,3,0.75,osm-way-229468332,Islamic Institute of Knowledge,98.0
+walk,demand,3,1,osm-node-10754576061,Masjid Al-Salam,46.0
+walk,demand,3,1,osm-way-443393173,Dearborn Free Methodist Church,100.0
+walk,demand,3,1,osm-way-227831305,Warrendale Community Church,0.0
+walk,demand,3,1,osm-way-485446988,Saint Martha’s Church,0.0
+walk,demand,3,1,osm-way-313983817,Saint Alphonsus Church,100.0
+walk,demand,3,1,osm-way-511357233,ACCESS Youth & Family Services Center,54.0
+walk,demand,3,1,osm-way-241731047,First United Methodist Church,0.0
+walk,demand,3,1,osm-way-229334816,Henry Ford Centennial Library,0.0
+walk,demand,3,1,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+walk,demand,3,1,osm-way-1276571375,American Muslim Center,0.0
+walk,demand,3,1,osm-node-354013729,Hill Memorial Church,0.0
+walk,demand,3,1,osm-way-315559925,Dearborn Covenant Church,0.0
+walk,demand,3,1,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+walk,demand,3,1,osm-way-330079973,St Kateri Tekakwitha,0.0
+walk,demand,3,1,osm-way-58365917,Mardigian Library,0.0
+walk,demand,3,1,osm-way-229468332,Islamic Institute of Knowledge,0.0
+walk,demand,5,0,osm-node-10754576061,Masjid Al-Salam,0.0
+walk,demand,5,0,osm-way-443393173,Dearborn Free Methodist Church,100.0
+walk,demand,5,0,osm-way-227831305,Warrendale Community Church,0.0
+walk,demand,5,0,osm-way-485446988,Saint Martha’s Church,0.0
+walk,demand,5,0,osm-way-313983817,Saint Alphonsus Church,100.0
+walk,demand,5,0,osm-way-511357233,ACCESS Youth & Family Services Center,100.0
+walk,demand,5,0,osm-way-241731047,First United Methodist Church,0.0
+walk,demand,5,0,osm-way-229334816,Henry Ford Centennial Library,0.0
+walk,demand,5,0,osm-node-461962122,Cherry Hill Presbyterian Church,2.0
+walk,demand,5,0,osm-way-1276571375,American Muslim Center,0.0
+walk,demand,5,0,osm-node-354013729,Hill Memorial Church,100.0
+walk,demand,5,0,osm-way-315559925,Dearborn Covenant Church,0.0
+walk,demand,5,0,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+walk,demand,5,0,osm-way-330079973,St Kateri Tekakwitha,0.0
+walk,demand,5,0,osm-way-58365917,Mardigian Library,98.0
+walk,demand,5,0,osm-way-229468332,Islamic Institute of Knowledge,0.0
+walk,demand,5,0.25,osm-node-10754576061,Masjid Al-Salam,0.0
+walk,demand,5,0.25,osm-way-443393173,Dearborn Free Methodist Church,100.0
+walk,demand,5,0.25,osm-way-227831305,Warrendale Community Church,0.0
+walk,demand,5,0.25,osm-way-485446988,Saint Martha’s Church,0.0
+walk,demand,5,0.25,osm-way-313983817,Saint Alphonsus Church,46.0
+walk,demand,5,0.25,osm-way-511357233,ACCESS Youth & Family Services Center,100.0
+walk,demand,5,0.25,osm-way-241731047,First United Methodist Church,0.0
+walk,demand,5,0.25,osm-way-229334816,Henry Ford Centennial Library,0.0
+walk,demand,5,0.25,osm-node-461962122,Cherry Hill Presbyterian Church,54.0
+walk,demand,5,0.25,osm-way-1276571375,American Muslim Center,0.0
+walk,demand,5,0.25,osm-node-354013729,Hill Memorial Church,46.0
+walk,demand,5,0.25,osm-way-315559925,Dearborn Covenant Church,0.0
+walk,demand,5,0.25,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+walk,demand,5,0.25,osm-way-330079973,St Kateri Tekakwitha,0.0
+walk,demand,5,0.25,osm-way-58365917,Mardigian Library,100.0
+walk,demand,5,0.25,osm-way-229468332,Islamic Institute of Knowledge,54.0
+walk,demand,5,0.5,osm-node-10754576061,Masjid Al-Salam,0.0
+walk,demand,5,0.5,osm-way-443393173,Dearborn Free Methodist Church,100.0
+walk,demand,5,0.5,osm-way-227831305,Warrendale Community Church,0.0
+walk,demand,5,0.5,osm-way-485446988,Saint Martha’s Church,0.0
+walk,demand,5,0.5,osm-way-313983817,Saint Alphonsus Church,0.0
+walk,demand,5,0.5,osm-way-511357233,ACCESS Youth & Family Services Center,100.0
+walk,demand,5,0.5,osm-way-241731047,First United Methodist Church,0.0
+walk,demand,5,0.5,osm-way-229334816,Henry Ford Centennial Library,0.0
+walk,demand,5,0.5,osm-node-461962122,Cherry Hill Presbyterian Church,100.0
+walk,demand,5,0.5,osm-way-1276571375,American Muslim Center,0.0
+walk,demand,5,0.5,osm-node-354013729,Hill Memorial Church,0.0
+walk,demand,5,0.5,osm-way-315559925,Dearborn Covenant Church,0.0
+walk,demand,5,0.5,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+walk,demand,5,0.5,osm-way-330079973,St Kateri Tekakwitha,0.0
+walk,demand,5,0.5,osm-way-58365917,Mardigian Library,100.0
+walk,demand,5,0.5,osm-way-229468332,Islamic Institute of Knowledge,100.0
+walk,demand,5,0.75,osm-node-10754576061,Masjid Al-Salam,0.0
+walk,demand,5,0.75,osm-way-443393173,Dearborn Free Methodist Church,100.0
+walk,demand,5,0.75,osm-way-227831305,Warrendale Community Church,0.0
+walk,demand,5,0.75,osm-way-485446988,Saint Martha’s Church,2.0
+walk,demand,5,0.75,osm-way-313983817,Saint Alphonsus Church,0.0
+walk,demand,5,0.75,osm-way-511357233,ACCESS Youth & Family Services Center,100.0
+walk,demand,5,0.75,osm-way-241731047,First United Methodist Church,0.0
+walk,demand,5,0.75,osm-way-229334816,Henry Ford Centennial Library,0.0
+walk,demand,5,0.75,osm-node-461962122,Cherry Hill Presbyterian Church,98.0
+walk,demand,5,0.75,osm-way-1276571375,American Muslim Center,0.0
+walk,demand,5,0.75,osm-node-354013729,Hill Memorial Church,0.0
+walk,demand,5,0.75,osm-way-315559925,Dearborn Covenant Church,0.0
+walk,demand,5,0.75,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+walk,demand,5,0.75,osm-way-330079973,St Kateri Tekakwitha,0.0
+walk,demand,5,0.75,osm-way-58365917,Mardigian Library,100.0
+walk,demand,5,0.75,osm-way-229468332,Islamic Institute of Knowledge,100.0
+walk,demand,5,1,osm-node-10754576061,Masjid Al-Salam,0.0
+walk,demand,5,1,osm-way-443393173,Dearborn Free Methodist Church,100.0
+walk,demand,5,1,osm-way-227831305,Warrendale Community Church,96.0
+walk,demand,5,1,osm-way-485446988,Saint Martha’s Church,6.0
+walk,demand,5,1,osm-way-313983817,Saint Alphonsus Church,0.0
+walk,demand,5,1,osm-way-511357233,ACCESS Youth & Family Services Center,100.0
+walk,demand,5,1,osm-way-241731047,First United Methodist Church,0.0
+walk,demand,5,1,osm-way-229334816,Henry Ford Centennial Library,0.0
+walk,demand,5,1,osm-node-461962122,Cherry Hill Presbyterian Church,94.0
+walk,demand,5,1,osm-way-1276571375,American Muslim Center,0.0
+walk,demand,5,1,osm-node-354013729,Hill Memorial Church,0.0
+walk,demand,5,1,osm-way-315559925,Dearborn Covenant Church,0.0
+walk,demand,5,1,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+walk,demand,5,1,osm-way-330079973,St Kateri Tekakwitha,0.0
+walk,demand,5,1,osm-way-58365917,Mardigian Library,4.0
+walk,demand,5,1,osm-way-229468332,Islamic Institute of Knowledge,100.0
+walk,travel,1,0,osm-node-10754576061,Masjid Al-Salam,0.0
+walk,travel,1,0,osm-way-443393173,Dearborn Free Methodist Church,0.0
+walk,travel,1,0,osm-way-227831305,Warrendale Community Church,0.0
+walk,travel,1,0,osm-way-485446988,Saint Martha’s Church,0.0
+walk,travel,1,0,osm-way-313983817,Saint Alphonsus Church,2.0
+walk,travel,1,0,osm-way-511357233,ACCESS Youth & Family Services Center,0.0
+walk,travel,1,0,osm-way-241731047,First United Methodist Church,0.0
+walk,travel,1,0,osm-way-229334816,Henry Ford Centennial Library,0.0
+walk,travel,1,0,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+walk,travel,1,0,osm-way-1276571375,American Muslim Center,0.0
+walk,travel,1,0,osm-node-354013729,Hill Memorial Church,2.0
+walk,travel,1,0,osm-way-315559925,Dearborn Covenant Church,0.0
+walk,travel,1,0,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+walk,travel,1,0,osm-way-330079973,St Kateri Tekakwitha,0.0
+walk,travel,1,0,osm-way-58365917,Mardigian Library,0.0
+walk,travel,1,0,osm-way-229468332,Islamic Institute of Knowledge,96.0
+walk,travel,1,0.25,osm-node-10754576061,Masjid Al-Salam,0.0
+walk,travel,1,0.25,osm-way-443393173,Dearborn Free Methodist Church,0.0
+walk,travel,1,0.25,osm-way-227831305,Warrendale Community Church,0.0
+walk,travel,1,0.25,osm-way-485446988,Saint Martha’s Church,0.0
+walk,travel,1,0.25,osm-way-313983817,Saint Alphonsus Church,2.0
+walk,travel,1,0.25,osm-way-511357233,ACCESS Youth & Family Services Center,0.0
+walk,travel,1,0.25,osm-way-241731047,First United Methodist Church,0.0
+walk,travel,1,0.25,osm-way-229334816,Henry Ford Centennial Library,0.0
+walk,travel,1,0.25,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+walk,travel,1,0.25,osm-way-1276571375,American Muslim Center,0.0
+walk,travel,1,0.25,osm-node-354013729,Hill Memorial Church,12.0
+walk,travel,1,0.25,osm-way-315559925,Dearborn Covenant Church,0.0
+walk,travel,1,0.25,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+walk,travel,1,0.25,osm-way-330079973,St Kateri Tekakwitha,0.0
+walk,travel,1,0.25,osm-way-58365917,Mardigian Library,0.0
+walk,travel,1,0.25,osm-way-229468332,Islamic Institute of Knowledge,86.0
+walk,travel,1,0.5,osm-node-10754576061,Masjid Al-Salam,6.0
+walk,travel,1,0.5,osm-way-443393173,Dearborn Free Methodist Church,0.0
+walk,travel,1,0.5,osm-way-227831305,Warrendale Community Church,0.0
+walk,travel,1,0.5,osm-way-485446988,Saint Martha’s Church,0.0
+walk,travel,1,0.5,osm-way-313983817,Saint Alphonsus Church,0.0
+walk,travel,1,0.5,osm-way-511357233,ACCESS Youth & Family Services Center,0.0
+walk,travel,1,0.5,osm-way-241731047,First United Methodist Church,0.0
+walk,travel,1,0.5,osm-way-229334816,Henry Ford Centennial Library,0.0
+walk,travel,1,0.5,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+walk,travel,1,0.5,osm-way-1276571375,American Muslim Center,0.0
+walk,travel,1,0.5,osm-node-354013729,Hill Memorial Church,20.0
+walk,travel,1,0.5,osm-way-315559925,Dearborn Covenant Church,0.0
+walk,travel,1,0.5,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+walk,travel,1,0.5,osm-way-330079973,St Kateri Tekakwitha,0.0
+walk,travel,1,0.5,osm-way-58365917,Mardigian Library,0.0
+walk,travel,1,0.5,osm-way-229468332,Islamic Institute of Knowledge,74.0
+walk,travel,1,0.75,osm-node-10754576061,Masjid Al-Salam,18.0
+walk,travel,1,0.75,osm-way-443393173,Dearborn Free Methodist Church,0.0
+walk,travel,1,0.75,osm-way-227831305,Warrendale Community Church,0.0
+walk,travel,1,0.75,osm-way-485446988,Saint Martha’s Church,0.0
+walk,travel,1,0.75,osm-way-313983817,Saint Alphonsus Church,0.0
+walk,travel,1,0.75,osm-way-511357233,ACCESS Youth & Family Services Center,0.0
+walk,travel,1,0.75,osm-way-241731047,First United Methodist Church,0.0
+walk,travel,1,0.75,osm-way-229334816,Henry Ford Centennial Library,0.0
+walk,travel,1,0.75,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+walk,travel,1,0.75,osm-way-1276571375,American Muslim Center,0.0
+walk,travel,1,0.75,osm-node-354013729,Hill Memorial Church,28.0
+walk,travel,1,0.75,osm-way-315559925,Dearborn Covenant Church,0.0
+walk,travel,1,0.75,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+walk,travel,1,0.75,osm-way-330079973,St Kateri Tekakwitha,0.0
+walk,travel,1,0.75,osm-way-58365917,Mardigian Library,0.0
+walk,travel,1,0.75,osm-way-229468332,Islamic Institute of Knowledge,54.0
+walk,travel,1,1,osm-node-10754576061,Masjid Al-Salam,30.0
+walk,travel,1,1,osm-way-443393173,Dearborn Free Methodist Church,0.0
+walk,travel,1,1,osm-way-227831305,Warrendale Community Church,0.0
+walk,travel,1,1,osm-way-485446988,Saint Martha’s Church,0.0
+walk,travel,1,1,osm-way-313983817,Saint Alphonsus Church,0.0
+walk,travel,1,1,osm-way-511357233,ACCESS Youth & Family Services Center,0.0
+walk,travel,1,1,osm-way-241731047,First United Methodist Church,0.0
+walk,travel,1,1,osm-way-229334816,Henry Ford Centennial Library,0.0
+walk,travel,1,1,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+walk,travel,1,1,osm-way-1276571375,American Muslim Center,0.0
+walk,travel,1,1,osm-node-354013729,Hill Memorial Church,32.0
+walk,travel,1,1,osm-way-315559925,Dearborn Covenant Church,0.0
+walk,travel,1,1,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+walk,travel,1,1,osm-way-330079973,St Kateri Tekakwitha,0.0
+walk,travel,1,1,osm-way-58365917,Mardigian Library,0.0
+walk,travel,1,1,osm-way-229468332,Islamic Institute of Knowledge,38.0
+walk,travel,2,0,osm-node-10754576061,Masjid Al-Salam,8.0
+walk,travel,2,0,osm-way-443393173,Dearborn Free Methodist Church,58.0
+walk,travel,2,0,osm-way-227831305,Warrendale Community Church,0.0
+walk,travel,2,0,osm-way-485446988,Saint Martha’s Church,0.0
+walk,travel,2,0,osm-way-313983817,Saint Alphonsus Church,40.0
+walk,travel,2,0,osm-way-511357233,ACCESS Youth & Family Services Center,2.0
+walk,travel,2,0,osm-way-241731047,First United Methodist Church,0.0
+walk,travel,2,0,osm-way-229334816,Henry Ford Centennial Library,0.0
+walk,travel,2,0,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+walk,travel,2,0,osm-way-1276571375,American Muslim Center,0.0
+walk,travel,2,0,osm-node-354013729,Hill Memorial Church,32.0
+walk,travel,2,0,osm-way-315559925,Dearborn Covenant Church,0.0
+walk,travel,2,0,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+walk,travel,2,0,osm-way-330079973,St Kateri Tekakwitha,0.0
+walk,travel,2,0,osm-way-58365917,Mardigian Library,0.0
+walk,travel,2,0,osm-way-229468332,Islamic Institute of Knowledge,60.0
+walk,travel,2,0.25,osm-node-10754576061,Masjid Al-Salam,24.0
+walk,travel,2,0.25,osm-way-443393173,Dearborn Free Methodist Church,18.0
+walk,travel,2,0.25,osm-way-227831305,Warrendale Community Church,0.0
+walk,travel,2,0.25,osm-way-485446988,Saint Martha’s Church,0.0
+walk,travel,2,0.25,osm-way-313983817,Saint Alphonsus Church,28.0
+walk,travel,2,0.25,osm-way-511357233,ACCESS Youth & Family Services Center,42.0
+walk,travel,2,0.25,osm-way-241731047,First United Methodist Church,0.0
+walk,travel,2,0.25,osm-way-229334816,Henry Ford Centennial Library,0.0
+walk,travel,2,0.25,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+walk,travel,2,0.25,osm-way-1276571375,American Muslim Center,0.0
+walk,travel,2,0.25,osm-node-354013729,Hill Memorial Church,8.0
+walk,travel,2,0.25,osm-way-315559925,Dearborn Covenant Church,0.0
+walk,travel,2,0.25,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+walk,travel,2,0.25,osm-way-330079973,St Kateri Tekakwitha,0.0
+walk,travel,2,0.25,osm-way-58365917,Mardigian Library,8.0
+walk,travel,2,0.25,osm-way-229468332,Islamic Institute of Knowledge,72.0
+walk,travel,2,0.5,osm-node-10754576061,Masjid Al-Salam,30.0
+walk,travel,2,0.5,osm-way-443393173,Dearborn Free Methodist Church,16.0
+walk,travel,2,0.5,osm-way-227831305,Warrendale Community Church,0.0
+walk,travel,2,0.5,osm-way-485446988,Saint Martha’s Church,0.0
+walk,travel,2,0.5,osm-way-313983817,Saint Alphonsus Church,28.0
+walk,travel,2,0.5,osm-way-511357233,ACCESS Youth & Family Services Center,44.0
+walk,travel,2,0.5,osm-way-241731047,First United Methodist Church,0.0
+walk,travel,2,0.5,osm-way-229334816,Henry Ford Centennial Library,0.0
+walk,travel,2,0.5,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+walk,travel,2,0.5,osm-way-1276571375,American Muslim Center,0.0
+walk,travel,2,0.5,osm-node-354013729,Hill Memorial Church,4.0
+walk,travel,2,0.5,osm-way-315559925,Dearborn Covenant Church,0.0
+walk,travel,2,0.5,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+walk,travel,2,0.5,osm-way-330079973,St Kateri Tekakwitha,0.0
+walk,travel,2,0.5,osm-way-58365917,Mardigian Library,8.0
+walk,travel,2,0.5,osm-way-229468332,Islamic Institute of Knowledge,70.0
+walk,travel,2,0.75,osm-node-10754576061,Masjid Al-Salam,30.0
+walk,travel,2,0.75,osm-way-443393173,Dearborn Free Methodist Church,14.0
+walk,travel,2,0.75,osm-way-227831305,Warrendale Community Church,0.0
+walk,travel,2,0.75,osm-way-485446988,Saint Martha’s Church,0.0
+walk,travel,2,0.75,osm-way-313983817,Saint Alphonsus Church,24.0
+walk,travel,2,0.75,osm-way-511357233,ACCESS Youth & Family Services Center,42.0
+walk,travel,2,0.75,osm-way-241731047,First United Methodist Church,2.0
+walk,travel,2,0.75,osm-way-229334816,Henry Ford Centennial Library,0.0
+walk,travel,2,0.75,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+walk,travel,2,0.75,osm-way-1276571375,American Muslim Center,0.0
+walk,travel,2,0.75,osm-node-354013729,Hill Memorial Church,10.0
+walk,travel,2,0.75,osm-way-315559925,Dearborn Covenant Church,0.0
+walk,travel,2,0.75,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+walk,travel,2,0.75,osm-way-330079973,St Kateri Tekakwitha,0.0
+walk,travel,2,0.75,osm-way-58365917,Mardigian Library,14.0
+walk,travel,2,0.75,osm-way-229468332,Islamic Institute of Knowledge,64.0
+walk,travel,2,1,osm-node-10754576061,Masjid Al-Salam,54.0
+walk,travel,2,1,osm-way-443393173,Dearborn Free Methodist Church,14.0
+walk,travel,2,1,osm-way-227831305,Warrendale Community Church,16.0
+walk,travel,2,1,osm-way-485446988,Saint Martha’s Church,0.0
+walk,travel,2,1,osm-way-313983817,Saint Alphonsus Church,66.0
+walk,travel,2,1,osm-way-511357233,ACCESS Youth & Family Services Center,18.0
+walk,travel,2,1,osm-way-241731047,First United Methodist Church,2.0
+walk,travel,2,1,osm-way-229334816,Henry Ford Centennial Library,0.0
+walk,travel,2,1,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+walk,travel,2,1,osm-way-1276571375,American Muslim Center,0.0
+walk,travel,2,1,osm-node-354013729,Hill Memorial Church,12.0
+walk,travel,2,1,osm-way-315559925,Dearborn Covenant Church,0.0
+walk,travel,2,1,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+walk,travel,2,1,osm-way-330079973,St Kateri Tekakwitha,0.0
+walk,travel,2,1,osm-way-58365917,Mardigian Library,0.0
+walk,travel,2,1,osm-way-229468332,Islamic Institute of Knowledge,18.0
+walk,travel,3,0,osm-node-10754576061,Masjid Al-Salam,10.0
+walk,travel,3,0,osm-way-443393173,Dearborn Free Methodist Church,90.0
+walk,travel,3,0,osm-way-227831305,Warrendale Community Church,0.0
+walk,travel,3,0,osm-way-485446988,Saint Martha’s Church,0.0
+walk,travel,3,0,osm-way-313983817,Saint Alphonsus Church,56.0
+walk,travel,3,0,osm-way-511357233,ACCESS Youth & Family Services Center,34.0
+walk,travel,3,0,osm-way-241731047,First United Methodist Church,0.0
+walk,travel,3,0,osm-way-229334816,Henry Ford Centennial Library,0.0
+walk,travel,3,0,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+walk,travel,3,0,osm-way-1276571375,American Muslim Center,0.0
+walk,travel,3,0,osm-node-354013729,Hill Memorial Church,46.0
+walk,travel,3,0,osm-way-315559925,Dearborn Covenant Church,0.0
+walk,travel,3,0,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+walk,travel,3,0,osm-way-330079973,St Kateri Tekakwitha,0.0
+walk,travel,3,0,osm-way-58365917,Mardigian Library,20.0
+walk,travel,3,0,osm-way-229468332,Islamic Institute of Knowledge,44.0
+walk,travel,3,0.25,osm-node-10754576061,Masjid Al-Salam,28.0
+walk,travel,3,0.25,osm-way-443393173,Dearborn Free Methodist Church,72.0
+walk,travel,3,0.25,osm-way-227831305,Warrendale Community Church,0.0
+walk,travel,3,0.25,osm-way-485446988,Saint Martha’s Church,0.0
+walk,travel,3,0.25,osm-way-313983817,Saint Alphonsus Church,28.0
+walk,travel,3,0.25,osm-way-511357233,ACCESS Youth & Family Services Center,58.0
+walk,travel,3,0.25,osm-way-241731047,First United Methodist Church,0.0
+walk,travel,3,0.25,osm-way-229334816,Henry Ford Centennial Library,0.0
+walk,travel,3,0.25,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+walk,travel,3,0.25,osm-way-1276571375,American Muslim Center,0.0
+walk,travel,3,0.25,osm-node-354013729,Hill Memorial Church,6.0
+walk,travel,3,0.25,osm-way-315559925,Dearborn Covenant Church,0.0
+walk,travel,3,0.25,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+walk,travel,3,0.25,osm-way-330079973,St Kateri Tekakwitha,0.0
+walk,travel,3,0.25,osm-way-58365917,Mardigian Library,36.0
+walk,travel,3,0.25,osm-way-229468332,Islamic Institute of Knowledge,72.0
+walk,travel,3,0.5,osm-node-10754576061,Masjid Al-Salam,32.0
+walk,travel,3,0.5,osm-way-443393173,Dearborn Free Methodist Church,68.0
+walk,travel,3,0.5,osm-way-227831305,Warrendale Community Church,0.0
+walk,travel,3,0.5,osm-way-485446988,Saint Martha’s Church,0.0
+walk,travel,3,0.5,osm-way-313983817,Saint Alphonsus Church,24.0
+walk,travel,3,0.5,osm-way-511357233,ACCESS Youth & Family Services Center,60.0
+walk,travel,3,0.5,osm-way-241731047,First United Methodist Church,2.0
+walk,travel,3,0.5,osm-way-229334816,Henry Ford Centennial Library,0.0
+walk,travel,3,0.5,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+walk,travel,3,0.5,osm-way-1276571375,American Muslim Center,0.0
+walk,travel,3,0.5,osm-node-354013729,Hill Memorial Church,0.0
+walk,travel,3,0.5,osm-way-315559925,Dearborn Covenant Church,0.0
+walk,travel,3,0.5,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+walk,travel,3,0.5,osm-way-330079973,St Kateri Tekakwitha,0.0
+walk,travel,3,0.5,osm-way-58365917,Mardigian Library,38.0
+walk,travel,3,0.5,osm-way-229468332,Islamic Institute of Knowledge,76.0
+walk,travel,3,0.75,osm-node-10754576061,Masjid Al-Salam,24.0
+walk,travel,3,0.75,osm-way-443393173,Dearborn Free Methodist Church,64.0
+walk,travel,3,0.75,osm-way-227831305,Warrendale Community Church,0.0
+walk,travel,3,0.75,osm-way-485446988,Saint Martha’s Church,0.0
+walk,travel,3,0.75,osm-way-313983817,Saint Alphonsus Church,16.0
+walk,travel,3,0.75,osm-way-511357233,ACCESS Youth & Family Services Center,70.0
+walk,travel,3,0.75,osm-way-241731047,First United Methodist Church,2.0
+walk,travel,3,0.75,osm-way-229334816,Henry Ford Centennial Library,0.0
+walk,travel,3,0.75,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+walk,travel,3,0.75,osm-way-1276571375,American Muslim Center,0.0
+walk,travel,3,0.75,osm-node-354013729,Hill Memorial Church,2.0
+walk,travel,3,0.75,osm-way-315559925,Dearborn Covenant Church,0.0
+walk,travel,3,0.75,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+walk,travel,3,0.75,osm-way-330079973,St Kateri Tekakwitha,0.0
+walk,travel,3,0.75,osm-way-58365917,Mardigian Library,40.0
+walk,travel,3,0.75,osm-way-229468332,Islamic Institute of Knowledge,82.0
+walk,travel,3,1,osm-node-10754576061,Masjid Al-Salam,26.0
+walk,travel,3,1,osm-way-443393173,Dearborn Free Methodist Church,60.0
+walk,travel,3,1,osm-way-227831305,Warrendale Community Church,24.0
+walk,travel,3,1,osm-way-485446988,Saint Martha’s Church,0.0
+walk,travel,3,1,osm-way-313983817,Saint Alphonsus Church,46.0
+walk,travel,3,1,osm-way-511357233,ACCESS Youth & Family Services Center,68.0
+walk,travel,3,1,osm-way-241731047,First United Methodist Church,4.0
+walk,travel,3,1,osm-way-229334816,Henry Ford Centennial Library,0.0
+walk,travel,3,1,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+walk,travel,3,1,osm-way-1276571375,American Muslim Center,2.0
+walk,travel,3,1,osm-node-354013729,Hill Memorial Church,2.0
+walk,travel,3,1,osm-way-315559925,Dearborn Covenant Church,0.0
+walk,travel,3,1,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+walk,travel,3,1,osm-way-330079973,St Kateri Tekakwitha,0.0
+walk,travel,3,1,osm-way-58365917,Mardigian Library,16.0
+walk,travel,3,1,osm-way-229468332,Islamic Institute of Knowledge,52.0
+walk,travel,5,0,osm-node-10754576061,Masjid Al-Salam,0.0
+walk,travel,5,0,osm-way-443393173,Dearborn Free Methodist Church,100.0
+walk,travel,5,0,osm-way-227831305,Warrendale Community Church,0.0
+walk,travel,5,0,osm-way-485446988,Saint Martha’s Church,0.0
+walk,travel,5,0,osm-way-313983817,Saint Alphonsus Church,82.0
+walk,travel,5,0,osm-way-511357233,ACCESS Youth & Family Services Center,100.0
+walk,travel,5,0,osm-way-241731047,First United Methodist Church,0.0
+walk,travel,5,0,osm-way-229334816,Henry Ford Centennial Library,0.0
+walk,travel,5,0,osm-node-461962122,Cherry Hill Presbyterian Church,20.0
+walk,travel,5,0,osm-way-1276571375,American Muslim Center,0.0
+walk,travel,5,0,osm-node-354013729,Hill Memorial Church,90.0
+walk,travel,5,0,osm-way-315559925,Dearborn Covenant Church,0.0
+walk,travel,5,0,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+walk,travel,5,0,osm-way-330079973,St Kateri Tekakwitha,0.0
+walk,travel,5,0,osm-way-58365917,Mardigian Library,90.0
+walk,travel,5,0,osm-way-229468332,Islamic Institute of Knowledge,18.0
+walk,travel,5,0.25,osm-node-10754576061,Masjid Al-Salam,4.0
+walk,travel,5,0.25,osm-way-443393173,Dearborn Free Methodist Church,100.0
+walk,travel,5,0.25,osm-way-227831305,Warrendale Community Church,0.0
+walk,travel,5,0.25,osm-way-485446988,Saint Martha’s Church,6.0
+walk,travel,5,0.25,osm-way-313983817,Saint Alphonsus Church,62.0
+walk,travel,5,0.25,osm-way-511357233,ACCESS Youth & Family Services Center,96.0
+walk,travel,5,0.25,osm-way-241731047,First United Methodist Church,0.0
+walk,travel,5,0.25,osm-way-229334816,Henry Ford Centennial Library,0.0
+walk,travel,5,0.25,osm-node-461962122,Cherry Hill Presbyterian Church,28.0
+walk,travel,5,0.25,osm-way-1276571375,American Muslim Center,0.0
+walk,travel,5,0.25,osm-node-354013729,Hill Memorial Church,66.0
+walk,travel,5,0.25,osm-way-315559925,Dearborn Covenant Church,0.0
+walk,travel,5,0.25,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+walk,travel,5,0.25,osm-way-330079973,St Kateri Tekakwitha,0.0
+walk,travel,5,0.25,osm-way-58365917,Mardigian Library,100.0
+walk,travel,5,0.25,osm-way-229468332,Islamic Institute of Knowledge,38.0
+walk,travel,5,0.5,osm-node-10754576061,Masjid Al-Salam,6.0
+walk,travel,5,0.5,osm-way-443393173,Dearborn Free Methodist Church,100.0
+walk,travel,5,0.5,osm-way-227831305,Warrendale Community Church,0.0
+walk,travel,5,0.5,osm-way-485446988,Saint Martha’s Church,22.0
+walk,travel,5,0.5,osm-way-313983817,Saint Alphonsus Church,44.0
+walk,travel,5,0.5,osm-way-511357233,ACCESS Youth & Family Services Center,94.0
+walk,travel,5,0.5,osm-way-241731047,First United Methodist Church,0.0
+walk,travel,5,0.5,osm-way-229334816,Henry Ford Centennial Library,0.0
+walk,travel,5,0.5,osm-node-461962122,Cherry Hill Presbyterian Church,34.0
+walk,travel,5,0.5,osm-way-1276571375,American Muslim Center,0.0
+walk,travel,5,0.5,osm-node-354013729,Hill Memorial Church,44.0
+walk,travel,5,0.5,osm-way-315559925,Dearborn Covenant Church,0.0
+walk,travel,5,0.5,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+walk,travel,5,0.5,osm-way-330079973,St Kateri Tekakwitha,0.0
+walk,travel,5,0.5,osm-way-58365917,Mardigian Library,100.0
+walk,travel,5,0.5,osm-way-229468332,Islamic Institute of Knowledge,56.0
+walk,travel,5,0.75,osm-node-10754576061,Masjid Al-Salam,6.0
+walk,travel,5,0.75,osm-way-443393173,Dearborn Free Methodist Church,100.0
+walk,travel,5,0.75,osm-way-227831305,Warrendale Community Church,0.0
+walk,travel,5,0.75,osm-way-485446988,Saint Martha’s Church,42.0
+walk,travel,5,0.75,osm-way-313983817,Saint Alphonsus Church,28.0
+walk,travel,5,0.75,osm-way-511357233,ACCESS Youth & Family Services Center,94.0
+walk,travel,5,0.75,osm-way-241731047,First United Methodist Church,0.0
+walk,travel,5,0.75,osm-way-229334816,Henry Ford Centennial Library,0.0
+walk,travel,5,0.75,osm-node-461962122,Cherry Hill Presbyterian Church,38.0
+walk,travel,5,0.75,osm-way-1276571375,American Muslim Center,0.0
+walk,travel,5,0.75,osm-node-354013729,Hill Memorial Church,20.0
+walk,travel,5,0.75,osm-way-315559925,Dearborn Covenant Church,0.0
+walk,travel,5,0.75,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+walk,travel,5,0.75,osm-way-330079973,St Kateri Tekakwitha,0.0
+walk,travel,5,0.75,osm-way-58365917,Mardigian Library,100.0
+walk,travel,5,0.75,osm-way-229468332,Islamic Institute of Knowledge,72.0
+walk,travel,5,1,osm-node-10754576061,Masjid Al-Salam,6.0
+walk,travel,5,1,osm-way-443393173,Dearborn Free Methodist Church,100.0
+walk,travel,5,1,osm-way-227831305,Warrendale Community Church,46.0
+walk,travel,5,1,osm-way-485446988,Saint Martha’s Church,50.0
+walk,travel,5,1,osm-way-313983817,Saint Alphonsus Church,30.0
+walk,travel,5,1,osm-way-511357233,ACCESS Youth & Family Services Center,94.0
+walk,travel,5,1,osm-way-241731047,First United Methodist Church,0.0
+walk,travel,5,1,osm-way-229334816,Henry Ford Centennial Library,0.0
+walk,travel,5,1,osm-node-461962122,Cherry Hill Presbyterian Church,34.0
+walk,travel,5,1,osm-way-1276571375,American Muslim Center,0.0
+walk,travel,5,1,osm-node-354013729,Hill Memorial Church,16.0
+walk,travel,5,1,osm-way-315559925,Dearborn Covenant Church,4.0
+walk,travel,5,1,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+walk,travel,5,1,osm-way-330079973,St Kateri Tekakwitha,0.0
+walk,travel,5,1,osm-way-58365917,Mardigian Library,50.0
+walk,travel,5,1,osm-way-229468332,Islamic Institute of Knowledge,70.0
+walk,joint,1,0,osm-node-10754576061,Masjid Al-Salam,0.0
+walk,joint,1,0,osm-way-443393173,Dearborn Free Methodist Church,0.0
+walk,joint,1,0,osm-way-227831305,Warrendale Community Church,0.0
+walk,joint,1,0,osm-way-485446988,Saint Martha’s Church,0.0
+walk,joint,1,0,osm-way-313983817,Saint Alphonsus Church,2.0
+walk,joint,1,0,osm-way-511357233,ACCESS Youth & Family Services Center,0.0
+walk,joint,1,0,osm-way-241731047,First United Methodist Church,0.0
+walk,joint,1,0,osm-way-229334816,Henry Ford Centennial Library,0.0
+walk,joint,1,0,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+walk,joint,1,0,osm-way-1276571375,American Muslim Center,0.0
+walk,joint,1,0,osm-node-354013729,Hill Memorial Church,4.0
+walk,joint,1,0,osm-way-315559925,Dearborn Covenant Church,0.0
+walk,joint,1,0,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+walk,joint,1,0,osm-way-330079973,St Kateri Tekakwitha,0.0
+walk,joint,1,0,osm-way-58365917,Mardigian Library,0.0
+walk,joint,1,0,osm-way-229468332,Islamic Institute of Knowledge,94.0
+walk,joint,1,0.25,osm-node-10754576061,Masjid Al-Salam,0.0
+walk,joint,1,0.25,osm-way-443393173,Dearborn Free Methodist Church,0.0
+walk,joint,1,0.25,osm-way-227831305,Warrendale Community Church,0.0
+walk,joint,1,0.25,osm-way-485446988,Saint Martha’s Church,0.0
+walk,joint,1,0.25,osm-way-313983817,Saint Alphonsus Church,0.0
+walk,joint,1,0.25,osm-way-511357233,ACCESS Youth & Family Services Center,0.0
+walk,joint,1,0.25,osm-way-241731047,First United Methodist Church,0.0
+walk,joint,1,0.25,osm-way-229334816,Henry Ford Centennial Library,0.0
+walk,joint,1,0.25,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+walk,joint,1,0.25,osm-way-1276571375,American Muslim Center,0.0
+walk,joint,1,0.25,osm-node-354013729,Hill Memorial Church,18.0
+walk,joint,1,0.25,osm-way-315559925,Dearborn Covenant Church,0.0
+walk,joint,1,0.25,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+walk,joint,1,0.25,osm-way-330079973,St Kateri Tekakwitha,0.0
+walk,joint,1,0.25,osm-way-58365917,Mardigian Library,0.0
+walk,joint,1,0.25,osm-way-229468332,Islamic Institute of Knowledge,82.0
+walk,joint,1,0.5,osm-node-10754576061,Masjid Al-Salam,8.0
+walk,joint,1,0.5,osm-way-443393173,Dearborn Free Methodist Church,0.0
+walk,joint,1,0.5,osm-way-227831305,Warrendale Community Church,0.0
+walk,joint,1,0.5,osm-way-485446988,Saint Martha’s Church,0.0
+walk,joint,1,0.5,osm-way-313983817,Saint Alphonsus Church,0.0
+walk,joint,1,0.5,osm-way-511357233,ACCESS Youth & Family Services Center,0.0
+walk,joint,1,0.5,osm-way-241731047,First United Methodist Church,0.0
+walk,joint,1,0.5,osm-way-229334816,Henry Ford Centennial Library,0.0
+walk,joint,1,0.5,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+walk,joint,1,0.5,osm-way-1276571375,American Muslim Center,0.0
+walk,joint,1,0.5,osm-node-354013729,Hill Memorial Church,30.0
+walk,joint,1,0.5,osm-way-315559925,Dearborn Covenant Church,0.0
+walk,joint,1,0.5,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+walk,joint,1,0.5,osm-way-330079973,St Kateri Tekakwitha,0.0
+walk,joint,1,0.5,osm-way-58365917,Mardigian Library,0.0
+walk,joint,1,0.5,osm-way-229468332,Islamic Institute of Knowledge,62.0
+walk,joint,1,0.75,osm-node-10754576061,Masjid Al-Salam,14.0
+walk,joint,1,0.75,osm-way-443393173,Dearborn Free Methodist Church,0.0
+walk,joint,1,0.75,osm-way-227831305,Warrendale Community Church,0.0
+walk,joint,1,0.75,osm-way-485446988,Saint Martha’s Church,0.0
+walk,joint,1,0.75,osm-way-313983817,Saint Alphonsus Church,0.0
+walk,joint,1,0.75,osm-way-511357233,ACCESS Youth & Family Services Center,0.0
+walk,joint,1,0.75,osm-way-241731047,First United Methodist Church,0.0
+walk,joint,1,0.75,osm-way-229334816,Henry Ford Centennial Library,0.0
+walk,joint,1,0.75,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+walk,joint,1,0.75,osm-way-1276571375,American Muslim Center,0.0
+walk,joint,1,0.75,osm-node-354013729,Hill Memorial Church,28.0
+walk,joint,1,0.75,osm-way-315559925,Dearborn Covenant Church,0.0
+walk,joint,1,0.75,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+walk,joint,1,0.75,osm-way-330079973,St Kateri Tekakwitha,0.0
+walk,joint,1,0.75,osm-way-58365917,Mardigian Library,0.0
+walk,joint,1,0.75,osm-way-229468332,Islamic Institute of Knowledge,58.0
+walk,joint,1,1,osm-node-10754576061,Masjid Al-Salam,26.0
+walk,joint,1,1,osm-way-443393173,Dearborn Free Methodist Church,0.0
+walk,joint,1,1,osm-way-227831305,Warrendale Community Church,0.0
+walk,joint,1,1,osm-way-485446988,Saint Martha’s Church,0.0
+walk,joint,1,1,osm-way-313983817,Saint Alphonsus Church,0.0
+walk,joint,1,1,osm-way-511357233,ACCESS Youth & Family Services Center,0.0
+walk,joint,1,1,osm-way-241731047,First United Methodist Church,0.0
+walk,joint,1,1,osm-way-229334816,Henry Ford Centennial Library,0.0
+walk,joint,1,1,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+walk,joint,1,1,osm-way-1276571375,American Muslim Center,0.0
+walk,joint,1,1,osm-node-354013729,Hill Memorial Church,32.0
+walk,joint,1,1,osm-way-315559925,Dearborn Covenant Church,0.0
+walk,joint,1,1,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+walk,joint,1,1,osm-way-330079973,St Kateri Tekakwitha,0.0
+walk,joint,1,1,osm-way-58365917,Mardigian Library,0.0
+walk,joint,1,1,osm-way-229468332,Islamic Institute of Knowledge,42.0
+walk,joint,2,0,osm-node-10754576061,Masjid Al-Salam,6.0
+walk,joint,2,0,osm-way-443393173,Dearborn Free Methodist Church,42.0
+walk,joint,2,0,osm-way-227831305,Warrendale Community Church,0.0
+walk,joint,2,0,osm-way-485446988,Saint Martha’s Church,0.0
+walk,joint,2,0,osm-way-313983817,Saint Alphonsus Church,36.0
+walk,joint,2,0,osm-way-511357233,ACCESS Youth & Family Services Center,18.0
+walk,joint,2,0,osm-way-241731047,First United Methodist Church,0.0
+walk,joint,2,0,osm-way-229334816,Henry Ford Centennial Library,0.0
+walk,joint,2,0,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+walk,joint,2,0,osm-way-1276571375,American Muslim Center,0.0
+walk,joint,2,0,osm-node-354013729,Hill Memorial Church,32.0
+walk,joint,2,0,osm-way-315559925,Dearborn Covenant Church,0.0
+walk,joint,2,0,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+walk,joint,2,0,osm-way-330079973,St Kateri Tekakwitha,0.0
+walk,joint,2,0,osm-way-58365917,Mardigian Library,4.0
+walk,joint,2,0,osm-way-229468332,Islamic Institute of Knowledge,62.0
+walk,joint,2,0.25,osm-node-10754576061,Masjid Al-Salam,22.0
+walk,joint,2,0.25,osm-way-443393173,Dearborn Free Methodist Church,22.0
+walk,joint,2,0.25,osm-way-227831305,Warrendale Community Church,0.0
+walk,joint,2,0.25,osm-way-485446988,Saint Martha’s Church,0.0
+walk,joint,2,0.25,osm-way-313983817,Saint Alphonsus Church,28.0
+walk,joint,2,0.25,osm-way-511357233,ACCESS Youth & Family Services Center,44.0
+walk,joint,2,0.25,osm-way-241731047,First United Methodist Church,0.0
+walk,joint,2,0.25,osm-way-229334816,Henry Ford Centennial Library,0.0
+walk,joint,2,0.25,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+walk,joint,2,0.25,osm-way-1276571375,American Muslim Center,0.0
+walk,joint,2,0.25,osm-node-354013729,Hill Memorial Church,12.0
+walk,joint,2,0.25,osm-way-315559925,Dearborn Covenant Church,0.0
+walk,joint,2,0.25,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+walk,joint,2,0.25,osm-way-330079973,St Kateri Tekakwitha,0.0
+walk,joint,2,0.25,osm-way-58365917,Mardigian Library,4.0
+walk,joint,2,0.25,osm-way-229468332,Islamic Institute of Knowledge,68.0
+walk,joint,2,0.5,osm-node-10754576061,Masjid Al-Salam,22.0
+walk,joint,2,0.5,osm-way-443393173,Dearborn Free Methodist Church,22.0
+walk,joint,2,0.5,osm-way-227831305,Warrendale Community Church,0.0
+walk,joint,2,0.5,osm-way-485446988,Saint Martha’s Church,0.0
+walk,joint,2,0.5,osm-way-313983817,Saint Alphonsus Church,26.0
+walk,joint,2,0.5,osm-way-511357233,ACCESS Youth & Family Services Center,46.0
+walk,joint,2,0.5,osm-way-241731047,First United Methodist Church,0.0
+walk,joint,2,0.5,osm-way-229334816,Henry Ford Centennial Library,0.0
+walk,joint,2,0.5,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+walk,joint,2,0.5,osm-way-1276571375,American Muslim Center,0.0
+walk,joint,2,0.5,osm-node-354013729,Hill Memorial Church,12.0
+walk,joint,2,0.5,osm-way-315559925,Dearborn Covenant Church,0.0
+walk,joint,2,0.5,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+walk,joint,2,0.5,osm-way-330079973,St Kateri Tekakwitha,0.0
+walk,joint,2,0.5,osm-way-58365917,Mardigian Library,4.0
+walk,joint,2,0.5,osm-way-229468332,Islamic Institute of Knowledge,68.0
+walk,joint,2,0.75,osm-node-10754576061,Masjid Al-Salam,28.0
+walk,joint,2,0.75,osm-way-443393173,Dearborn Free Methodist Church,26.0
+walk,joint,2,0.75,osm-way-227831305,Warrendale Community Church,0.0
+walk,joint,2,0.75,osm-way-485446988,Saint Martha’s Church,0.0
+walk,joint,2,0.75,osm-way-313983817,Saint Alphonsus Church,20.0
+walk,joint,2,0.75,osm-way-511357233,ACCESS Youth & Family Services Center,42.0
+walk,joint,2,0.75,osm-way-241731047,First United Methodist Church,2.0
+walk,joint,2,0.75,osm-way-229334816,Henry Ford Centennial Library,0.0
+walk,joint,2,0.75,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+walk,joint,2,0.75,osm-way-1276571375,American Muslim Center,0.0
+walk,joint,2,0.75,osm-node-354013729,Hill Memorial Church,10.0
+walk,joint,2,0.75,osm-way-315559925,Dearborn Covenant Church,0.0
+walk,joint,2,0.75,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+walk,joint,2,0.75,osm-way-330079973,St Kateri Tekakwitha,0.0
+walk,joint,2,0.75,osm-way-58365917,Mardigian Library,8.0
+walk,joint,2,0.75,osm-way-229468332,Islamic Institute of Knowledge,64.0
+walk,joint,2,1,osm-node-10754576061,Masjid Al-Salam,48.0
+walk,joint,2,1,osm-way-443393173,Dearborn Free Methodist Church,22.0
+walk,joint,2,1,osm-way-227831305,Warrendale Community Church,8.0
+walk,joint,2,1,osm-way-485446988,Saint Martha’s Church,0.0
+walk,joint,2,1,osm-way-313983817,Saint Alphonsus Church,60.0
+walk,joint,2,1,osm-way-511357233,ACCESS Youth & Family Services Center,24.0
+walk,joint,2,1,osm-way-241731047,First United Methodist Church,4.0
+walk,joint,2,1,osm-way-229334816,Henry Ford Centennial Library,0.0
+walk,joint,2,1,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+walk,joint,2,1,osm-way-1276571375,American Muslim Center,2.0
+walk,joint,2,1,osm-node-354013729,Hill Memorial Church,10.0
+walk,joint,2,1,osm-way-315559925,Dearborn Covenant Church,0.0
+walk,joint,2,1,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+walk,joint,2,1,osm-way-330079973,St Kateri Tekakwitha,0.0
+walk,joint,2,1,osm-way-58365917,Mardigian Library,0.0
+walk,joint,2,1,osm-way-229468332,Islamic Institute of Knowledge,22.0
+walk,joint,3,0,osm-node-10754576061,Masjid Al-Salam,12.0
+walk,joint,3,0,osm-way-443393173,Dearborn Free Methodist Church,86.0
+walk,joint,3,0,osm-way-227831305,Warrendale Community Church,0.0
+walk,joint,3,0,osm-way-485446988,Saint Martha’s Church,0.0
+walk,joint,3,0,osm-way-313983817,Saint Alphonsus Church,62.0
+walk,joint,3,0,osm-way-511357233,ACCESS Youth & Family Services Center,34.0
+walk,joint,3,0,osm-way-241731047,First United Methodist Church,0.0
+walk,joint,3,0,osm-way-229334816,Henry Ford Centennial Library,0.0
+walk,joint,3,0,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+walk,joint,3,0,osm-way-1276571375,American Muslim Center,0.0
+walk,joint,3,0,osm-node-354013729,Hill Memorial Church,52.0
+walk,joint,3,0,osm-way-315559925,Dearborn Covenant Church,0.0
+walk,joint,3,0,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+walk,joint,3,0,osm-way-330079973,St Kateri Tekakwitha,0.0
+walk,joint,3,0,osm-way-58365917,Mardigian Library,16.0
+walk,joint,3,0,osm-way-229468332,Islamic Institute of Knowledge,38.0
+walk,joint,3,0.25,osm-node-10754576061,Masjid Al-Salam,22.0
+walk,joint,3,0.25,osm-way-443393173,Dearborn Free Methodist Church,78.0
+walk,joint,3,0.25,osm-way-227831305,Warrendale Community Church,0.0
+walk,joint,3,0.25,osm-way-485446988,Saint Martha’s Church,0.0
+walk,joint,3,0.25,osm-way-313983817,Saint Alphonsus Church,32.0
+walk,joint,3,0.25,osm-way-511357233,ACCESS Youth & Family Services Center,62.0
+walk,joint,3,0.25,osm-way-241731047,First United Methodist Church,0.0
+walk,joint,3,0.25,osm-way-229334816,Henry Ford Centennial Library,0.0
+walk,joint,3,0.25,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+walk,joint,3,0.25,osm-way-1276571375,American Muslim Center,0.0
+walk,joint,3,0.25,osm-node-354013729,Hill Memorial Church,10.0
+walk,joint,3,0.25,osm-way-315559925,Dearborn Covenant Church,0.0
+walk,joint,3,0.25,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+walk,joint,3,0.25,osm-way-330079973,St Kateri Tekakwitha,0.0
+walk,joint,3,0.25,osm-way-58365917,Mardigian Library,28.0
+walk,joint,3,0.25,osm-way-229468332,Islamic Institute of Knowledge,68.0
+walk,joint,3,0.5,osm-node-10754576061,Masjid Al-Salam,18.0
+walk,joint,3,0.5,osm-way-443393173,Dearborn Free Methodist Church,70.0
+walk,joint,3,0.5,osm-way-227831305,Warrendale Community Church,0.0
+walk,joint,3,0.5,osm-way-485446988,Saint Martha’s Church,0.0
+walk,joint,3,0.5,osm-way-313983817,Saint Alphonsus Church,20.0
+walk,joint,3,0.5,osm-way-511357233,ACCESS Youth & Family Services Center,72.0
+walk,joint,3,0.5,osm-way-241731047,First United Methodist Church,0.0
+walk,joint,3,0.5,osm-way-229334816,Henry Ford Centennial Library,0.0
+walk,joint,3,0.5,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+walk,joint,3,0.5,osm-way-1276571375,American Muslim Center,0.0
+walk,joint,3,0.5,osm-node-354013729,Hill Memorial Church,2.0
+walk,joint,3,0.5,osm-way-315559925,Dearborn Covenant Church,0.0
+walk,joint,3,0.5,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+walk,joint,3,0.5,osm-way-330079973,St Kateri Tekakwitha,0.0
+walk,joint,3,0.5,osm-way-58365917,Mardigian Library,38.0
+walk,joint,3,0.5,osm-way-229468332,Islamic Institute of Knowledge,80.0
+walk,joint,3,0.75,osm-node-10754576061,Masjid Al-Salam,22.0
+walk,joint,3,0.75,osm-way-443393173,Dearborn Free Methodist Church,70.0
+walk,joint,3,0.75,osm-way-227831305,Warrendale Community Church,0.0
+walk,joint,3,0.75,osm-way-485446988,Saint Martha’s Church,2.0
+walk,joint,3,0.75,osm-way-313983817,Saint Alphonsus Church,22.0
+walk,joint,3,0.75,osm-way-511357233,ACCESS Youth & Family Services Center,72.0
+walk,joint,3,0.75,osm-way-241731047,First United Methodist Church,2.0
+walk,joint,3,0.75,osm-way-229334816,Henry Ford Centennial Library,0.0
+walk,joint,3,0.75,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+walk,joint,3,0.75,osm-way-1276571375,American Muslim Center,0.0
+walk,joint,3,0.75,osm-node-354013729,Hill Memorial Church,0.0
+walk,joint,3,0.75,osm-way-315559925,Dearborn Covenant Church,0.0
+walk,joint,3,0.75,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+walk,joint,3,0.75,osm-way-330079973,St Kateri Tekakwitha,0.0
+walk,joint,3,0.75,osm-way-58365917,Mardigian Library,34.0
+walk,joint,3,0.75,osm-way-229468332,Islamic Institute of Knowledge,76.0
+walk,joint,3,1,osm-node-10754576061,Masjid Al-Salam,30.0
+walk,joint,3,1,osm-way-443393173,Dearborn Free Methodist Church,70.0
+walk,joint,3,1,osm-way-227831305,Warrendale Community Church,26.0
+walk,joint,3,1,osm-way-485446988,Saint Martha’s Church,2.0
+walk,joint,3,1,osm-way-313983817,Saint Alphonsus Church,64.0
+walk,joint,3,1,osm-way-511357233,ACCESS Youth & Family Services Center,64.0
+walk,joint,3,1,osm-way-241731047,First United Methodist Church,2.0
+walk,joint,3,1,osm-way-229334816,Henry Ford Centennial Library,0.0
+walk,joint,3,1,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+walk,joint,3,1,osm-way-1276571375,American Muslim Center,0.0
+walk,joint,3,1,osm-node-354013729,Hill Memorial Church,0.0
+walk,joint,3,1,osm-way-315559925,Dearborn Covenant Church,0.0
+walk,joint,3,1,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+walk,joint,3,1,osm-way-330079973,St Kateri Tekakwitha,0.0
+walk,joint,3,1,osm-way-58365917,Mardigian Library,8.0
+walk,joint,3,1,osm-way-229468332,Islamic Institute of Knowledge,34.0
+walk,joint,5,0,osm-node-10754576061,Masjid Al-Salam,0.0
+walk,joint,5,0,osm-way-443393173,Dearborn Free Methodist Church,98.0
+walk,joint,5,0,osm-way-227831305,Warrendale Community Church,0.0
+walk,joint,5,0,osm-way-485446988,Saint Martha’s Church,0.0
+walk,joint,5,0,osm-way-313983817,Saint Alphonsus Church,96.0
+walk,joint,5,0,osm-way-511357233,ACCESS Youth & Family Services Center,94.0
+walk,joint,5,0,osm-way-241731047,First United Methodist Church,0.0
+walk,joint,5,0,osm-way-229334816,Henry Ford Centennial Library,0.0
+walk,joint,5,0,osm-node-461962122,Cherry Hill Presbyterian Church,14.0
+walk,joint,5,0,osm-way-1276571375,American Muslim Center,0.0
+walk,joint,5,0,osm-node-354013729,Hill Memorial Church,98.0
+walk,joint,5,0,osm-way-315559925,Dearborn Covenant Church,0.0
+walk,joint,5,0,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+walk,joint,5,0,osm-way-330079973,St Kateri Tekakwitha,0.0
+walk,joint,5,0,osm-way-58365917,Mardigian Library,96.0
+walk,joint,5,0,osm-way-229468332,Islamic Institute of Knowledge,4.0
+walk,joint,5,0.25,osm-node-10754576061,Masjid Al-Salam,4.0
+walk,joint,5,0.25,osm-way-443393173,Dearborn Free Methodist Church,100.0
+walk,joint,5,0.25,osm-way-227831305,Warrendale Community Church,0.0
+walk,joint,5,0.25,osm-way-485446988,Saint Martha’s Church,0.0
+walk,joint,5,0.25,osm-way-313983817,Saint Alphonsus Church,64.0
+walk,joint,5,0.25,osm-way-511357233,ACCESS Youth & Family Services Center,96.0
+walk,joint,5,0.25,osm-way-241731047,First United Methodist Church,0.0
+walk,joint,5,0.25,osm-way-229334816,Henry Ford Centennial Library,0.0
+walk,joint,5,0.25,osm-node-461962122,Cherry Hill Presbyterian Church,38.0
+walk,joint,5,0.25,osm-way-1276571375,American Muslim Center,0.0
+walk,joint,5,0.25,osm-node-354013729,Hill Memorial Church,62.0
+walk,joint,5,0.25,osm-way-315559925,Dearborn Covenant Church,2.0
+walk,joint,5,0.25,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+walk,joint,5,0.25,osm-way-330079973,St Kateri Tekakwitha,0.0
+walk,joint,5,0.25,osm-way-58365917,Mardigian Library,98.0
+walk,joint,5,0.25,osm-way-229468332,Islamic Institute of Knowledge,36.0
+walk,joint,5,0.5,osm-node-10754576061,Masjid Al-Salam,4.0
+walk,joint,5,0.5,osm-way-443393173,Dearborn Free Methodist Church,100.0
+walk,joint,5,0.5,osm-way-227831305,Warrendale Community Church,0.0
+walk,joint,5,0.5,osm-way-485446988,Saint Martha’s Church,18.0
+walk,joint,5,0.5,osm-way-313983817,Saint Alphonsus Church,46.0
+walk,joint,5,0.5,osm-way-511357233,ACCESS Youth & Family Services Center,96.0
+walk,joint,5,0.5,osm-way-241731047,First United Methodist Church,0.0
+walk,joint,5,0.5,osm-way-229334816,Henry Ford Centennial Library,0.0
+walk,joint,5,0.5,osm-node-461962122,Cherry Hill Presbyterian Church,44.0
+walk,joint,5,0.5,osm-way-1276571375,American Muslim Center,0.0
+walk,joint,5,0.5,osm-node-354013729,Hill Memorial Church,38.0
+walk,joint,5,0.5,osm-way-315559925,Dearborn Covenant Church,2.0
+walk,joint,5,0.5,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+walk,joint,5,0.5,osm-way-330079973,St Kateri Tekakwitha,0.0
+walk,joint,5,0.5,osm-way-58365917,Mardigian Library,98.0
+walk,joint,5,0.5,osm-way-229468332,Islamic Institute of Knowledge,54.0
+walk,joint,5,0.75,osm-node-10754576061,Masjid Al-Salam,8.0
+walk,joint,5,0.75,osm-way-443393173,Dearborn Free Methodist Church,100.0
+walk,joint,5,0.75,osm-way-227831305,Warrendale Community Church,0.0
+walk,joint,5,0.75,osm-way-485446988,Saint Martha’s Church,30.0
+walk,joint,5,0.75,osm-way-313983817,Saint Alphonsus Church,42.0
+walk,joint,5,0.75,osm-way-511357233,ACCESS Youth & Family Services Center,92.0
+walk,joint,5,0.75,osm-way-241731047,First United Methodist Church,0.0
+walk,joint,5,0.75,osm-way-229334816,Henry Ford Centennial Library,0.0
+walk,joint,5,0.75,osm-node-461962122,Cherry Hill Presbyterian Church,46.0
+walk,joint,5,0.75,osm-way-1276571375,American Muslim Center,0.0
+walk,joint,5,0.75,osm-node-354013729,Hill Memorial Church,24.0
+walk,joint,5,0.75,osm-way-315559925,Dearborn Covenant Church,4.0
+walk,joint,5,0.75,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+walk,joint,5,0.75,osm-way-330079973,St Kateri Tekakwitha,0.0
+walk,joint,5,0.75,osm-way-58365917,Mardigian Library,96.0
+walk,joint,5,0.75,osm-way-229468332,Islamic Institute of Knowledge,58.0
+walk,joint,5,1,osm-node-10754576061,Masjid Al-Salam,10.0
+walk,joint,5,1,osm-way-443393173,Dearborn Free Methodist Church,100.0
+walk,joint,5,1,osm-way-227831305,Warrendale Community Church,42.0
+walk,joint,5,1,osm-way-485446988,Saint Martha’s Church,40.0
+walk,joint,5,1,osm-way-313983817,Saint Alphonsus Church,48.0
+walk,joint,5,1,osm-way-511357233,ACCESS Youth & Family Services Center,90.0
+walk,joint,5,1,osm-way-241731047,First United Methodist Church,0.0
+walk,joint,5,1,osm-way-229334816,Henry Ford Centennial Library,0.0
+walk,joint,5,1,osm-node-461962122,Cherry Hill Presbyterian Church,46.0
+walk,joint,5,1,osm-way-1276571375,American Muslim Center,0.0
+walk,joint,5,1,osm-node-354013729,Hill Memorial Church,14.0
+walk,joint,5,1,osm-way-315559925,Dearborn Covenant Church,8.0
+walk,joint,5,1,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+walk,joint,5,1,osm-way-330079973,St Kateri Tekakwitha,0.0
+walk,joint,5,1,osm-way-58365917,Mardigian Library,50.0
+walk,joint,5,1,osm-way-229468332,Islamic Institute of Knowledge,52.0
+drive,demand,1,0,osm-node-10754576061,Masjid Al-Salam,0.0
+drive,demand,1,0,osm-way-443393173,Dearborn Free Methodist Church,0.0
+drive,demand,1,0,osm-way-227831305,Warrendale Community Church,0.0
+drive,demand,1,0,osm-way-485446988,Saint Martha’s Church,0.0
+drive,demand,1,0,osm-way-313983817,Saint Alphonsus Church,6.0
+drive,demand,1,0,osm-way-511357233,ACCESS Youth & Family Services Center,0.0
+drive,demand,1,0,osm-way-241731047,First United Methodist Church,0.0
+drive,demand,1,0,osm-way-229334816,Henry Ford Centennial Library,0.0
+drive,demand,1,0,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+drive,demand,1,0,osm-way-1276571375,American Muslim Center,0.0
+drive,demand,1,0,osm-node-354013729,Hill Memorial Church,94.0
+drive,demand,1,0,osm-way-315559925,Dearborn Covenant Church,0.0
+drive,demand,1,0,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+drive,demand,1,0,osm-way-330079973,St Kateri Tekakwitha,0.0
+drive,demand,1,0,osm-way-58365917,Mardigian Library,0.0
+drive,demand,1,0,osm-way-229468332,Islamic Institute of Knowledge,0.0
+drive,demand,1,0.25,osm-node-10754576061,Masjid Al-Salam,0.0
+drive,demand,1,0.25,osm-way-443393173,Dearborn Free Methodist Church,0.0
+drive,demand,1,0.25,osm-way-227831305,Warrendale Community Church,0.0
+drive,demand,1,0.25,osm-way-485446988,Saint Martha’s Church,0.0
+drive,demand,1,0.25,osm-way-313983817,Saint Alphonsus Church,0.0
+drive,demand,1,0.25,osm-way-511357233,ACCESS Youth & Family Services Center,0.0
+drive,demand,1,0.25,osm-way-241731047,First United Methodist Church,0.0
+drive,demand,1,0.25,osm-way-229334816,Henry Ford Centennial Library,0.0
+drive,demand,1,0.25,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+drive,demand,1,0.25,osm-way-1276571375,American Muslim Center,0.0
+drive,demand,1,0.25,osm-node-354013729,Hill Memorial Church,100.0
+drive,demand,1,0.25,osm-way-315559925,Dearborn Covenant Church,0.0
+drive,demand,1,0.25,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+drive,demand,1,0.25,osm-way-330079973,St Kateri Tekakwitha,0.0
+drive,demand,1,0.25,osm-way-58365917,Mardigian Library,0.0
+drive,demand,1,0.25,osm-way-229468332,Islamic Institute of Knowledge,0.0
+drive,demand,1,0.5,osm-node-10754576061,Masjid Al-Salam,0.0
+drive,demand,1,0.5,osm-way-443393173,Dearborn Free Methodist Church,0.0
+drive,demand,1,0.5,osm-way-227831305,Warrendale Community Church,0.0
+drive,demand,1,0.5,osm-way-485446988,Saint Martha’s Church,0.0
+drive,demand,1,0.5,osm-way-313983817,Saint Alphonsus Church,0.0
+drive,demand,1,0.5,osm-way-511357233,ACCESS Youth & Family Services Center,0.0
+drive,demand,1,0.5,osm-way-241731047,First United Methodist Church,0.0
+drive,demand,1,0.5,osm-way-229334816,Henry Ford Centennial Library,0.0
+drive,demand,1,0.5,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+drive,demand,1,0.5,osm-way-1276571375,American Muslim Center,0.0
+drive,demand,1,0.5,osm-node-354013729,Hill Memorial Church,100.0
+drive,demand,1,0.5,osm-way-315559925,Dearborn Covenant Church,0.0
+drive,demand,1,0.5,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+drive,demand,1,0.5,osm-way-330079973,St Kateri Tekakwitha,0.0
+drive,demand,1,0.5,osm-way-58365917,Mardigian Library,0.0
+drive,demand,1,0.5,osm-way-229468332,Islamic Institute of Knowledge,0.0
+drive,demand,1,0.75,osm-node-10754576061,Masjid Al-Salam,0.0
+drive,demand,1,0.75,osm-way-443393173,Dearborn Free Methodist Church,0.0
+drive,demand,1,0.75,osm-way-227831305,Warrendale Community Church,0.0
+drive,demand,1,0.75,osm-way-485446988,Saint Martha’s Church,0.0
+drive,demand,1,0.75,osm-way-313983817,Saint Alphonsus Church,0.0
+drive,demand,1,0.75,osm-way-511357233,ACCESS Youth & Family Services Center,0.0
+drive,demand,1,0.75,osm-way-241731047,First United Methodist Church,0.0
+drive,demand,1,0.75,osm-way-229334816,Henry Ford Centennial Library,0.0
+drive,demand,1,0.75,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+drive,demand,1,0.75,osm-way-1276571375,American Muslim Center,0.0
+drive,demand,1,0.75,osm-node-354013729,Hill Memorial Church,100.0
+drive,demand,1,0.75,osm-way-315559925,Dearborn Covenant Church,0.0
+drive,demand,1,0.75,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+drive,demand,1,0.75,osm-way-330079973,St Kateri Tekakwitha,0.0
+drive,demand,1,0.75,osm-way-58365917,Mardigian Library,0.0
+drive,demand,1,0.75,osm-way-229468332,Islamic Institute of Knowledge,0.0
+drive,demand,1,1,osm-node-10754576061,Masjid Al-Salam,0.0
+drive,demand,1,1,osm-way-443393173,Dearborn Free Methodist Church,0.0
+drive,demand,1,1,osm-way-227831305,Warrendale Community Church,0.0
+drive,demand,1,1,osm-way-485446988,Saint Martha’s Church,0.0
+drive,demand,1,1,osm-way-313983817,Saint Alphonsus Church,0.0
+drive,demand,1,1,osm-way-511357233,ACCESS Youth & Family Services Center,0.0
+drive,demand,1,1,osm-way-241731047,First United Methodist Church,0.0
+drive,demand,1,1,osm-way-229334816,Henry Ford Centennial Library,0.0
+drive,demand,1,1,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+drive,demand,1,1,osm-way-1276571375,American Muslim Center,0.0
+drive,demand,1,1,osm-node-354013729,Hill Memorial Church,100.0
+drive,demand,1,1,osm-way-315559925,Dearborn Covenant Church,0.0
+drive,demand,1,1,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+drive,demand,1,1,osm-way-330079973,St Kateri Tekakwitha,0.0
+drive,demand,1,1,osm-way-58365917,Mardigian Library,0.0
+drive,demand,1,1,osm-way-229468332,Islamic Institute of Knowledge,0.0
+drive,demand,2,0,osm-node-10754576061,Masjid Al-Salam,0.0
+drive,demand,2,0,osm-way-443393173,Dearborn Free Methodist Church,0.0
+drive,demand,2,0,osm-way-227831305,Warrendale Community Church,0.0
+drive,demand,2,0,osm-way-485446988,Saint Martha’s Church,0.0
+drive,demand,2,0,osm-way-313983817,Saint Alphonsus Church,100.0
+drive,demand,2,0,osm-way-511357233,ACCESS Youth & Family Services Center,0.0
+drive,demand,2,0,osm-way-241731047,First United Methodist Church,0.0
+drive,demand,2,0,osm-way-229334816,Henry Ford Centennial Library,0.0
+drive,demand,2,0,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+drive,demand,2,0,osm-way-1276571375,American Muslim Center,0.0
+drive,demand,2,0,osm-node-354013729,Hill Memorial Church,100.0
+drive,demand,2,0,osm-way-315559925,Dearborn Covenant Church,0.0
+drive,demand,2,0,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+drive,demand,2,0,osm-way-330079973,St Kateri Tekakwitha,0.0
+drive,demand,2,0,osm-way-58365917,Mardigian Library,0.0
+drive,demand,2,0,osm-way-229468332,Islamic Institute of Knowledge,0.0
+drive,demand,2,0.25,osm-node-10754576061,Masjid Al-Salam,0.0
+drive,demand,2,0.25,osm-way-443393173,Dearborn Free Methodist Church,100.0
+drive,demand,2,0.25,osm-way-227831305,Warrendale Community Church,0.0
+drive,demand,2,0.25,osm-way-485446988,Saint Martha’s Church,0.0
+drive,demand,2,0.25,osm-way-313983817,Saint Alphonsus Church,0.0
+drive,demand,2,0.25,osm-way-511357233,ACCESS Youth & Family Services Center,0.0
+drive,demand,2,0.25,osm-way-241731047,First United Methodist Church,0.0
+drive,demand,2,0.25,osm-way-229334816,Henry Ford Centennial Library,0.0
+drive,demand,2,0.25,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+drive,demand,2,0.25,osm-way-1276571375,American Muslim Center,0.0
+drive,demand,2,0.25,osm-node-354013729,Hill Memorial Church,100.0
+drive,demand,2,0.25,osm-way-315559925,Dearborn Covenant Church,0.0
+drive,demand,2,0.25,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+drive,demand,2,0.25,osm-way-330079973,St Kateri Tekakwitha,0.0
+drive,demand,2,0.25,osm-way-58365917,Mardigian Library,0.0
+drive,demand,2,0.25,osm-way-229468332,Islamic Institute of Knowledge,0.0
+drive,demand,2,0.5,osm-node-10754576061,Masjid Al-Salam,0.0
+drive,demand,2,0.5,osm-way-443393173,Dearborn Free Methodist Church,100.0
+drive,demand,2,0.5,osm-way-227831305,Warrendale Community Church,0.0
+drive,demand,2,0.5,osm-way-485446988,Saint Martha’s Church,0.0
+drive,demand,2,0.5,osm-way-313983817,Saint Alphonsus Church,0.0
+drive,demand,2,0.5,osm-way-511357233,ACCESS Youth & Family Services Center,0.0
+drive,demand,2,0.5,osm-way-241731047,First United Methodist Church,0.0
+drive,demand,2,0.5,osm-way-229334816,Henry Ford Centennial Library,0.0
+drive,demand,2,0.5,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+drive,demand,2,0.5,osm-way-1276571375,American Muslim Center,0.0
+drive,demand,2,0.5,osm-node-354013729,Hill Memorial Church,100.0
+drive,demand,2,0.5,osm-way-315559925,Dearborn Covenant Church,0.0
+drive,demand,2,0.5,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+drive,demand,2,0.5,osm-way-330079973,St Kateri Tekakwitha,0.0
+drive,demand,2,0.5,osm-way-58365917,Mardigian Library,0.0
+drive,demand,2,0.5,osm-way-229468332,Islamic Institute of Knowledge,0.0
+drive,demand,2,0.75,osm-node-10754576061,Masjid Al-Salam,0.0
+drive,demand,2,0.75,osm-way-443393173,Dearborn Free Methodist Church,100.0
+drive,demand,2,0.75,osm-way-227831305,Warrendale Community Church,0.0
+drive,demand,2,0.75,osm-way-485446988,Saint Martha’s Church,0.0
+drive,demand,2,0.75,osm-way-313983817,Saint Alphonsus Church,0.0
+drive,demand,2,0.75,osm-way-511357233,ACCESS Youth & Family Services Center,0.0
+drive,demand,2,0.75,osm-way-241731047,First United Methodist Church,0.0
+drive,demand,2,0.75,osm-way-229334816,Henry Ford Centennial Library,0.0
+drive,demand,2,0.75,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+drive,demand,2,0.75,osm-way-1276571375,American Muslim Center,0.0
+drive,demand,2,0.75,osm-node-354013729,Hill Memorial Church,100.0
+drive,demand,2,0.75,osm-way-315559925,Dearborn Covenant Church,0.0
+drive,demand,2,0.75,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+drive,demand,2,0.75,osm-way-330079973,St Kateri Tekakwitha,0.0
+drive,demand,2,0.75,osm-way-58365917,Mardigian Library,0.0
+drive,demand,2,0.75,osm-way-229468332,Islamic Institute of Knowledge,0.0
+drive,demand,2,1,osm-node-10754576061,Masjid Al-Salam,0.0
+drive,demand,2,1,osm-way-443393173,Dearborn Free Methodist Church,100.0
+drive,demand,2,1,osm-way-227831305,Warrendale Community Church,0.0
+drive,demand,2,1,osm-way-485446988,Saint Martha’s Church,0.0
+drive,demand,2,1,osm-way-313983817,Saint Alphonsus Church,0.0
+drive,demand,2,1,osm-way-511357233,ACCESS Youth & Family Services Center,0.0
+drive,demand,2,1,osm-way-241731047,First United Methodist Church,0.0
+drive,demand,2,1,osm-way-229334816,Henry Ford Centennial Library,0.0
+drive,demand,2,1,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+drive,demand,2,1,osm-way-1276571375,American Muslim Center,0.0
+drive,demand,2,1,osm-node-354013729,Hill Memorial Church,100.0
+drive,demand,2,1,osm-way-315559925,Dearborn Covenant Church,0.0
+drive,demand,2,1,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+drive,demand,2,1,osm-way-330079973,St Kateri Tekakwitha,0.0
+drive,demand,2,1,osm-way-58365917,Mardigian Library,0.0
+drive,demand,2,1,osm-way-229468332,Islamic Institute of Knowledge,0.0
+drive,demand,3,0,osm-node-10754576061,Masjid Al-Salam,0.0
+drive,demand,3,0,osm-way-443393173,Dearborn Free Methodist Church,100.0
+drive,demand,3,0,osm-way-227831305,Warrendale Community Church,0.0
+drive,demand,3,0,osm-way-485446988,Saint Martha’s Church,0.0
+drive,demand,3,0,osm-way-313983817,Saint Alphonsus Church,100.0
+drive,demand,3,0,osm-way-511357233,ACCESS Youth & Family Services Center,0.0
+drive,demand,3,0,osm-way-241731047,First United Methodist Church,0.0
+drive,demand,3,0,osm-way-229334816,Henry Ford Centennial Library,0.0
+drive,demand,3,0,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+drive,demand,3,0,osm-way-1276571375,American Muslim Center,0.0
+drive,demand,3,0,osm-node-354013729,Hill Memorial Church,100.0
+drive,demand,3,0,osm-way-315559925,Dearborn Covenant Church,0.0
+drive,demand,3,0,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+drive,demand,3,0,osm-way-330079973,St Kateri Tekakwitha,0.0
+drive,demand,3,0,osm-way-58365917,Mardigian Library,0.0
+drive,demand,3,0,osm-way-229468332,Islamic Institute of Knowledge,0.0
+drive,demand,3,0.25,osm-node-10754576061,Masjid Al-Salam,56.0
+drive,demand,3,0.25,osm-way-443393173,Dearborn Free Methodist Church,100.0
+drive,demand,3,0.25,osm-way-227831305,Warrendale Community Church,0.0
+drive,demand,3,0.25,osm-way-485446988,Saint Martha’s Church,0.0
+drive,demand,3,0.25,osm-way-313983817,Saint Alphonsus Church,100.0
+drive,demand,3,0.25,osm-way-511357233,ACCESS Youth & Family Services Center,0.0
+drive,demand,3,0.25,osm-way-241731047,First United Methodist Church,0.0
+drive,demand,3,0.25,osm-way-229334816,Henry Ford Centennial Library,0.0
+drive,demand,3,0.25,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+drive,demand,3,0.25,osm-way-1276571375,American Muslim Center,0.0
+drive,demand,3,0.25,osm-node-354013729,Hill Memorial Church,44.0
+drive,demand,3,0.25,osm-way-315559925,Dearborn Covenant Church,0.0
+drive,demand,3,0.25,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+drive,demand,3,0.25,osm-way-330079973,St Kateri Tekakwitha,0.0
+drive,demand,3,0.25,osm-way-58365917,Mardigian Library,0.0
+drive,demand,3,0.25,osm-way-229468332,Islamic Institute of Knowledge,0.0
+drive,demand,3,0.5,osm-node-10754576061,Masjid Al-Salam,100.0
+drive,demand,3,0.5,osm-way-443393173,Dearborn Free Methodist Church,100.0
+drive,demand,3,0.5,osm-way-227831305,Warrendale Community Church,0.0
+drive,demand,3,0.5,osm-way-485446988,Saint Martha’s Church,0.0
+drive,demand,3,0.5,osm-way-313983817,Saint Alphonsus Church,26.0
+drive,demand,3,0.5,osm-way-511357233,ACCESS Youth & Family Services Center,0.0
+drive,demand,3,0.5,osm-way-241731047,First United Methodist Church,0.0
+drive,demand,3,0.5,osm-way-229334816,Henry Ford Centennial Library,0.0
+drive,demand,3,0.5,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+drive,demand,3,0.5,osm-way-1276571375,American Muslim Center,0.0
+drive,demand,3,0.5,osm-node-354013729,Hill Memorial Church,0.0
+drive,demand,3,0.5,osm-way-315559925,Dearborn Covenant Church,0.0
+drive,demand,3,0.5,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+drive,demand,3,0.5,osm-way-330079973,St Kateri Tekakwitha,0.0
+drive,demand,3,0.5,osm-way-58365917,Mardigian Library,0.0
+drive,demand,3,0.5,osm-way-229468332,Islamic Institute of Knowledge,74.0
+drive,demand,3,0.75,osm-node-10754576061,Masjid Al-Salam,100.0
+drive,demand,3,0.75,osm-way-443393173,Dearborn Free Methodist Church,100.0
+drive,demand,3,0.75,osm-way-227831305,Warrendale Community Church,0.0
+drive,demand,3,0.75,osm-way-485446988,Saint Martha’s Church,0.0
+drive,demand,3,0.75,osm-way-313983817,Saint Alphonsus Church,0.0
+drive,demand,3,0.75,osm-way-511357233,ACCESS Youth & Family Services Center,0.0
+drive,demand,3,0.75,osm-way-241731047,First United Methodist Church,0.0
+drive,demand,3,0.75,osm-way-229334816,Henry Ford Centennial Library,0.0
+drive,demand,3,0.75,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+drive,demand,3,0.75,osm-way-1276571375,American Muslim Center,0.0
+drive,demand,3,0.75,osm-node-354013729,Hill Memorial Church,0.0
+drive,demand,3,0.75,osm-way-315559925,Dearborn Covenant Church,0.0
+drive,demand,3,0.75,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+drive,demand,3,0.75,osm-way-330079973,St Kateri Tekakwitha,0.0
+drive,demand,3,0.75,osm-way-58365917,Mardigian Library,0.0
+drive,demand,3,0.75,osm-way-229468332,Islamic Institute of Knowledge,100.0
+drive,demand,3,1,osm-node-10754576061,Masjid Al-Salam,100.0
+drive,demand,3,1,osm-way-443393173,Dearborn Free Methodist Church,100.0
+drive,demand,3,1,osm-way-227831305,Warrendale Community Church,0.0
+drive,demand,3,1,osm-way-485446988,Saint Martha’s Church,0.0
+drive,demand,3,1,osm-way-313983817,Saint Alphonsus Church,0.0
+drive,demand,3,1,osm-way-511357233,ACCESS Youth & Family Services Center,0.0
+drive,demand,3,1,osm-way-241731047,First United Methodist Church,0.0
+drive,demand,3,1,osm-way-229334816,Henry Ford Centennial Library,0.0
+drive,demand,3,1,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+drive,demand,3,1,osm-way-1276571375,American Muslim Center,0.0
+drive,demand,3,1,osm-node-354013729,Hill Memorial Church,0.0
+drive,demand,3,1,osm-way-315559925,Dearborn Covenant Church,0.0
+drive,demand,3,1,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+drive,demand,3,1,osm-way-330079973,St Kateri Tekakwitha,0.0
+drive,demand,3,1,osm-way-58365917,Mardigian Library,0.0
+drive,demand,3,1,osm-way-229468332,Islamic Institute of Knowledge,100.0
+drive,demand,5,0,osm-node-10754576061,Masjid Al-Salam,6.0
+drive,demand,5,0,osm-way-443393173,Dearborn Free Methodist Church,100.0
+drive,demand,5,0,osm-way-227831305,Warrendale Community Church,0.0
+drive,demand,5,0,osm-way-485446988,Saint Martha’s Church,0.0
+drive,demand,5,0,osm-way-313983817,Saint Alphonsus Church,100.0
+drive,demand,5,0,osm-way-511357233,ACCESS Youth & Family Services Center,94.0
+drive,demand,5,0,osm-way-241731047,First United Methodist Church,0.0
+drive,demand,5,0,osm-way-229334816,Henry Ford Centennial Library,0.0
+drive,demand,5,0,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+drive,demand,5,0,osm-way-1276571375,American Muslim Center,0.0
+drive,demand,5,0,osm-node-354013729,Hill Memorial Church,100.0
+drive,demand,5,0,osm-way-315559925,Dearborn Covenant Church,0.0
+drive,demand,5,0,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+drive,demand,5,0,osm-way-330079973,St Kateri Tekakwitha,0.0
+drive,demand,5,0,osm-way-58365917,Mardigian Library,100.0
+drive,demand,5,0,osm-way-229468332,Islamic Institute of Knowledge,0.0
+drive,demand,5,0.25,osm-node-10754576061,Masjid Al-Salam,10.0
+drive,demand,5,0.25,osm-way-443393173,Dearborn Free Methodist Church,100.0
+drive,demand,5,0.25,osm-way-227831305,Warrendale Community Church,0.0
+drive,demand,5,0.25,osm-way-485446988,Saint Martha’s Church,0.0
+drive,demand,5,0.25,osm-way-313983817,Saint Alphonsus Church,100.0
+drive,demand,5,0.25,osm-way-511357233,ACCESS Youth & Family Services Center,90.0
+drive,demand,5,0.25,osm-way-241731047,First United Methodist Church,0.0
+drive,demand,5,0.25,osm-way-229334816,Henry Ford Centennial Library,0.0
+drive,demand,5,0.25,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+drive,demand,5,0.25,osm-way-1276571375,American Muslim Center,0.0
+drive,demand,5,0.25,osm-node-354013729,Hill Memorial Church,100.0
+drive,demand,5,0.25,osm-way-315559925,Dearborn Covenant Church,0.0
+drive,demand,5,0.25,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+drive,demand,5,0.25,osm-way-330079973,St Kateri Tekakwitha,0.0
+drive,demand,5,0.25,osm-way-58365917,Mardigian Library,100.0
+drive,demand,5,0.25,osm-way-229468332,Islamic Institute of Knowledge,0.0
+drive,demand,5,0.5,osm-node-10754576061,Masjid Al-Salam,8.0
+drive,demand,5,0.5,osm-way-443393173,Dearborn Free Methodist Church,100.0
+drive,demand,5,0.5,osm-way-227831305,Warrendale Community Church,0.0
+drive,demand,5,0.5,osm-way-485446988,Saint Martha’s Church,0.0
+drive,demand,5,0.5,osm-way-313983817,Saint Alphonsus Church,90.0
+drive,demand,5,0.5,osm-way-511357233,ACCESS Youth & Family Services Center,92.0
+drive,demand,5,0.5,osm-way-241731047,First United Methodist Church,0.0
+drive,demand,5,0.5,osm-way-229334816,Henry Ford Centennial Library,0.0
+drive,demand,5,0.5,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+drive,demand,5,0.5,osm-way-1276571375,American Muslim Center,0.0
+drive,demand,5,0.5,osm-node-354013729,Hill Memorial Church,88.0
+drive,demand,5,0.5,osm-way-315559925,Dearborn Covenant Church,0.0
+drive,demand,5,0.5,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+drive,demand,5,0.5,osm-way-330079973,St Kateri Tekakwitha,12.0
+drive,demand,5,0.5,osm-way-58365917,Mardigian Library,100.0
+drive,demand,5,0.5,osm-way-229468332,Islamic Institute of Knowledge,10.0
+drive,demand,5,0.75,osm-node-10754576061,Masjid Al-Salam,0.0
+drive,demand,5,0.75,osm-way-443393173,Dearborn Free Methodist Church,100.0
+drive,demand,5,0.75,osm-way-227831305,Warrendale Community Church,0.0
+drive,demand,5,0.75,osm-way-485446988,Saint Martha’s Church,0.0
+drive,demand,5,0.75,osm-way-313983817,Saint Alphonsus Church,22.0
+drive,demand,5,0.75,osm-way-511357233,ACCESS Youth & Family Services Center,100.0
+drive,demand,5,0.75,osm-way-241731047,First United Methodist Church,0.0
+drive,demand,5,0.75,osm-way-229334816,Henry Ford Centennial Library,0.0
+drive,demand,5,0.75,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+drive,demand,5,0.75,osm-way-1276571375,American Muslim Center,0.0
+drive,demand,5,0.75,osm-node-354013729,Hill Memorial Church,16.0
+drive,demand,5,0.75,osm-way-315559925,Dearborn Covenant Church,0.0
+drive,demand,5,0.75,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+drive,demand,5,0.75,osm-way-330079973,St Kateri Tekakwitha,84.0
+drive,demand,5,0.75,osm-way-58365917,Mardigian Library,100.0
+drive,demand,5,0.75,osm-way-229468332,Islamic Institute of Knowledge,78.0
+drive,demand,5,1,osm-node-10754576061,Masjid Al-Salam,0.0
+drive,demand,5,1,osm-way-443393173,Dearborn Free Methodist Church,100.0
+drive,demand,5,1,osm-way-227831305,Warrendale Community Church,0.0
+drive,demand,5,1,osm-way-485446988,Saint Martha’s Church,0.0
+drive,demand,5,1,osm-way-313983817,Saint Alphonsus Church,2.0
+drive,demand,5,1,osm-way-511357233,ACCESS Youth & Family Services Center,100.0
+drive,demand,5,1,osm-way-241731047,First United Methodist Church,0.0
+drive,demand,5,1,osm-way-229334816,Henry Ford Centennial Library,0.0
+drive,demand,5,1,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+drive,demand,5,1,osm-way-1276571375,American Muslim Center,0.0
+drive,demand,5,1,osm-node-354013729,Hill Memorial Church,0.0
+drive,demand,5,1,osm-way-315559925,Dearborn Covenant Church,0.0
+drive,demand,5,1,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+drive,demand,5,1,osm-way-330079973,St Kateri Tekakwitha,100.0
+drive,demand,5,1,osm-way-58365917,Mardigian Library,100.0
+drive,demand,5,1,osm-way-229468332,Islamic Institute of Knowledge,98.0
+drive,travel,1,0,osm-node-10754576061,Masjid Al-Salam,0.0
+drive,travel,1,0,osm-way-443393173,Dearborn Free Methodist Church,0.0
+drive,travel,1,0,osm-way-227831305,Warrendale Community Church,0.0
+drive,travel,1,0,osm-way-485446988,Saint Martha’s Church,0.0
+drive,travel,1,0,osm-way-313983817,Saint Alphonsus Church,24.0
+drive,travel,1,0,osm-way-511357233,ACCESS Youth & Family Services Center,0.0
+drive,travel,1,0,osm-way-241731047,First United Methodist Church,0.0
+drive,travel,1,0,osm-way-229334816,Henry Ford Centennial Library,0.0
+drive,travel,1,0,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+drive,travel,1,0,osm-way-1276571375,American Muslim Center,0.0
+drive,travel,1,0,osm-node-354013729,Hill Memorial Church,42.0
+drive,travel,1,0,osm-way-315559925,Dearborn Covenant Church,0.0
+drive,travel,1,0,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+drive,travel,1,0,osm-way-330079973,St Kateri Tekakwitha,0.0
+drive,travel,1,0,osm-way-58365917,Mardigian Library,0.0
+drive,travel,1,0,osm-way-229468332,Islamic Institute of Knowledge,34.0
+drive,travel,1,0.25,osm-node-10754576061,Masjid Al-Salam,0.0
+drive,travel,1,0.25,osm-way-443393173,Dearborn Free Methodist Church,0.0
+drive,travel,1,0.25,osm-way-227831305,Warrendale Community Church,0.0
+drive,travel,1,0.25,osm-way-485446988,Saint Martha’s Church,0.0
+drive,travel,1,0.25,osm-way-313983817,Saint Alphonsus Church,16.0
+drive,travel,1,0.25,osm-way-511357233,ACCESS Youth & Family Services Center,0.0
+drive,travel,1,0.25,osm-way-241731047,First United Methodist Church,0.0
+drive,travel,1,0.25,osm-way-229334816,Henry Ford Centennial Library,0.0
+drive,travel,1,0.25,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+drive,travel,1,0.25,osm-way-1276571375,American Muslim Center,0.0
+drive,travel,1,0.25,osm-node-354013729,Hill Memorial Church,46.0
+drive,travel,1,0.25,osm-way-315559925,Dearborn Covenant Church,0.0
+drive,travel,1,0.25,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+drive,travel,1,0.25,osm-way-330079973,St Kateri Tekakwitha,0.0
+drive,travel,1,0.25,osm-way-58365917,Mardigian Library,0.0
+drive,travel,1,0.25,osm-way-229468332,Islamic Institute of Knowledge,38.0
+drive,travel,1,0.5,osm-node-10754576061,Masjid Al-Salam,4.0
+drive,travel,1,0.5,osm-way-443393173,Dearborn Free Methodist Church,2.0
+drive,travel,1,0.5,osm-way-227831305,Warrendale Community Church,0.0
+drive,travel,1,0.5,osm-way-485446988,Saint Martha’s Church,0.0
+drive,travel,1,0.5,osm-way-313983817,Saint Alphonsus Church,10.0
+drive,travel,1,0.5,osm-way-511357233,ACCESS Youth & Family Services Center,0.0
+drive,travel,1,0.5,osm-way-241731047,First United Methodist Church,0.0
+drive,travel,1,0.5,osm-way-229334816,Henry Ford Centennial Library,0.0
+drive,travel,1,0.5,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+drive,travel,1,0.5,osm-way-1276571375,American Muslim Center,0.0
+drive,travel,1,0.5,osm-node-354013729,Hill Memorial Church,46.0
+drive,travel,1,0.5,osm-way-315559925,Dearborn Covenant Church,0.0
+drive,travel,1,0.5,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+drive,travel,1,0.5,osm-way-330079973,St Kateri Tekakwitha,0.0
+drive,travel,1,0.5,osm-way-58365917,Mardigian Library,0.0
+drive,travel,1,0.5,osm-way-229468332,Islamic Institute of Knowledge,38.0
+drive,travel,1,0.75,osm-node-10754576061,Masjid Al-Salam,6.0
+drive,travel,1,0.75,osm-way-443393173,Dearborn Free Methodist Church,4.0
+drive,travel,1,0.75,osm-way-227831305,Warrendale Community Church,0.0
+drive,travel,1,0.75,osm-way-485446988,Saint Martha’s Church,0.0
+drive,travel,1,0.75,osm-way-313983817,Saint Alphonsus Church,8.0
+drive,travel,1,0.75,osm-way-511357233,ACCESS Youth & Family Services Center,0.0
+drive,travel,1,0.75,osm-way-241731047,First United Methodist Church,0.0
+drive,travel,1,0.75,osm-way-229334816,Henry Ford Centennial Library,0.0
+drive,travel,1,0.75,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+drive,travel,1,0.75,osm-way-1276571375,American Muslim Center,0.0
+drive,travel,1,0.75,osm-node-354013729,Hill Memorial Church,50.0
+drive,travel,1,0.75,osm-way-315559925,Dearborn Covenant Church,0.0
+drive,travel,1,0.75,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+drive,travel,1,0.75,osm-way-330079973,St Kateri Tekakwitha,0.0
+drive,travel,1,0.75,osm-way-58365917,Mardigian Library,0.0
+drive,travel,1,0.75,osm-way-229468332,Islamic Institute of Knowledge,32.0
+drive,travel,1,1,osm-node-10754576061,Masjid Al-Salam,16.0
+drive,travel,1,1,osm-way-443393173,Dearborn Free Methodist Church,6.0
+drive,travel,1,1,osm-way-227831305,Warrendale Community Church,0.0
+drive,travel,1,1,osm-way-485446988,Saint Martha’s Church,0.0
+drive,travel,1,1,osm-way-313983817,Saint Alphonsus Church,12.0
+drive,travel,1,1,osm-way-511357233,ACCESS Youth & Family Services Center,0.0
+drive,travel,1,1,osm-way-241731047,First United Methodist Church,0.0
+drive,travel,1,1,osm-way-229334816,Henry Ford Centennial Library,0.0
+drive,travel,1,1,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+drive,travel,1,1,osm-way-1276571375,American Muslim Center,0.0
+drive,travel,1,1,osm-node-354013729,Hill Memorial Church,40.0
+drive,travel,1,1,osm-way-315559925,Dearborn Covenant Church,0.0
+drive,travel,1,1,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+drive,travel,1,1,osm-way-330079973,St Kateri Tekakwitha,0.0
+drive,travel,1,1,osm-way-58365917,Mardigian Library,0.0
+drive,travel,1,1,osm-way-229468332,Islamic Institute of Knowledge,26.0
+drive,travel,2,0,osm-node-10754576061,Masjid Al-Salam,10.0
+drive,travel,2,0,osm-way-443393173,Dearborn Free Methodist Church,38.0
+drive,travel,2,0,osm-way-227831305,Warrendale Community Church,0.0
+drive,travel,2,0,osm-way-485446988,Saint Martha’s Church,0.0
+drive,travel,2,0,osm-way-313983817,Saint Alphonsus Church,66.0
+drive,travel,2,0,osm-way-511357233,ACCESS Youth & Family Services Center,2.0
+drive,travel,2,0,osm-way-241731047,First United Methodist Church,0.0
+drive,travel,2,0,osm-way-229334816,Henry Ford Centennial Library,0.0
+drive,travel,2,0,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+drive,travel,2,0,osm-way-1276571375,American Muslim Center,0.0
+drive,travel,2,0,osm-node-354013729,Hill Memorial Church,62.0
+drive,travel,2,0,osm-way-315559925,Dearborn Covenant Church,0.0
+drive,travel,2,0,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+drive,travel,2,0,osm-way-330079973,St Kateri Tekakwitha,0.0
+drive,travel,2,0,osm-way-58365917,Mardigian Library,0.0
+drive,travel,2,0,osm-way-229468332,Islamic Institute of Knowledge,22.0
+drive,travel,2,0.25,osm-node-10754576061,Masjid Al-Salam,14.0
+drive,travel,2,0.25,osm-way-443393173,Dearborn Free Methodist Church,66.0
+drive,travel,2,0.25,osm-way-227831305,Warrendale Community Church,0.0
+drive,travel,2,0.25,osm-way-485446988,Saint Martha’s Church,0.0
+drive,travel,2,0.25,osm-way-313983817,Saint Alphonsus Church,30.0
+drive,travel,2,0.25,osm-way-511357233,ACCESS Youth & Family Services Center,4.0
+drive,travel,2,0.25,osm-way-241731047,First United Methodist Church,0.0
+drive,travel,2,0.25,osm-way-229334816,Henry Ford Centennial Library,0.0
+drive,travel,2,0.25,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+drive,travel,2,0.25,osm-way-1276571375,American Muslim Center,0.0
+drive,travel,2,0.25,osm-node-354013729,Hill Memorial Church,42.0
+drive,travel,2,0.25,osm-way-315559925,Dearborn Covenant Church,0.0
+drive,travel,2,0.25,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+drive,travel,2,0.25,osm-way-330079973,St Kateri Tekakwitha,0.0
+drive,travel,2,0.25,osm-way-58365917,Mardigian Library,8.0
+drive,travel,2,0.25,osm-way-229468332,Islamic Institute of Knowledge,36.0
+drive,travel,2,0.5,osm-node-10754576061,Masjid Al-Salam,18.0
+drive,travel,2,0.5,osm-way-443393173,Dearborn Free Methodist Church,66.0
+drive,travel,2,0.5,osm-way-227831305,Warrendale Community Church,0.0
+drive,travel,2,0.5,osm-way-485446988,Saint Martha’s Church,0.0
+drive,travel,2,0.5,osm-way-313983817,Saint Alphonsus Church,22.0
+drive,travel,2,0.5,osm-way-511357233,ACCESS Youth & Family Services Center,6.0
+drive,travel,2,0.5,osm-way-241731047,First United Methodist Church,0.0
+drive,travel,2,0.5,osm-way-229334816,Henry Ford Centennial Library,0.0
+drive,travel,2,0.5,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+drive,travel,2,0.5,osm-way-1276571375,American Muslim Center,0.0
+drive,travel,2,0.5,osm-node-354013729,Hill Memorial Church,36.0
+drive,travel,2,0.5,osm-way-315559925,Dearborn Covenant Church,0.0
+drive,travel,2,0.5,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+drive,travel,2,0.5,osm-way-330079973,St Kateri Tekakwitha,2.0
+drive,travel,2,0.5,osm-way-58365917,Mardigian Library,10.0
+drive,travel,2,0.5,osm-way-229468332,Islamic Institute of Knowledge,40.0
+drive,travel,2,0.75,osm-node-10754576061,Masjid Al-Salam,20.0
+drive,travel,2,0.75,osm-way-443393173,Dearborn Free Methodist Church,62.0
+drive,travel,2,0.75,osm-way-227831305,Warrendale Community Church,0.0
+drive,travel,2,0.75,osm-way-485446988,Saint Martha’s Church,0.0
+drive,travel,2,0.75,osm-way-313983817,Saint Alphonsus Church,18.0
+drive,travel,2,0.75,osm-way-511357233,ACCESS Youth & Family Services Center,6.0
+drive,travel,2,0.75,osm-way-241731047,First United Methodist Church,0.0
+drive,travel,2,0.75,osm-way-229334816,Henry Ford Centennial Library,0.0
+drive,travel,2,0.75,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+drive,travel,2,0.75,osm-way-1276571375,American Muslim Center,2.0
+drive,travel,2,0.75,osm-node-354013729,Hill Memorial Church,34.0
+drive,travel,2,0.75,osm-way-315559925,Dearborn Covenant Church,0.0
+drive,travel,2,0.75,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+drive,travel,2,0.75,osm-way-330079973,St Kateri Tekakwitha,2.0
+drive,travel,2,0.75,osm-way-58365917,Mardigian Library,14.0
+drive,travel,2,0.75,osm-way-229468332,Islamic Institute of Knowledge,42.0
+drive,travel,2,1,osm-node-10754576061,Masjid Al-Salam,20.0
+drive,travel,2,1,osm-way-443393173,Dearborn Free Methodist Church,60.0
+drive,travel,2,1,osm-way-227831305,Warrendale Community Church,0.0
+drive,travel,2,1,osm-way-485446988,Saint Martha’s Church,0.0
+drive,travel,2,1,osm-way-313983817,Saint Alphonsus Church,20.0
+drive,travel,2,1,osm-way-511357233,ACCESS Youth & Family Services Center,4.0
+drive,travel,2,1,osm-way-241731047,First United Methodist Church,0.0
+drive,travel,2,1,osm-way-229334816,Henry Ford Centennial Library,0.0
+drive,travel,2,1,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+drive,travel,2,1,osm-way-1276571375,American Muslim Center,2.0
+drive,travel,2,1,osm-node-354013729,Hill Memorial Church,32.0
+drive,travel,2,1,osm-way-315559925,Dearborn Covenant Church,0.0
+drive,travel,2,1,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+drive,travel,2,1,osm-way-330079973,St Kateri Tekakwitha,8.0
+drive,travel,2,1,osm-way-58365917,Mardigian Library,14.0
+drive,travel,2,1,osm-way-229468332,Islamic Institute of Knowledge,40.0
+drive,travel,3,0,osm-node-10754576061,Masjid Al-Salam,14.0
+drive,travel,3,0,osm-way-443393173,Dearborn Free Methodist Church,88.0
+drive,travel,3,0,osm-way-227831305,Warrendale Community Church,0.0
+drive,travel,3,0,osm-way-485446988,Saint Martha’s Church,0.0
+drive,travel,3,0,osm-way-313983817,Saint Alphonsus Church,88.0
+drive,travel,3,0,osm-way-511357233,ACCESS Youth & Family Services Center,10.0
+drive,travel,3,0,osm-way-241731047,First United Methodist Church,0.0
+drive,travel,3,0,osm-way-229334816,Henry Ford Centennial Library,0.0
+drive,travel,3,0,osm-node-461962122,Cherry Hill Presbyterian Church,2.0
+drive,travel,3,0,osm-way-1276571375,American Muslim Center,0.0
+drive,travel,3,0,osm-node-354013729,Hill Memorial Church,84.0
+drive,travel,3,0,osm-way-315559925,Dearborn Covenant Church,0.0
+drive,travel,3,0,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+drive,travel,3,0,osm-way-330079973,St Kateri Tekakwitha,0.0
+drive,travel,3,0,osm-way-58365917,Mardigian Library,4.0
+drive,travel,3,0,osm-way-229468332,Islamic Institute of Knowledge,10.0
+drive,travel,3,0.25,osm-node-10754576061,Masjid Al-Salam,44.0
+drive,travel,3,0.25,osm-way-443393173,Dearborn Free Methodist Church,92.0
+drive,travel,3,0.25,osm-way-227831305,Warrendale Community Church,0.0
+drive,travel,3,0.25,osm-way-485446988,Saint Martha’s Church,0.0
+drive,travel,3,0.25,osm-way-313983817,Saint Alphonsus Church,50.0
+drive,travel,3,0.25,osm-way-511357233,ACCESS Youth & Family Services Center,20.0
+drive,travel,3,0.25,osm-way-241731047,First United Methodist Church,0.0
+drive,travel,3,0.25,osm-way-229334816,Henry Ford Centennial Library,0.0
+drive,travel,3,0.25,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+drive,travel,3,0.25,osm-way-1276571375,American Muslim Center,0.0
+drive,travel,3,0.25,osm-node-354013729,Hill Memorial Church,32.0
+drive,travel,3,0.25,osm-way-315559925,Dearborn Covenant Church,0.0
+drive,travel,3,0.25,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+drive,travel,3,0.25,osm-way-330079973,St Kateri Tekakwitha,2.0
+drive,travel,3,0.25,osm-way-58365917,Mardigian Library,26.0
+drive,travel,3,0.25,osm-way-229468332,Islamic Institute of Knowledge,34.0
+drive,travel,3,0.5,osm-node-10754576061,Masjid Al-Salam,38.0
+drive,travel,3,0.5,osm-way-443393173,Dearborn Free Methodist Church,92.0
+drive,travel,3,0.5,osm-way-227831305,Warrendale Community Church,0.0
+drive,travel,3,0.5,osm-way-485446988,Saint Martha’s Church,0.0
+drive,travel,3,0.5,osm-way-313983817,Saint Alphonsus Church,40.0
+drive,travel,3,0.5,osm-way-511357233,ACCESS Youth & Family Services Center,22.0
+drive,travel,3,0.5,osm-way-241731047,First United Methodist Church,0.0
+drive,travel,3,0.5,osm-way-229334816,Henry Ford Centennial Library,0.0
+drive,travel,3,0.5,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+drive,travel,3,0.5,osm-way-1276571375,American Muslim Center,0.0
+drive,travel,3,0.5,osm-node-354013729,Hill Memorial Church,30.0
+drive,travel,3,0.5,osm-way-315559925,Dearborn Covenant Church,0.0
+drive,travel,3,0.5,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,2.0
+drive,travel,3,0.5,osm-way-330079973,St Kateri Tekakwitha,8.0
+drive,travel,3,0.5,osm-way-58365917,Mardigian Library,28.0
+drive,travel,3,0.5,osm-way-229468332,Islamic Institute of Knowledge,40.0
+drive,travel,3,0.75,osm-node-10754576061,Masjid Al-Salam,36.0
+drive,travel,3,0.75,osm-way-443393173,Dearborn Free Methodist Church,92.0
+drive,travel,3,0.75,osm-way-227831305,Warrendale Community Church,0.0
+drive,travel,3,0.75,osm-way-485446988,Saint Martha’s Church,0.0
+drive,travel,3,0.75,osm-way-313983817,Saint Alphonsus Church,34.0
+drive,travel,3,0.75,osm-way-511357233,ACCESS Youth & Family Services Center,22.0
+drive,travel,3,0.75,osm-way-241731047,First United Methodist Church,0.0
+drive,travel,3,0.75,osm-way-229334816,Henry Ford Centennial Library,0.0
+drive,travel,3,0.75,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+drive,travel,3,0.75,osm-way-1276571375,American Muslim Center,0.0
+drive,travel,3,0.75,osm-node-354013729,Hill Memorial Church,24.0
+drive,travel,3,0.75,osm-way-315559925,Dearborn Covenant Church,0.0
+drive,travel,3,0.75,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,2.0
+drive,travel,3,0.75,osm-way-330079973,St Kateri Tekakwitha,14.0
+drive,travel,3,0.75,osm-way-58365917,Mardigian Library,32.0
+drive,travel,3,0.75,osm-way-229468332,Islamic Institute of Knowledge,44.0
+drive,travel,3,1,osm-node-10754576061,Masjid Al-Salam,36.0
+drive,travel,3,1,osm-way-443393173,Dearborn Free Methodist Church,90.0
+drive,travel,3,1,osm-way-227831305,Warrendale Community Church,0.0
+drive,travel,3,1,osm-way-485446988,Saint Martha’s Church,2.0
+drive,travel,3,1,osm-way-313983817,Saint Alphonsus Church,34.0
+drive,travel,3,1,osm-way-511357233,ACCESS Youth & Family Services Center,20.0
+drive,travel,3,1,osm-way-241731047,First United Methodist Church,0.0
+drive,travel,3,1,osm-way-229334816,Henry Ford Centennial Library,0.0
+drive,travel,3,1,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+drive,travel,3,1,osm-way-1276571375,American Muslim Center,0.0
+drive,travel,3,1,osm-node-354013729,Hill Memorial Church,22.0
+drive,travel,3,1,osm-way-315559925,Dearborn Covenant Church,0.0
+drive,travel,3,1,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+drive,travel,3,1,osm-way-330079973,St Kateri Tekakwitha,16.0
+drive,travel,3,1,osm-way-58365917,Mardigian Library,38.0
+drive,travel,3,1,osm-way-229468332,Islamic Institute of Knowledge,42.0
+drive,travel,5,0,osm-node-10754576061,Masjid Al-Salam,26.0
+drive,travel,5,0,osm-way-443393173,Dearborn Free Methodist Church,98.0
+drive,travel,5,0,osm-way-227831305,Warrendale Community Church,0.0
+drive,travel,5,0,osm-way-485446988,Saint Martha’s Church,0.0
+drive,travel,5,0,osm-way-313983817,Saint Alphonsus Church,94.0
+drive,travel,5,0,osm-way-511357233,ACCESS Youth & Family Services Center,70.0
+drive,travel,5,0,osm-way-241731047,First United Methodist Church,0.0
+drive,travel,5,0,osm-way-229334816,Henry Ford Centennial Library,0.0
+drive,travel,5,0,osm-node-461962122,Cherry Hill Presbyterian Church,2.0
+drive,travel,5,0,osm-way-1276571375,American Muslim Center,0.0
+drive,travel,5,0,osm-node-354013729,Hill Memorial Church,100.0
+drive,travel,5,0,osm-way-315559925,Dearborn Covenant Church,0.0
+drive,travel,5,0,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,8.0
+drive,travel,5,0,osm-way-330079973,St Kateri Tekakwitha,0.0
+drive,travel,5,0,osm-way-58365917,Mardigian Library,96.0
+drive,travel,5,0,osm-way-229468332,Islamic Institute of Knowledge,6.0
+drive,travel,5,0.25,osm-node-10754576061,Masjid Al-Salam,30.0
+drive,travel,5,0.25,osm-way-443393173,Dearborn Free Methodist Church,100.0
+drive,travel,5,0.25,osm-way-227831305,Warrendale Community Church,0.0
+drive,travel,5,0.25,osm-way-485446988,Saint Martha’s Church,0.0
+drive,travel,5,0.25,osm-way-313983817,Saint Alphonsus Church,84.0
+drive,travel,5,0.25,osm-way-511357233,ACCESS Youth & Family Services Center,60.0
+drive,travel,5,0.25,osm-way-241731047,First United Methodist Church,0.0
+drive,travel,5,0.25,osm-way-229334816,Henry Ford Centennial Library,0.0
+drive,travel,5,0.25,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+drive,travel,5,0.25,osm-way-1276571375,American Muslim Center,0.0
+drive,travel,5,0.25,osm-node-354013729,Hill Memorial Church,76.0
+drive,travel,5,0.25,osm-way-315559925,Dearborn Covenant Church,0.0
+drive,travel,5,0.25,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,6.0
+drive,travel,5,0.25,osm-way-330079973,St Kateri Tekakwitha,48.0
+drive,travel,5,0.25,osm-way-58365917,Mardigian Library,80.0
+drive,travel,5,0.25,osm-way-229468332,Islamic Institute of Knowledge,16.0
+drive,travel,5,0.5,osm-node-10754576061,Masjid Al-Salam,26.0
+drive,travel,5,0.5,osm-way-443393173,Dearborn Free Methodist Church,98.0
+drive,travel,5,0.5,osm-way-227831305,Warrendale Community Church,0.0
+drive,travel,5,0.5,osm-way-485446988,Saint Martha’s Church,0.0
+drive,travel,5,0.5,osm-way-313983817,Saint Alphonsus Church,76.0
+drive,travel,5,0.5,osm-way-511357233,ACCESS Youth & Family Services Center,64.0
+drive,travel,5,0.5,osm-way-241731047,First United Methodist Church,0.0
+drive,travel,5,0.5,osm-way-229334816,Henry Ford Centennial Library,0.0
+drive,travel,5,0.5,osm-node-461962122,Cherry Hill Presbyterian Church,2.0
+drive,travel,5,0.5,osm-way-1276571375,American Muslim Center,2.0
+drive,travel,5,0.5,osm-node-354013729,Hill Memorial Church,66.0
+drive,travel,5,0.5,osm-way-315559925,Dearborn Covenant Church,0.0
+drive,travel,5,0.5,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,10.0
+drive,travel,5,0.5,osm-way-330079973,St Kateri Tekakwitha,56.0
+drive,travel,5,0.5,osm-way-58365917,Mardigian Library,76.0
+drive,travel,5,0.5,osm-way-229468332,Islamic Institute of Knowledge,24.0
+drive,travel,5,0.75,osm-node-10754576061,Masjid Al-Salam,26.0
+drive,travel,5,0.75,osm-way-443393173,Dearborn Free Methodist Church,98.0
+drive,travel,5,0.75,osm-way-227831305,Warrendale Community Church,0.0
+drive,travel,5,0.75,osm-way-485446988,Saint Martha’s Church,2.0
+drive,travel,5,0.75,osm-way-313983817,Saint Alphonsus Church,68.0
+drive,travel,5,0.75,osm-way-511357233,ACCESS Youth & Family Services Center,64.0
+drive,travel,5,0.75,osm-way-241731047,First United Methodist Church,0.0
+drive,travel,5,0.75,osm-way-229334816,Henry Ford Centennial Library,0.0
+drive,travel,5,0.75,osm-node-461962122,Cherry Hill Presbyterian Church,4.0
+drive,travel,5,0.75,osm-way-1276571375,American Muslim Center,2.0
+drive,travel,5,0.75,osm-node-354013729,Hill Memorial Church,56.0
+drive,travel,5,0.75,osm-way-315559925,Dearborn Covenant Church,0.0
+drive,travel,5,0.75,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,12.0
+drive,travel,5,0.75,osm-way-330079973,St Kateri Tekakwitha,60.0
+drive,travel,5,0.75,osm-way-58365917,Mardigian Library,76.0
+drive,travel,5,0.75,osm-way-229468332,Islamic Institute of Knowledge,32.0
+drive,travel,5,1,osm-node-10754576061,Masjid Al-Salam,44.0
+drive,travel,5,1,osm-way-443393173,Dearborn Free Methodist Church,98.0
+drive,travel,5,1,osm-way-227831305,Warrendale Community Church,0.0
+drive,travel,5,1,osm-way-485446988,Saint Martha’s Church,8.0
+drive,travel,5,1,osm-way-313983817,Saint Alphonsus Church,68.0
+drive,travel,5,1,osm-way-511357233,ACCESS Youth & Family Services Center,50.0
+drive,travel,5,1,osm-way-241731047,First United Methodist Church,0.0
+drive,travel,5,1,osm-way-229334816,Henry Ford Centennial Library,0.0
+drive,travel,5,1,osm-node-461962122,Cherry Hill Presbyterian Church,4.0
+drive,travel,5,1,osm-way-1276571375,American Muslim Center,2.0
+drive,travel,5,1,osm-node-354013729,Hill Memorial Church,44.0
+drive,travel,5,1,osm-way-315559925,Dearborn Covenant Church,0.0
+drive,travel,5,1,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,8.0
+drive,travel,5,1,osm-way-330079973,St Kateri Tekakwitha,64.0
+drive,travel,5,1,osm-way-58365917,Mardigian Library,78.0
+drive,travel,5,1,osm-way-229468332,Islamic Institute of Knowledge,32.0
+drive,joint,1,0,osm-node-10754576061,Masjid Al-Salam,0.0
+drive,joint,1,0,osm-way-443393173,Dearborn Free Methodist Church,0.0
+drive,joint,1,0,osm-way-227831305,Warrendale Community Church,0.0
+drive,joint,1,0,osm-way-485446988,Saint Martha’s Church,0.0
+drive,joint,1,0,osm-way-313983817,Saint Alphonsus Church,26.0
+drive,joint,1,0,osm-way-511357233,ACCESS Youth & Family Services Center,0.0
+drive,joint,1,0,osm-way-241731047,First United Methodist Church,0.0
+drive,joint,1,0,osm-way-229334816,Henry Ford Centennial Library,0.0
+drive,joint,1,0,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+drive,joint,1,0,osm-way-1276571375,American Muslim Center,0.0
+drive,joint,1,0,osm-node-354013729,Hill Memorial Church,50.0
+drive,joint,1,0,osm-way-315559925,Dearborn Covenant Church,0.0
+drive,joint,1,0,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+drive,joint,1,0,osm-way-330079973,St Kateri Tekakwitha,0.0
+drive,joint,1,0,osm-way-58365917,Mardigian Library,0.0
+drive,joint,1,0,osm-way-229468332,Islamic Institute of Knowledge,24.0
+drive,joint,1,0.25,osm-node-10754576061,Masjid Al-Salam,0.0
+drive,joint,1,0.25,osm-way-443393173,Dearborn Free Methodist Church,0.0
+drive,joint,1,0.25,osm-way-227831305,Warrendale Community Church,0.0
+drive,joint,1,0.25,osm-way-485446988,Saint Martha’s Church,0.0
+drive,joint,1,0.25,osm-way-313983817,Saint Alphonsus Church,18.0
+drive,joint,1,0.25,osm-way-511357233,ACCESS Youth & Family Services Center,0.0
+drive,joint,1,0.25,osm-way-241731047,First United Methodist Church,0.0
+drive,joint,1,0.25,osm-way-229334816,Henry Ford Centennial Library,0.0
+drive,joint,1,0.25,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+drive,joint,1,0.25,osm-way-1276571375,American Muslim Center,0.0
+drive,joint,1,0.25,osm-node-354013729,Hill Memorial Church,60.0
+drive,joint,1,0.25,osm-way-315559925,Dearborn Covenant Church,0.0
+drive,joint,1,0.25,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+drive,joint,1,0.25,osm-way-330079973,St Kateri Tekakwitha,0.0
+drive,joint,1,0.25,osm-way-58365917,Mardigian Library,0.0
+drive,joint,1,0.25,osm-way-229468332,Islamic Institute of Knowledge,22.0
+drive,joint,1,0.5,osm-node-10754576061,Masjid Al-Salam,2.0
+drive,joint,1,0.5,osm-way-443393173,Dearborn Free Methodist Church,0.0
+drive,joint,1,0.5,osm-way-227831305,Warrendale Community Church,0.0
+drive,joint,1,0.5,osm-way-485446988,Saint Martha’s Church,0.0
+drive,joint,1,0.5,osm-way-313983817,Saint Alphonsus Church,16.0
+drive,joint,1,0.5,osm-way-511357233,ACCESS Youth & Family Services Center,0.0
+drive,joint,1,0.5,osm-way-241731047,First United Methodist Church,0.0
+drive,joint,1,0.5,osm-way-229334816,Henry Ford Centennial Library,0.0
+drive,joint,1,0.5,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+drive,joint,1,0.5,osm-way-1276571375,American Muslim Center,0.0
+drive,joint,1,0.5,osm-node-354013729,Hill Memorial Church,64.0
+drive,joint,1,0.5,osm-way-315559925,Dearborn Covenant Church,0.0
+drive,joint,1,0.5,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+drive,joint,1,0.5,osm-way-330079973,St Kateri Tekakwitha,0.0
+drive,joint,1,0.5,osm-way-58365917,Mardigian Library,0.0
+drive,joint,1,0.5,osm-way-229468332,Islamic Institute of Knowledge,18.0
+drive,joint,1,0.75,osm-node-10754576061,Masjid Al-Salam,2.0
+drive,joint,1,0.75,osm-way-443393173,Dearborn Free Methodist Church,0.0
+drive,joint,1,0.75,osm-way-227831305,Warrendale Community Church,0.0
+drive,joint,1,0.75,osm-way-485446988,Saint Martha’s Church,0.0
+drive,joint,1,0.75,osm-way-313983817,Saint Alphonsus Church,14.0
+drive,joint,1,0.75,osm-way-511357233,ACCESS Youth & Family Services Center,0.0
+drive,joint,1,0.75,osm-way-241731047,First United Methodist Church,0.0
+drive,joint,1,0.75,osm-way-229334816,Henry Ford Centennial Library,0.0
+drive,joint,1,0.75,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+drive,joint,1,0.75,osm-way-1276571375,American Muslim Center,0.0
+drive,joint,1,0.75,osm-node-354013729,Hill Memorial Church,68.0
+drive,joint,1,0.75,osm-way-315559925,Dearborn Covenant Church,0.0
+drive,joint,1,0.75,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+drive,joint,1,0.75,osm-way-330079973,St Kateri Tekakwitha,0.0
+drive,joint,1,0.75,osm-way-58365917,Mardigian Library,0.0
+drive,joint,1,0.75,osm-way-229468332,Islamic Institute of Knowledge,16.0
+drive,joint,1,1,osm-node-10754576061,Masjid Al-Salam,12.0
+drive,joint,1,1,osm-way-443393173,Dearborn Free Methodist Church,0.0
+drive,joint,1,1,osm-way-227831305,Warrendale Community Church,0.0
+drive,joint,1,1,osm-way-485446988,Saint Martha’s Church,0.0
+drive,joint,1,1,osm-way-313983817,Saint Alphonsus Church,16.0
+drive,joint,1,1,osm-way-511357233,ACCESS Youth & Family Services Center,0.0
+drive,joint,1,1,osm-way-241731047,First United Methodist Church,0.0
+drive,joint,1,1,osm-way-229334816,Henry Ford Centennial Library,0.0
+drive,joint,1,1,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+drive,joint,1,1,osm-way-1276571375,American Muslim Center,0.0
+drive,joint,1,1,osm-node-354013729,Hill Memorial Church,56.0
+drive,joint,1,1,osm-way-315559925,Dearborn Covenant Church,0.0
+drive,joint,1,1,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+drive,joint,1,1,osm-way-330079973,St Kateri Tekakwitha,0.0
+drive,joint,1,1,osm-way-58365917,Mardigian Library,0.0
+drive,joint,1,1,osm-way-229468332,Islamic Institute of Knowledge,16.0
+drive,joint,2,0,osm-node-10754576061,Masjid Al-Salam,4.0
+drive,joint,2,0,osm-way-443393173,Dearborn Free Methodist Church,52.0
+drive,joint,2,0,osm-way-227831305,Warrendale Community Church,0.0
+drive,joint,2,0,osm-way-485446988,Saint Martha’s Church,0.0
+drive,joint,2,0,osm-way-313983817,Saint Alphonsus Church,58.0
+drive,joint,2,0,osm-way-511357233,ACCESS Youth & Family Services Center,0.0
+drive,joint,2,0,osm-way-241731047,First United Methodist Church,0.0
+drive,joint,2,0,osm-way-229334816,Henry Ford Centennial Library,0.0
+drive,joint,2,0,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+drive,joint,2,0,osm-way-1276571375,American Muslim Center,0.0
+drive,joint,2,0,osm-node-354013729,Hill Memorial Church,70.0
+drive,joint,2,0,osm-way-315559925,Dearborn Covenant Church,0.0
+drive,joint,2,0,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+drive,joint,2,0,osm-way-330079973,St Kateri Tekakwitha,0.0
+drive,joint,2,0,osm-way-58365917,Mardigian Library,0.0
+drive,joint,2,0,osm-way-229468332,Islamic Institute of Knowledge,16.0
+drive,joint,2,0.25,osm-node-10754576061,Masjid Al-Salam,12.0
+drive,joint,2,0.25,osm-way-443393173,Dearborn Free Methodist Church,70.0
+drive,joint,2,0.25,osm-way-227831305,Warrendale Community Church,0.0
+drive,joint,2,0.25,osm-way-485446988,Saint Martha’s Church,0.0
+drive,joint,2,0.25,osm-way-313983817,Saint Alphonsus Church,32.0
+drive,joint,2,0.25,osm-way-511357233,ACCESS Youth & Family Services Center,4.0
+drive,joint,2,0.25,osm-way-241731047,First United Methodist Church,0.0
+drive,joint,2,0.25,osm-way-229334816,Henry Ford Centennial Library,0.0
+drive,joint,2,0.25,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+drive,joint,2,0.25,osm-way-1276571375,American Muslim Center,0.0
+drive,joint,2,0.25,osm-node-354013729,Hill Memorial Church,50.0
+drive,joint,2,0.25,osm-way-315559925,Dearborn Covenant Church,0.0
+drive,joint,2,0.25,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+drive,joint,2,0.25,osm-way-330079973,St Kateri Tekakwitha,0.0
+drive,joint,2,0.25,osm-way-58365917,Mardigian Library,8.0
+drive,joint,2,0.25,osm-way-229468332,Islamic Institute of Knowledge,24.0
+drive,joint,2,0.5,osm-node-10754576061,Masjid Al-Salam,12.0
+drive,joint,2,0.5,osm-way-443393173,Dearborn Free Methodist Church,72.0
+drive,joint,2,0.5,osm-way-227831305,Warrendale Community Church,0.0
+drive,joint,2,0.5,osm-way-485446988,Saint Martha’s Church,0.0
+drive,joint,2,0.5,osm-way-313983817,Saint Alphonsus Church,32.0
+drive,joint,2,0.5,osm-way-511357233,ACCESS Youth & Family Services Center,4.0
+drive,joint,2,0.5,osm-way-241731047,First United Methodist Church,0.0
+drive,joint,2,0.5,osm-way-229334816,Henry Ford Centennial Library,0.0
+drive,joint,2,0.5,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+drive,joint,2,0.5,osm-way-1276571375,American Muslim Center,0.0
+drive,joint,2,0.5,osm-node-354013729,Hill Memorial Church,50.0
+drive,joint,2,0.5,osm-way-315559925,Dearborn Covenant Church,0.0
+drive,joint,2,0.5,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+drive,joint,2,0.5,osm-way-330079973,St Kateri Tekakwitha,0.0
+drive,joint,2,0.5,osm-way-58365917,Mardigian Library,8.0
+drive,joint,2,0.5,osm-way-229468332,Islamic Institute of Knowledge,22.0
+drive,joint,2,0.75,osm-node-10754576061,Masjid Al-Salam,14.0
+drive,joint,2,0.75,osm-way-443393173,Dearborn Free Methodist Church,74.0
+drive,joint,2,0.75,osm-way-227831305,Warrendale Community Church,0.0
+drive,joint,2,0.75,osm-way-485446988,Saint Martha’s Church,0.0
+drive,joint,2,0.75,osm-way-313983817,Saint Alphonsus Church,24.0
+drive,joint,2,0.75,osm-way-511357233,ACCESS Youth & Family Services Center,4.0
+drive,joint,2,0.75,osm-way-241731047,First United Methodist Church,0.0
+drive,joint,2,0.75,osm-way-229334816,Henry Ford Centennial Library,0.0
+drive,joint,2,0.75,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+drive,joint,2,0.75,osm-way-1276571375,American Muslim Center,0.0
+drive,joint,2,0.75,osm-node-354013729,Hill Memorial Church,48.0
+drive,joint,2,0.75,osm-way-315559925,Dearborn Covenant Church,0.0
+drive,joint,2,0.75,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+drive,joint,2,0.75,osm-way-330079973,St Kateri Tekakwitha,0.0
+drive,joint,2,0.75,osm-way-58365917,Mardigian Library,12.0
+drive,joint,2,0.75,osm-way-229468332,Islamic Institute of Knowledge,24.0
+drive,joint,2,1,osm-node-10754576061,Masjid Al-Salam,16.0
+drive,joint,2,1,osm-way-443393173,Dearborn Free Methodist Church,74.0
+drive,joint,2,1,osm-way-227831305,Warrendale Community Church,0.0
+drive,joint,2,1,osm-way-485446988,Saint Martha’s Church,0.0
+drive,joint,2,1,osm-way-313983817,Saint Alphonsus Church,22.0
+drive,joint,2,1,osm-way-511357233,ACCESS Youth & Family Services Center,2.0
+drive,joint,2,1,osm-way-241731047,First United Methodist Church,0.0
+drive,joint,2,1,osm-way-229334816,Henry Ford Centennial Library,0.0
+drive,joint,2,1,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+drive,joint,2,1,osm-way-1276571375,American Muslim Center,0.0
+drive,joint,2,1,osm-node-354013729,Hill Memorial Church,48.0
+drive,joint,2,1,osm-way-315559925,Dearborn Covenant Church,0.0
+drive,joint,2,1,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+drive,joint,2,1,osm-way-330079973,St Kateri Tekakwitha,0.0
+drive,joint,2,1,osm-way-58365917,Mardigian Library,14.0
+drive,joint,2,1,osm-way-229468332,Islamic Institute of Knowledge,24.0
+drive,joint,3,0,osm-node-10754576061,Masjid Al-Salam,10.0
+drive,joint,3,0,osm-way-443393173,Dearborn Free Methodist Church,90.0
+drive,joint,3,0,osm-way-227831305,Warrendale Community Church,0.0
+drive,joint,3,0,osm-way-485446988,Saint Martha’s Church,0.0
+drive,joint,3,0,osm-way-313983817,Saint Alphonsus Church,88.0
+drive,joint,3,0,osm-way-511357233,ACCESS Youth & Family Services Center,6.0
+drive,joint,3,0,osm-way-241731047,First United Methodist Church,0.0
+drive,joint,3,0,osm-way-229334816,Henry Ford Centennial Library,0.0
+drive,joint,3,0,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+drive,joint,3,0,osm-way-1276571375,American Muslim Center,0.0
+drive,joint,3,0,osm-node-354013729,Hill Memorial Church,92.0
+drive,joint,3,0,osm-way-315559925,Dearborn Covenant Church,0.0
+drive,joint,3,0,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+drive,joint,3,0,osm-way-330079973,St Kateri Tekakwitha,0.0
+drive,joint,3,0,osm-way-58365917,Mardigian Library,2.0
+drive,joint,3,0,osm-way-229468332,Islamic Institute of Knowledge,12.0
+drive,joint,3,0.25,osm-node-10754576061,Masjid Al-Salam,46.0
+drive,joint,3,0.25,osm-way-443393173,Dearborn Free Methodist Church,96.0
+drive,joint,3,0.25,osm-way-227831305,Warrendale Community Church,0.0
+drive,joint,3,0.25,osm-way-485446988,Saint Martha’s Church,0.0
+drive,joint,3,0.25,osm-way-313983817,Saint Alphonsus Church,56.0
+drive,joint,3,0.25,osm-way-511357233,ACCESS Youth & Family Services Center,22.0
+drive,joint,3,0.25,osm-way-241731047,First United Methodist Church,0.0
+drive,joint,3,0.25,osm-way-229334816,Henry Ford Centennial Library,0.0
+drive,joint,3,0.25,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+drive,joint,3,0.25,osm-way-1276571375,American Muslim Center,0.0
+drive,joint,3,0.25,osm-node-354013729,Hill Memorial Church,32.0
+drive,joint,3,0.25,osm-way-315559925,Dearborn Covenant Church,0.0
+drive,joint,3,0.25,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,2.0
+drive,joint,3,0.25,osm-way-330079973,St Kateri Tekakwitha,4.0
+drive,joint,3,0.25,osm-way-58365917,Mardigian Library,16.0
+drive,joint,3,0.25,osm-way-229468332,Islamic Institute of Knowledge,26.0
+drive,joint,3,0.5,osm-node-10754576061,Masjid Al-Salam,52.0
+drive,joint,3,0.5,osm-way-443393173,Dearborn Free Methodist Church,96.0
+drive,joint,3,0.5,osm-way-227831305,Warrendale Community Church,0.0
+drive,joint,3,0.5,osm-way-485446988,Saint Martha’s Church,0.0
+drive,joint,3,0.5,osm-way-313983817,Saint Alphonsus Church,44.0
+drive,joint,3,0.5,osm-way-511357233,ACCESS Youth & Family Services Center,18.0
+drive,joint,3,0.5,osm-way-241731047,First United Methodist Church,0.0
+drive,joint,3,0.5,osm-way-229334816,Henry Ford Centennial Library,0.0
+drive,joint,3,0.5,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+drive,joint,3,0.5,osm-way-1276571375,American Muslim Center,0.0
+drive,joint,3,0.5,osm-node-354013729,Hill Memorial Church,26.0
+drive,joint,3,0.5,osm-way-315559925,Dearborn Covenant Church,0.0
+drive,joint,3,0.5,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+drive,joint,3,0.5,osm-way-330079973,St Kateri Tekakwitha,8.0
+drive,joint,3,0.5,osm-way-58365917,Mardigian Library,22.0
+drive,joint,3,0.5,osm-way-229468332,Islamic Institute of Knowledge,34.0
+drive,joint,3,0.75,osm-node-10754576061,Masjid Al-Salam,54.0
+drive,joint,3,0.75,osm-way-443393173,Dearborn Free Methodist Church,96.0
+drive,joint,3,0.75,osm-way-227831305,Warrendale Community Church,0.0
+drive,joint,3,0.75,osm-way-485446988,Saint Martha’s Church,0.0
+drive,joint,3,0.75,osm-way-313983817,Saint Alphonsus Church,40.0
+drive,joint,3,0.75,osm-way-511357233,ACCESS Youth & Family Services Center,14.0
+drive,joint,3,0.75,osm-way-241731047,First United Methodist Church,0.0
+drive,joint,3,0.75,osm-way-229334816,Henry Ford Centennial Library,0.0
+drive,joint,3,0.75,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+drive,joint,3,0.75,osm-way-1276571375,American Muslim Center,0.0
+drive,joint,3,0.75,osm-node-354013729,Hill Memorial Church,24.0
+drive,joint,3,0.75,osm-way-315559925,Dearborn Covenant Church,0.0
+drive,joint,3,0.75,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+drive,joint,3,0.75,osm-way-330079973,St Kateri Tekakwitha,10.0
+drive,joint,3,0.75,osm-way-58365917,Mardigian Library,26.0
+drive,joint,3,0.75,osm-way-229468332,Islamic Institute of Knowledge,36.0
+drive,joint,3,1,osm-node-10754576061,Masjid Al-Salam,54.0
+drive,joint,3,1,osm-way-443393173,Dearborn Free Methodist Church,98.0
+drive,joint,3,1,osm-way-227831305,Warrendale Community Church,0.0
+drive,joint,3,1,osm-way-485446988,Saint Martha’s Church,0.0
+drive,joint,3,1,osm-way-313983817,Saint Alphonsus Church,40.0
+drive,joint,3,1,osm-way-511357233,ACCESS Youth & Family Services Center,14.0
+drive,joint,3,1,osm-way-241731047,First United Methodist Church,0.0
+drive,joint,3,1,osm-way-229334816,Henry Ford Centennial Library,0.0
+drive,joint,3,1,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+drive,joint,3,1,osm-way-1276571375,American Muslim Center,0.0
+drive,joint,3,1,osm-node-354013729,Hill Memorial Church,20.0
+drive,joint,3,1,osm-way-315559925,Dearborn Covenant Church,0.0
+drive,joint,3,1,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,0.0
+drive,joint,3,1,osm-way-330079973,St Kateri Tekakwitha,12.0
+drive,joint,3,1,osm-way-58365917,Mardigian Library,24.0
+drive,joint,3,1,osm-way-229468332,Islamic Institute of Knowledge,38.0
+drive,joint,5,0,osm-node-10754576061,Masjid Al-Salam,24.0
+drive,joint,5,0,osm-way-443393173,Dearborn Free Methodist Church,100.0
+drive,joint,5,0,osm-way-227831305,Warrendale Community Church,0.0
+drive,joint,5,0,osm-way-485446988,Saint Martha’s Church,2.0
+drive,joint,5,0,osm-way-313983817,Saint Alphonsus Church,90.0
+drive,joint,5,0,osm-way-511357233,ACCESS Youth & Family Services Center,70.0
+drive,joint,5,0,osm-way-241731047,First United Methodist Church,0.0
+drive,joint,5,0,osm-way-229334816,Henry Ford Centennial Library,0.0
+drive,joint,5,0,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+drive,joint,5,0,osm-way-1276571375,American Muslim Center,0.0
+drive,joint,5,0,osm-node-354013729,Hill Memorial Church,100.0
+drive,joint,5,0,osm-way-315559925,Dearborn Covenant Church,0.0
+drive,joint,5,0,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,18.0
+drive,joint,5,0,osm-way-330079973,St Kateri Tekakwitha,2.0
+drive,joint,5,0,osm-way-58365917,Mardigian Library,84.0
+drive,joint,5,0,osm-way-229468332,Islamic Institute of Knowledge,10.0
+drive,joint,5,0.25,osm-node-10754576061,Masjid Al-Salam,28.0
+drive,joint,5,0.25,osm-way-443393173,Dearborn Free Methodist Church,100.0
+drive,joint,5,0.25,osm-way-227831305,Warrendale Community Church,0.0
+drive,joint,5,0.25,osm-way-485446988,Saint Martha’s Church,0.0
+drive,joint,5,0.25,osm-way-313983817,Saint Alphonsus Church,82.0
+drive,joint,5,0.25,osm-way-511357233,ACCESS Youth & Family Services Center,60.0
+drive,joint,5,0.25,osm-way-241731047,First United Methodist Church,0.0
+drive,joint,5,0.25,osm-way-229334816,Henry Ford Centennial Library,0.0
+drive,joint,5,0.25,osm-node-461962122,Cherry Hill Presbyterian Church,0.0
+drive,joint,5,0.25,osm-way-1276571375,American Muslim Center,0.0
+drive,joint,5,0.25,osm-node-354013729,Hill Memorial Church,86.0
+drive,joint,5,0.25,osm-way-315559925,Dearborn Covenant Church,0.0
+drive,joint,5,0.25,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,10.0
+drive,joint,5,0.25,osm-way-330079973,St Kateri Tekakwitha,34.0
+drive,joint,5,0.25,osm-way-58365917,Mardigian Library,88.0
+drive,joint,5,0.25,osm-way-229468332,Islamic Institute of Knowledge,12.0
+drive,joint,5,0.5,osm-node-10754576061,Masjid Al-Salam,30.0
+drive,joint,5,0.5,osm-way-443393173,Dearborn Free Methodist Church,100.0
+drive,joint,5,0.5,osm-way-227831305,Warrendale Community Church,0.0
+drive,joint,5,0.5,osm-way-485446988,Saint Martha’s Church,2.0
+drive,joint,5,0.5,osm-way-313983817,Saint Alphonsus Church,70.0
+drive,joint,5,0.5,osm-way-511357233,ACCESS Youth & Family Services Center,60.0
+drive,joint,5,0.5,osm-way-241731047,First United Methodist Church,0.0
+drive,joint,5,0.5,osm-way-229334816,Henry Ford Centennial Library,0.0
+drive,joint,5,0.5,osm-node-461962122,Cherry Hill Presbyterian Church,2.0
+drive,joint,5,0.5,osm-way-1276571375,American Muslim Center,0.0
+drive,joint,5,0.5,osm-node-354013729,Hill Memorial Church,72.0
+drive,joint,5,0.5,osm-way-315559925,Dearborn Covenant Church,0.0
+drive,joint,5,0.5,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,10.0
+drive,joint,5,0.5,osm-way-330079973,St Kateri Tekakwitha,44.0
+drive,joint,5,0.5,osm-way-58365917,Mardigian Library,92.0
+drive,joint,5,0.5,osm-way-229468332,Islamic Institute of Knowledge,18.0
+drive,joint,5,0.75,osm-node-10754576061,Masjid Al-Salam,28.0
+drive,joint,5,0.75,osm-way-443393173,Dearborn Free Methodist Church,100.0
+drive,joint,5,0.75,osm-way-227831305,Warrendale Community Church,0.0
+drive,joint,5,0.75,osm-way-485446988,Saint Martha’s Church,4.0
+drive,joint,5,0.75,osm-way-313983817,Saint Alphonsus Church,66.0
+drive,joint,5,0.75,osm-way-511357233,ACCESS Youth & Family Services Center,64.0
+drive,joint,5,0.75,osm-way-241731047,First United Methodist Church,0.0
+drive,joint,5,0.75,osm-way-229334816,Henry Ford Centennial Library,0.0
+drive,joint,5,0.75,osm-node-461962122,Cherry Hill Presbyterian Church,4.0
+drive,joint,5,0.75,osm-way-1276571375,American Muslim Center,0.0
+drive,joint,5,0.75,osm-node-354013729,Hill Memorial Church,54.0
+drive,joint,5,0.75,osm-way-315559925,Dearborn Covenant Church,0.0
+drive,joint,5,0.75,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,12.0
+drive,joint,5,0.75,osm-way-330079973,St Kateri Tekakwitha,50.0
+drive,joint,5,0.75,osm-way-58365917,Mardigian Library,94.0
+drive,joint,5,0.75,osm-way-229468332,Islamic Institute of Knowledge,24.0
+drive,joint,5,1,osm-node-10754576061,Masjid Al-Salam,36.0
+drive,joint,5,1,osm-way-443393173,Dearborn Free Methodist Church,100.0
+drive,joint,5,1,osm-way-227831305,Warrendale Community Church,4.0
+drive,joint,5,1,osm-way-485446988,Saint Martha’s Church,12.0
+drive,joint,5,1,osm-way-313983817,Saint Alphonsus Church,60.0
+drive,joint,5,1,osm-way-511357233,ACCESS Youth & Family Services Center,56.0
+drive,joint,5,1,osm-way-241731047,First United Methodist Church,0.0
+drive,joint,5,1,osm-way-229334816,Henry Ford Centennial Library,0.0
+drive,joint,5,1,osm-node-461962122,Cherry Hill Presbyterian Church,4.0
+drive,joint,5,1,osm-way-1276571375,American Muslim Center,0.0
+drive,joint,5,1,osm-node-354013729,Hill Memorial Church,44.0
+drive,joint,5,1,osm-way-315559925,Dearborn Covenant Church,0.0
+drive,joint,5,1,osm-node-12487334774,The Church of Jesus Christ of Latter-day Saints,12.0
+drive,joint,5,1,osm-way-330079973,St Kateri Tekakwitha,54.0
+drive,joint,5,1,osm-way-58365917,Mardigian Library,90.0
+drive,joint,5,1,osm-way-229468332,Islamic Institute of Knowledge,28.0

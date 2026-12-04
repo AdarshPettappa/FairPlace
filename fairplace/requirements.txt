@@ -4,3 +4,4 @@ numpy>=2,<3
 tifffile>=2025.1
 imagecodecs>=2025.1
 pycountry>=24,<27
+waitress>=3.0.2,<4

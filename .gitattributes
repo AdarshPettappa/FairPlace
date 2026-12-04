@@ -1,0 +1,3 @@
+# Preserve frozen study inputs and evidence byte-for-byte across platforms.
+# Protocol and snapshot provenance use SHA-256 of the stored files.
+fairplace/data/studies/** -text

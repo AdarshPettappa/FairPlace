@@ -1,0 +1,241 @@
+{
+  "revision": "exclude-unconfirmed-golf-cart-paths",
+  "revised_at": "2026-12-04T07:46:12.448339+00:00",
+  "original_archive": "revisions/before-walking-correction",
+  "policy": "Exclude golf=cartpath from walking unless foot=yes/designated/permissive. Keep normal access restrictions.",
+  "source_url": "https://wiki.openstreetmap.org/wiki/Tag:golf%3Dcartpath",
+  "unreachable_demand_before": [
+    "26163574203"
+  ],
+  "unreachable_demand_after": [],
+  "population_retained": 107423,
+  "demand_snaps": [
+    {
+      "demand_id": "26163575200",
+      "node": 6138560105,
+      "coordinates": [
+        42.2889193,
+        -83.2770317
+      ],
+      "connector_m": 77.24232977021623
+    },
+    {
+      "demand_id": "26163983901",
+      "node": 2379455866,
+      "coordinates": [
+        42.3129791,
+        -83.2023758
+      ],
+      "connector_m": 5.478505349588244
+    },
+    {
+      "demand_id": "26163575300",
+      "node": 6221892712,
+      "coordinates": [
+        42.2863138,
+        -83.2611634
+      ],
+      "connector_m": 18.149957052009682
+    },
+    {
+      "demand_id": "26163575401",
+      "node": 8384495375,
+      "coordinates": [
+        42.287255,
+        -83.2422453
+      ],
+      "connector_m": 63.556080067786446
+    },
+    {
+      "demand_id": "26163574301",
+      "node": 7276160715,
+      "coordinates": [
+        42.3223751,
+        -83.1998532
+      ],
+      "connector_m": 20.93022292381713
+    },
+    {
+      "demand_id": "26163574203",
+      "node": 62719353,
+      "coordinates": [
+        42.305511,
+        -83.195691
+      ],
+      "connector_m": 77.71929092108725
+    },
+    {
+      "demand_id": "26163579900",
+      "node": 3173867277,
+      "coordinates": [
+        42.3189639,
+        -83.237491
+      ],
+      "connector_m": 2.434638462709206
+    },
+    {
+      "demand_id": "26163575500",
+      "node": 4782127661,
+      "coordinates": [
+        42.2850421,
+        -83.223566
+      ],
+      "connector_m": 34.51759869866333
+    },
+    {
+      "demand_id": "26163575600",
+      "node": 1185285169,
+      "coordinates": [
+        42.2916766,
+        -83.2141315
+      ],
+      "connector_m": 21.176011755026128
+    },
+    {
+      "demand_id": "26163574600",
+      "node": 6953068903,
+      "coordinates": [
+        42.3198232,
+        -83.2659124
+      ],
+      "connector_m": 47.95529536945821
+    },
+    {
+      "demand_id": "26163574700",
+      "node": 8941772847,
+      "coordinates": [
+        42.3196083,
+        -83.2794353
+      ],
+      "connector_m": 2.0260089444331215
+    },
+    {
+      "demand_id": "26163574800",
+      "node": 8373956975,
+      "coordinates": [
+        42.3076351,
+        -83.2751199
+      ],
+      "connector_m": 43.36569710029089
+    },
+    {
+      "demand_id": "26163574900",
+      "node": 4410428933,
+      "coordinates": [
+        42.3040388,
+        -83.2574602
+      ],
+      "connector_m": 0.8914999273917447
+    },
+    {
+      "demand_id": "26163575000",
+      "node": 7400914236,
+      "coordinates": [
+        42.2992104,
+        -83.2502274
+      ],
+      "connector_m": 51.14054067868305
+    },
+    {
+      "demand_id": "26163575100",
+      "node": 6222201016,
+      "coordinates": [
+        42.2937396,
+        -83.2628187
+      ],
+      "connector_m": 61.83062161249735
+    },
+    {
+      "demand_id": "26163573900",
+      "node": 8081269941,
+      "coordinates": [
+        42.338355,
+        -83.18918
+      ],
+      "connector_m": 28.681960189513298
+    },
+    {
+      "demand_id": "26163573501",
+      "node": 13850901799,
+      "coordinates": [
+        42.3111159,
+        -83.1522757
+      ],
+      "connector_m": 3.148040819476908
+    },
+    {
+      "demand_id": "26163573702",
+      "node": 6125037728,
+      "coordinates": [
+        42.3387039,
+        -83.17172
+      ],
+      "connector_m": 3.822631127639822
+    },
+    {
+      "demand_id": "26163574000",
+      "node": 8594768961,
+      "coordinates": [
+        42.325595,
+        -83.1766763
+      ],
+      "connector_m": 43.71069369953459
+    },
+    {
+      "demand_id": "26163574100",
+      "node": 6122516233,
+      "coordinates": [
+        42.3182521,
+        -83.1774577
+      ],
+      "connector_m": 23.024078845951248
+    },
+    {
+      "demand_id": "26163573600",
+      "node": 7782905560,
+      "coordinates": [
+        42.3426409,
+        -83.1589672
+      ],
+      "connector_m": 35.00708581249605
+    },
+    {
+      "demand_id": "26163573800",
+      "node": 5818191548,
+      "coordinates": [
+        42.3456493,
+        -83.1848149
+      ],
+      "connector_m": 22.652045457679634
+    },
+    {
+      "demand_id": "26163573300",
+      "node": 6135991290,
+      "coordinates": [
+        42.331199,
+        -83.1840656
+      ],
+      "connector_m": 81.91425893529942
+    },
+    {
+      "demand_id": "26163573400",
+      "node": 6199994398,
+      "coordinates": [
+        42.3233851,
+        -83.1909499
+      ],
+      "connector_m": 27.719058767725524
+    },
+    {
+      "demand_id": "26163573701",
+      "node": 63009504,
+      "coordinates": [
+        42.348595,
+        -83.171249
+      ],
+      "connector_m": 7.101288500089508
+    }
+  ],
+  "road_elements_sha256": "54f94a2f00d0980e5fe85ebb7c6a919f7777ece0120489089bdb1b75b8ba4c66",
+  "limitations": "Road connectors are straight-line approximations at walking speed; physical access, barriers, and actual entrances remain unverified."
+}

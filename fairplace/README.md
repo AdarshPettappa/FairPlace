@@ -6,6 +6,11 @@ and compare the resulting recommendations on a map.
 
 ## Run
 
+For a hosted service, see [DEPLOYMENT.md](DEPLOYMENT.md). Production runs with
+`python serve.py`, explicit allowed hosts and a stable secret, one persistent
+analysis worker, and SQLite-backed jobs. The Dockerfile and GitHub CI workflow
+are included. `python app.py` retains the local-only development workflow below.
+
 Requires Python 3.10+ and Flask. No Node build or paid service is required.
 The example works without an account or API key. Live population data requires
 a **free Census API key**; current Census requests without a key redirect to a
@@ -239,7 +244,69 @@ provider-side caching or changes in public-service load.
 The implemented MVP supports interactive area selection and deterministic model
 comparisons. The proposal's uncertainty experiments, manually vetted inventories,
 capacity constraints, finer-grained demand, and broad geographic validation remain
-future research work. No robustness claims are made by this version.
+future research work for the general website. The separate Dearborn pilot below
+now evaluates assumed uncertainty; it does not make operational robustness claims.
+
+## Dearborn research pilot
+
+The Detroit-area case study is Dearborn, selected for a clear municipal boundary,
+geographic spread, tract data and a city-published food-assistance inventory.
+Open `/research/dearborn/` or use the link in Blog to read the report and download
+results. This is a separate frozen study; searching Dearborn in the planner still
+uses the general website pipeline and does not automatically load the study inventory.
+
+`data/studies/dearborn/protocol.json` records sources, selection rationale,
+budgets 1/2/3/5, five equity weights, 15-minute coverage, fixed seed and 50
+replicates for each of demand-only, travel-only and joint stress. Raw snapshots
+retain matrices and source/code hashes. Analysis credits five geocoded,
+source-documented services; an unconfirmed OSM food-bank listing is excluded.
+One community-fridge address could not be reliably geocoded. Library branches
+listed closed for renovation are screened before the 16-candidate reduction.
+Other venues remain unapproved candidates. The selected inventory is incomplete.
+
+Install research-only plotting dependencies with `requirements-study.txt`.
+This machine also supports isolated dependencies in `.study-deps`.
+
+```powershell
+python scripts/prepare_dearborn_study.py
+python scripts/run_dearborn_study.py
+```
+
+Preparation downloads public data and loads the existing local Census key; it
+never overwrites a frozen mode snapshot. Preserve an old snapshot separately
+before deliberately removing it to acquire refreshed inputs. The second command
+is offline and writes HTML, CSV, JSON and charts under the study's `results/`.
+Source inputs and protocol hashes must match. Result timestamps and measured
+runtime vary; mathematical outputs reproduce with the same inputs and environment.
+
+The suite includes 56 nominal comparisons, 120 stress summaries (2 modes x 3
+stress types x 4 budgets x 5 weights), per-site selection frequencies, conservative
+inventory and doubled low-vehicle-weight sensitivities. Frozen nominal selections
+are evaluated against reoptimized decisions under the same perturbed inputs.
+Ranges are analyst stress assumptions, not confidence intervals. A routing audit
+found that one walking tract point representing 3,046 residents snapped to an
+isolated golf-cart path. Walking graphs now exclude `golf=cartpath` unless explicit
+`foot=yes/designated/permissive` access is mapped. The same point then connects to
+a residential road about 78 m away using the existing straight-line connector
+assumption. The corrected snapshot retains all 107,423 represented residents and
+all 25 points have a modeled route to at least one site. Entrances, barriers, and
+actual pedestrian access still require local confirmation.
+
+Original snapshots and results are preserved in
+`data/studies/dearborn/revisions/before-walking-correction`. The original diagnosis
+and correction audit remain alongside the snapshots. Frozen walking OSM elements
+are stored in `walk-road-elements.json.gz`; the correction reroutes the original
+demand, candidates, and inventory against those same roads, with no new population
+or road downloads. `python scripts/correct_dearborn_walk.py` is idempotent after
+the correction. The acquisition script never overwrites existing snapshots.
+
+`data/studies/dearborn/study-amendments.json` and the report document deviations
+from the proposal: Dearborn replaces the proposed Washtenaw County case study at
+the user's request; exhaustive enumeration replaces OR-Tools for the bounded
+candidate subset; ACS population remains a demand proxy without USDA food-access
+indicators; and the requested guided website replaces the proposed React dashboard.
+Capacity and candidate permission remain unverified. The uncertainty checks are
+stress evaluation, not a robust-optimization formulation or statistical guarantee.
 
 ## Sources and service policies
 
@@ -299,3 +366,57 @@ search, region selection, population units and clipping, aggregation conservatio
 missing vehicle data, CSV validation, cache identity, and international routing.
 One city passing does not validate all countries; local inventory and road checks
 remain necessary for research or operational use.
+
+
+## Full feature audit
+
+Install the isolated DOM component-test dependency once:
+
+```powershell
+npm.cmd install --prefix .test-deps --no-save --ignore-scripts linkedom@0.18.12
+```
+
+With the local website running, refresh live-system checks in both travel modes:
+
+```powershell
+python tests/probe_website_smoke.py --mode drive
+python tests/probe_website_smoke.py --mode walk
+python tests/run_feature_audit.py
+```
+
+The runner executes all Python unit/integration tests, page/asset contracts, and
+Node DOM component tests, then consolidates the dated live-system reports into
+`data/diagnostics/feature-audit.json`. It does not claim that an earlier live run
+was executed again. Public APIs are mocked in deterministic tests, while the live
+checks use real Census, WorldPop, and OpenStreetMap data. The isolated `.test-deps`
+folder is excluded from Git and is not part of the website runtime.
+
+Coverage includes optimization and fractional-tail CVaR; geography and routing;
+all 48 budget/mode/priority/threshold combinations; source inventories and CSV
+validation; queue bounds, deduplication, preparation and cancellation; errors and
+exports; cache integrity, TTL jitter, LRU limits and four-request concurrency;
+worldwide search, population-grid clipping/aggregation and missing vehicle data;
+page links, themes and persisted preferences; UI state changes and stale-response
+races; and schematic-map fallback when the basemap library cannot load.
+
+The live checks cover the synthetic example, Ann Arbor, and Oxford in walking and
+driving modes. They do not validate every country, browser, mobile device, public
+API outage, or production-scale load. The website remains a local research pilot.
+
+
+### Styled vector background map
+
+The visual basemap uses locally hosted FairPlace light/dark styles derived from
+OpenFreeMap Liberty and Dark, displayed through MapLibre GL 4.7.1 and the Leaflet
+adapter 0.0.22. Styles use softer land, park and water colors, less POI clutter,
+and theme-specific road/label colors. Research markers, demand overlays and
+boundaries remain Leaflet layers. The fit-area control resets the view without
+requesting the user's location or re-running analysis.
+
+Vector tiles, glyphs and sprites come from OpenFreeMap; this display service is
+separate from Dresel's road-analysis downloads. No additional API key is needed.
+If the vector libraries, WebGL or vector tiles fail, the map falls back to the
+standard OSM raster background. The SVG schematic remains the last fallback when
+Leaflet cannot load. Provider and style attribution is visible on the map, with
+full style notices at `static/maps/licenses.txt` and vendored library notices in
+`static/vendor`. Rebuild pinned map assets with `python scripts/build_basemap_styles.py`.

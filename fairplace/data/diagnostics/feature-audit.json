@@ -1,0 +1,996 @@
+{
+  "started_at": "2026-12-04T08:12:00.250511+00:00",
+  "completed_at": "2026-12-04T08:12:02.170210+00:00",
+  "python": {
+    "tests_run": 86,
+    "passed": true,
+    "categories": {
+      "unit": 62,
+      "integration": 20,
+      "system_fixture": 2,
+      "component_html": 2
+    },
+    "tests": [
+      {
+        "test": "test_cache_limits.CacheLimitTests.test_expiry_jitter_bounds_and_legacy_entries",
+        "category": "unit",
+        "passed": true
+      },
+      {
+        "test": "test_cache_limits.CacheLimitTests.test_individual_road_and_prepared_expiries_persist_across_reads",
+        "category": "unit",
+        "passed": true
+      },
+      {
+        "test": "test_cache_limits.CacheLimitTests.test_oversized_entry_does_not_flush_other_entries",
+        "category": "unit",
+        "passed": true
+      },
+      {
+        "test": "test_cache_limits.CacheLimitTests.test_parallel_writes_stay_bounded_and_leave_other_directories_alone",
+        "category": "unit",
+        "passed": true
+      },
+      {
+        "test": "test_cache_limits.CacheLimitTests.test_prepared_cache_uses_limit_without_extending_ttl",
+        "category": "unit",
+        "passed": true
+      },
+      {
+        "test": "test_cache_limits.CacheLimitTests.test_recently_used_entry_survives_eviction",
+        "category": "unit",
+        "passed": true
+      },
+      {
+        "test": "test_cache_limits.CacheLimitTests.test_road_cache_limit_and_reads_do_not_extend_ttl",
+        "category": "unit",
+        "passed": true
+      },
+      {
+        "test": "test_deployment.DeploymentConfigTests.test_fail_closed_configuration_and_explicit_proxy_trust",
+        "category": "unit",
+        "passed": true
+      },
+      {
+        "test": "test_deployment.PersistentJobTests.test_rate_limit_is_atomic_persistent_and_expires",
+        "category": "unit",
+        "passed": true
+      },
+      {
+        "test": "test_deployment.PersistentJobTests.test_restart_recovers_only_pending_and_honors_cancellation",
+        "category": "unit",
+        "passed": true
+      },
+      {
+        "test": "test_deployment.PersistentJobTests.test_retention_and_payload_bounds_keep_pending_jobs",
+        "category": "unit",
+        "passed": true
+      },
+      {
+        "test": "test_deployment.PersistentJobTests.test_second_process_lease_rejected",
+        "category": "unit",
+        "passed": true
+      },
+      {
+        "test": "test_deployment.PersistentJobTests.test_status_and_results_survive_reopen",
+        "category": "unit",
+        "passed": true
+      },
+      {
+        "test": "test_deployment.ProductionRequestTests.test_hosts_https_origin_and_cross_site_checks",
+        "category": "unit",
+        "passed": true
+      },
+      {
+        "test": "test_deployment.ProductionRequestTests.test_search_limit_cannot_be_bypassed_with_untrusted_headers",
+        "category": "unit",
+        "passed": true
+      },
+      {
+        "test": "test_deployment.ProductionRequestTests.test_slow_searches_do_not_consume_all_http_threads",
+        "category": "unit",
+        "passed": true
+      },
+      {
+        "test": "test_deployment.ProductionRequestTests.test_submission_persists_inputs_but_status_does_not_expose_them",
+        "category": "unit",
+        "passed": true
+      },
+      {
+        "test": "test_fairplace.APITests.test_bad_requests_and_cross_origin",
+        "category": "integration",
+        "passed": true
+      },
+      {
+        "test": "test_fairplace.APITests.test_example_job_to_results_and_exports",
+        "category": "system_fixture",
+        "passed": true
+      },
+      {
+        "test": "test_fairplace.APITests.test_live_key_requirement_and_signed_area",
+        "category": "integration",
+        "passed": true
+      },
+      {
+        "test": "test_fairplace.APITests.test_search_failure_is_visible",
+        "category": "integration",
+        "passed": true
+      },
+      {
+        "test": "test_fairplace.GeographyTests.test_census_joins_matching_tract_ids_and_vehicle_share",
+        "category": "integration",
+        "passed": true
+      },
+      {
+        "test": "test_fairplace.GeographyTests.test_demand_does_not_snap_to_isolated_golf_cart_path",
+        "category": "unit",
+        "passed": true
+      },
+      {
+        "test": "test_fairplace.GeographyTests.test_golf_cart_paths_require_explicit_pedestrian_access",
+        "category": "unit",
+        "passed": true
+      },
+      {
+        "test": "test_fairplace.GeographyTests.test_live_adapter_routes_actual_fixture_and_never_synthesizes",
+        "category": "integration",
+        "passed": true
+      },
+      {
+        "test": "test_fairplace.GeographyTests.test_oneway_and_walk_network",
+        "category": "unit",
+        "passed": true
+      },
+      {
+        "test": "test_fairplace.GeographyTests.test_polygon_holes_and_multipolygon",
+        "category": "unit",
+        "passed": true
+      },
+      {
+        "test": "test_fairplace.GeographyTests.test_road_provider_uses_cached_sequential_downloader",
+        "category": "integration",
+        "passed": true
+      },
+      {
+        "test": "test_fairplace.OptimizationTests.test_equity_changes_selection_and_existing_stays_available",
+        "category": "unit",
+        "passed": true
+      },
+      {
+        "test": "test_fairplace.OptimizationTests.test_matches_independent_brute_force_and_fractional_population",
+        "category": "unit",
+        "passed": true
+      },
+      {
+        "test": "test_fairplace.OptimizationTests.test_rejects_bad_inputs",
+        "category": "unit",
+        "passed": true
+      },
+      {
+        "test": "test_fairplace.OptimizationTests.test_weighted_fractional_tail",
+        "category": "unit",
+        "passed": true
+      },
+      {
+        "test": "test_fairplace.OptimizationTests.test_zero_equity_matches_median_and_more_sites_never_worsen",
+        "category": "unit",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_all_48_budget_mode_priority_threshold_combinations",
+        "category": "system_fixture",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_exports_csv_formula_protection_json_download",
+        "category": "integration",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_invalid_payloads_signatures_bounds_and_oversized_body",
+        "category": "integration",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_pipeline_failure_is_visible_and_no_synthetic_fallback",
+        "category": "integration",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_preparation_has_no_results_and_pending_analysis_has_no_results",
+        "category": "integration",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_queue_limit_cancellation_and_result_state_errors",
+        "category": "integration",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_running_cancellation_stops_preparation_without_running_pipeline",
+        "category": "integration",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.ConfigurationAndValidationTests.test_csv_restrictions_deduplication_and_invalid_cases",
+        "category": "unit",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.ConfigurationAndValidationTests.test_local_key_loading_quotes_missing_file_and_environment_precedence",
+        "category": "unit",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.ConfigurationAndValidationTests.test_optimizer_rejects_nonfinite_population",
+        "category": "unit",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.ConfigurationAndValidationTests.test_provider_and_mode_cache_isolation",
+        "category": "unit",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.ConfigurationAndValidationTests.test_road_http_concurrency_stays_at_four_across_cache_instances",
+        "category": "unit",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.InterfaceContractTests.test_every_page_navigation_theme_assets_ids_and_no_popups",
+        "category": "component_html",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.InterfaceContractTests.test_template_csv_and_api_headers",
+        "category": "component_html",
+        "passed": true
+      },
+      {
+        "test": "test_international.InternationalTests.test_aggregation_keeps_all_population_and_actual_in_boundary_points",
+        "category": "unit",
+        "passed": true
+      },
+      {
+        "test": "test_international.InternationalTests.test_csv_upload_changes_snapshot_identity_and_preserves_source",
+        "category": "integration",
+        "passed": true
+      },
+      {
+        "test": "test_international.InternationalTests.test_grid_reader_clips_boundary_excludes_nodata_and_preserves_counts",
+        "category": "unit",
+        "passed": true
+      },
+      {
+        "test": "test_international.InternationalTests.test_international_pipeline_uses_population_grid_and_existing_inventory",
+        "category": "integration",
+        "passed": true
+      },
+      {
+        "test": "test_international.InternationalTests.test_missing_vehicle_data_never_becomes_high_vehicle_access",
+        "category": "unit",
+        "passed": true
+      },
+      {
+        "test": "test_international.InternationalTests.test_non_us_job_does_not_require_census_key",
+        "category": "integration",
+        "passed": true
+      },
+      {
+        "test": "test_international.InternationalTests.test_oversized_population_download_never_leaves_partial_cached_data",
+        "category": "unit",
+        "passed": true
+      },
+      {
+        "test": "test_international.InternationalTests.test_population_catalog_requires_correct_year_product_and_safe_asset",
+        "category": "unit",
+        "passed": true
+      },
+      {
+        "test": "test_international.InternationalTests.test_raster_cache_checks_integrity_and_persists_jittered_expiry",
+        "category": "unit",
+        "passed": true
+      },
+      {
+        "test": "test_international.InternationalTests.test_worldwide_search_and_region_routing",
+        "category": "unit",
+        "passed": true
+      },
+      {
+        "test": "test_prepared_data.PreparedDataTests.test_duplicate_analyses_share_one_queued_task",
+        "category": "integration",
+        "passed": true
+      },
+      {
+        "test": "test_prepared_data.PreparedDataTests.test_persistent_snapshot_reuse_and_mode_separation",
+        "category": "integration",
+        "passed": true
+      },
+      {
+        "test": "test_prepared_data.PreparedDataTests.test_stale_or_corrupted_snapshot_rejected",
+        "category": "integration",
+        "passed": true
+      },
+      {
+        "test": "test_prepared_data.PreparedDataTests.test_superseded_preparation_is_cancelled_without_cancelling_analysis",
+        "category": "integration",
+        "passed": true
+      },
+      {
+        "test": "test_prepared_data.PreparedDataTests.test_warm_snapshot_skips_population_roads_and_routing",
+        "category": "integration",
+        "passed": true
+      },
+      {
+        "test": "test_road_cache.TileCacheTests.test_corrupted_cache_is_rejected_offline",
+        "category": "unit",
+        "passed": true
+      },
+      {
+        "test": "test_road_cache.TileCacheTests.test_failed_download_resumes_without_refetching_successes",
+        "category": "unit",
+        "passed": true
+      },
+      {
+        "test": "test_road_cache.TileCacheTests.test_four_workers_merge_and_cache_all_sections",
+        "category": "unit",
+        "passed": true
+      },
+      {
+        "test": "test_road_cache.TileCacheTests.test_fully_cached_area_needs_no_network",
+        "category": "unit",
+        "passed": true
+      },
+      {
+        "test": "test_road_cache.TileCacheTests.test_grid_covers_exact_outer_extent_without_gaps",
+        "category": "unit",
+        "passed": true
+      },
+      {
+        "test": "test_road_cache.TileCacheTests.test_parallel_failure_preserves_successes_and_requires_complete_coverage",
+        "category": "unit",
+        "passed": true
+      },
+      {
+        "test": "test_road_cache.TileCacheTests.test_partial_error_responses_not_cached",
+        "category": "unit",
+        "passed": true
+      },
+      {
+        "test": "test_road_cache.TileCacheTests.test_persistent_offline_replay_without_any_network",
+        "category": "unit",
+        "passed": true
+      },
+      {
+        "test": "test_road_cache.TileCacheTests.test_production_layout_matches_tested_thirteen_sections",
+        "category": "unit",
+        "passed": true
+      },
+      {
+        "test": "test_road_cache.TileCacheTests.test_query_budget_is_30_and_timeout_change_preserves_valid_cache",
+        "category": "unit",
+        "passed": true
+      },
+      {
+        "test": "test_road_cache.TileCacheTests.test_refresh_bypasses_reads_but_updates_the_cache",
+        "category": "unit",
+        "passed": true
+      },
+      {
+        "test": "test_road_cache.TileCacheTests.test_walk_and_drive_cache_entries_are_separate",
+        "category": "unit",
+        "passed": true
+      },
+      {
+        "test": "test_service_inventory.InventoryTests.test_building_aliases_deduplicated_without_matching_distant_same_name",
+        "category": "unit",
+        "passed": true
+      },
+      {
+        "test": "test_service_inventory.InventoryTests.test_live_analysis_uses_inventory_with_no_osm_food_tags",
+        "category": "unit",
+        "passed": true
+      },
+      {
+        "test": "test_service_inventory.InventoryTests.test_preview_works_without_census_key_or_network",
+        "category": "unit",
+        "passed": true
+      },
+      {
+        "test": "test_service_inventory.InventoryTests.test_seven_documented_geocoded_records_and_restrictions",
+        "category": "unit",
+        "passed": true
+      },
+      {
+        "test": "test_service_inventory.InventoryTests.test_unrelated_areas_do_not_receive_ann_arbor_sites",
+        "category": "unit",
+        "passed": true
+      },
+      {
+        "test": "test_study.StudyTests.test_generated_research_report_and_download_routes",
+        "category": "unit",
+        "passed": true
+      },
+      {
+        "test": "test_study.StudyTests.test_pareto_keeps_tradeoffs_and_duplicates",
+        "category": "unit",
+        "passed": true
+      },
+      {
+        "test": "test_study.StudyTests.test_perturbations_preserve_population_and_unreachable_routes",
+        "category": "unit",
+        "passed": true
+      },
+      {
+        "test": "test_study.StudyTests.test_rejects_invalid_catalog",
+        "category": "unit",
+        "passed": true
+      },
+      {
+        "test": "test_study.StudyTests.test_source_screening_rebuilds_baseline_without_modifying_raw_snapshot",
+        "category": "unit",
+        "passed": true
+      },
+      {
+        "test": "test_study.StudyTests.test_vectorized_catalog_matches_independent_optimizer",
+        "category": "unit",
+        "passed": true
+      },
+      {
+        "test": "test_study.StudyTests.test_walking_correction_preserves_study_scope_and_original_archive",
+        "category": "unit",
+        "passed": true
+      }
+    ],
+    "subchecks": [
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_all_48_budget_mode_priority_threshold_combinations (budget=1, mode='drive', priority=0, threshold=5)",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_all_48_budget_mode_priority_threshold_combinations (budget=1, mode='drive', priority=0, threshold=60)",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_all_48_budget_mode_priority_threshold_combinations (budget=1, mode='drive', priority=0.5, threshold=5)",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_all_48_budget_mode_priority_threshold_combinations (budget=1, mode='drive', priority=0.5, threshold=60)",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_all_48_budget_mode_priority_threshold_combinations (budget=1, mode='drive', priority=1, threshold=5)",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_all_48_budget_mode_priority_threshold_combinations (budget=1, mode='drive', priority=1, threshold=60)",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_all_48_budget_mode_priority_threshold_combinations (budget=1, mode='walk', priority=0, threshold=5)",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_all_48_budget_mode_priority_threshold_combinations (budget=1, mode='walk', priority=0, threshold=60)",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_all_48_budget_mode_priority_threshold_combinations (budget=1, mode='walk', priority=0.5, threshold=5)",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_all_48_budget_mode_priority_threshold_combinations (budget=1, mode='walk', priority=0.5, threshold=60)",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_all_48_budget_mode_priority_threshold_combinations (budget=1, mode='walk', priority=1, threshold=5)",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_all_48_budget_mode_priority_threshold_combinations (budget=1, mode='walk', priority=1, threshold=60)",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_all_48_budget_mode_priority_threshold_combinations (budget=2, mode='drive', priority=0, threshold=5)",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_all_48_budget_mode_priority_threshold_combinations (budget=2, mode='drive', priority=0, threshold=60)",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_all_48_budget_mode_priority_threshold_combinations (budget=2, mode='drive', priority=0.5, threshold=5)",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_all_48_budget_mode_priority_threshold_combinations (budget=2, mode='drive', priority=0.5, threshold=60)",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_all_48_budget_mode_priority_threshold_combinations (budget=2, mode='drive', priority=1, threshold=5)",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_all_48_budget_mode_priority_threshold_combinations (budget=2, mode='drive', priority=1, threshold=60)",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_all_48_budget_mode_priority_threshold_combinations (budget=2, mode='walk', priority=0, threshold=5)",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_all_48_budget_mode_priority_threshold_combinations (budget=2, mode='walk', priority=0, threshold=60)",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_all_48_budget_mode_priority_threshold_combinations (budget=2, mode='walk', priority=0.5, threshold=5)",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_all_48_budget_mode_priority_threshold_combinations (budget=2, mode='walk', priority=0.5, threshold=60)",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_all_48_budget_mode_priority_threshold_combinations (budget=2, mode='walk', priority=1, threshold=5)",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_all_48_budget_mode_priority_threshold_combinations (budget=2, mode='walk', priority=1, threshold=60)",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_all_48_budget_mode_priority_threshold_combinations (budget=3, mode='drive', priority=0, threshold=5)",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_all_48_budget_mode_priority_threshold_combinations (budget=3, mode='drive', priority=0, threshold=60)",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_all_48_budget_mode_priority_threshold_combinations (budget=3, mode='drive', priority=0.5, threshold=5)",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_all_48_budget_mode_priority_threshold_combinations (budget=3, mode='drive', priority=0.5, threshold=60)",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_all_48_budget_mode_priority_threshold_combinations (budget=3, mode='drive', priority=1, threshold=5)",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_all_48_budget_mode_priority_threshold_combinations (budget=3, mode='drive', priority=1, threshold=60)",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_all_48_budget_mode_priority_threshold_combinations (budget=3, mode='walk', priority=0, threshold=5)",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_all_48_budget_mode_priority_threshold_combinations (budget=3, mode='walk', priority=0, threshold=60)",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_all_48_budget_mode_priority_threshold_combinations (budget=3, mode='walk', priority=0.5, threshold=5)",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_all_48_budget_mode_priority_threshold_combinations (budget=3, mode='walk', priority=0.5, threshold=60)",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_all_48_budget_mode_priority_threshold_combinations (budget=3, mode='walk', priority=1, threshold=5)",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_all_48_budget_mode_priority_threshold_combinations (budget=3, mode='walk', priority=1, threshold=60)",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_all_48_budget_mode_priority_threshold_combinations (budget=5, mode='drive', priority=0, threshold=5)",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_all_48_budget_mode_priority_threshold_combinations (budget=5, mode='drive', priority=0, threshold=60)",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_all_48_budget_mode_priority_threshold_combinations (budget=5, mode='drive', priority=0.5, threshold=5)",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_all_48_budget_mode_priority_threshold_combinations (budget=5, mode='drive', priority=0.5, threshold=60)",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_all_48_budget_mode_priority_threshold_combinations (budget=5, mode='drive', priority=1, threshold=5)",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_all_48_budget_mode_priority_threshold_combinations (budget=5, mode='drive', priority=1, threshold=60)",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_all_48_budget_mode_priority_threshold_combinations (budget=5, mode='walk', priority=0, threshold=5)",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_all_48_budget_mode_priority_threshold_combinations (budget=5, mode='walk', priority=0, threshold=60)",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_all_48_budget_mode_priority_threshold_combinations (budget=5, mode='walk', priority=0.5, threshold=5)",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_all_48_budget_mode_priority_threshold_combinations (budget=5, mode='walk', priority=0.5, threshold=60)",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_all_48_budget_mode_priority_threshold_combinations (budget=5, mode='walk', priority=1, threshold=5)",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_all_48_budget_mode_priority_threshold_combinations (budget=5, mode='walk', priority=1, threshold=60)",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_invalid_payloads_signatures_bounds_and_oversized_body (case={'sites': 0})",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_invalid_payloads_signatures_bounds_and_oversized_body (case={'sites': 4})",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_invalid_payloads_signatures_bounds_and_oversized_body (case={'threshold': 4})",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_invalid_payloads_signatures_bounds_and_oversized_body (case={'threshold': 61})",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_invalid_payloads_signatures_bounds_and_oversized_body (case={'equity': -1})",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_invalid_payloads_signatures_bounds_and_oversized_body (case={'equity': 2})",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_invalid_payloads_signatures_bounds_and_oversized_body (case={'equity': True})",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_invalid_payloads_signatures_bounds_and_oversized_body (case={'threshold': inf})",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.APIIntegrationAndSystemTests.test_invalid_payloads_signatures_bounds_and_oversized_body (case={'mode': 'fly'})",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.ConfigurationAndValidationTests.test_csv_restrictions_deduplication_and_invalid_cases (text='')",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.ConfigurationAndValidationTests.test_csv_restrictions_deduplication_and_invalid_cases (text='name,latitude,longitude,source_url,servi')",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.ConfigurationAndValidationTests.test_csv_restrictions_deduplication_and_invalid_cases (text='name\\nOnly a name\\n')",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.ConfigurationAndValidationTests.test_csv_restrictions_deduplication_and_invalid_cases (text='name,latitude,longitude,source_url,servi')",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.ConfigurationAndValidationTests.test_csv_restrictions_deduplication_and_invalid_cases (text='name,latitude,longitude,source_url,servi')",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.ConfigurationAndValidationTests.test_csv_restrictions_deduplication_and_invalid_cases (text='name,latitude,longitude,source_url,servi')",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.ConfigurationAndValidationTests.test_optimizer_rejects_nonfinite_population (population=nan)",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.ConfigurationAndValidationTests.test_optimizer_rejects_nonfinite_population (population=inf)",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.ConfigurationAndValidationTests.test_optimizer_rejects_nonfinite_population (population=-1)",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.ConfigurationAndValidationTests.test_optimizer_rejects_nonfinite_population (population=0)",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.InterfaceContractTests.test_every_page_navigation_theme_assets_ids_and_no_popups (route='/')",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.InterfaceContractTests.test_every_page_navigation_theme_assets_ids_and_no_popups (route='/blog')",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.InterfaceContractTests.test_every_page_navigation_theme_assets_ids_and_no_popups (route='/how-it-works')",
+        "passed": true
+      },
+      {
+        "test": "test_feature_audit.InterfaceContractTests.test_every_page_navigation_theme_assets_ids_and_no_popups (route='/our-approach')",
+        "passed": true
+      }
+    ],
+    "failure_details": []
+  },
+  "components": {
+    "tests": [
+      {
+        "test": "theme: system default, toggle, saved preference and cross-page persistence",
+        "passed": true
+      },
+      {
+        "test": "theme: blocked storage and system changes do not break the page",
+        "passed": true
+      },
+      {
+        "test": "theme: cross-tab changes apply and deleting preference restores system setting",
+        "passed": true
+      },
+      {
+        "test": "navigation: example link on blog.html",
+        "passed": true
+      },
+      {
+        "test": "navigation: example link on how-it-works.html",
+        "passed": true
+      },
+      {
+        "test": "navigation: example link on our-approach.html",
+        "passed": true
+      },
+      {
+        "test": "example setup, synthetic notice, schematic map and reset",
+        "passed": true
+      },
+      {
+        "test": "search escapes venue names and prevents selecting unsupported areas",
+        "passed": true
+      },
+      {
+        "test": "search failures show an error and re-enable submit",
+        "passed": true
+      },
+      {
+        "test": "US missing-key state blocks live analysis; international state does not",
+        "passed": true
+      },
+      {
+        "test": "analysis submission renders results, model switch and comparison",
+        "passed": true
+      },
+      {
+        "test": "analysis failure returns to setup with an actionable message",
+        "passed": true
+      },
+      {
+        "test": "inventory component validates missing and oversized files before upload",
+        "passed": true
+      },
+      {
+        "test": "international results show grid year, unavailable vehicle comparison and provenance",
+        "passed": true
+      },
+      {
+        "test": "API component handles non-JSON server errors clearly",
+        "passed": true
+      },
+      {
+        "test": "late result response cannot reopen a plan after the user resets",
+        "passed": true
+      },
+      {
+        "test": "late analysis submission cannot reopen progress after reset",
+        "passed": true
+      },
+      {
+        "test": "inventory upload applies returned area, cancels old preparation, and refreshes preview",
+        "passed": true
+      },
+      {
+        "test": "inventory server rejection stays visible and re-enables upload",
+        "passed": true
+      },
+      {
+        "test": "changing walking mode restarts preparation with the prior job identifier",
+        "passed": true
+      },
+      {
+        "test": "threshold and selected form preferences are submitted correctly",
+        "passed": true
+      },
+      {
+        "test": "export buttons target CSV and full JSON downloads",
+        "passed": true
+      },
+      {
+        "test": "example deep link opens setup without requiring live data",
+        "passed": true
+      },
+      {
+        "test": "Leaflet CDN failure leaves the schematic map usable",
+        "passed": true
+      },
+      {
+        "test": "vector basemap replaces raster only after loading and follows theme changes",
+        "passed": true
+      },
+      {
+        "test": "vector library failure preserves standard raster basemap",
+        "passed": true
+      },
+      {
+        "test": "repeated vector errors restore raster without removing data overlays",
+        "passed": true
+      }
+    ],
+    "passed": true,
+    "stdout": null,
+    "stderr": null
+  },
+  "live_system": [
+    {
+      "report": "website-smoke.json",
+      "run_started_at": "2026-12-04T06:17:48.206416+00:00",
+      "mode": "drive",
+      "label": "example",
+      "query": null,
+      "passed": true,
+      "job_id": "7e9a999d1c964ee2954a64d7c156a24a",
+      "demand_points": 60,
+      "existing_sites": 2,
+      "population_model": "example",
+      "road_download": null,
+      "exports_ok": true,
+      "seconds": 0.071
+    },
+    {
+      "report": "website-smoke.json",
+      "run_started_at": "2026-12-04T06:17:48.206416+00:00",
+      "mode": "drive",
+      "label": "international",
+      "query": "Oxford, United Kingdom",
+      "passed": true,
+      "job_id": "741b901e584f4af99bce2b4cb45e0e7c",
+      "demand_points": 84,
+      "existing_sites": 1,
+      "population_model": "worldpop-grid",
+      "road_download": {
+        "complete": true,
+        "from_prepared_dataset": true,
+        "network_requests": 0,
+        "provider": "https://ovp.dresel.systems/api/interpreter",
+        "seconds": 0.006,
+        "tiles_cached": 13,
+        "tiles_downloaded": 0,
+        "tiles_total": 13,
+        "workers": 4
+      },
+      "exports_ok": true,
+      "seconds": 1.186
+    },
+    {
+      "report": "website-smoke.json",
+      "run_started_at": "2026-12-04T06:17:48.206416+00:00",
+      "mode": "drive",
+      "label": "us",
+      "query": "Ann Arbor, Michigan",
+      "passed": true,
+      "job_id": "a42931c8c67e4496bab89cc186d2c914",
+      "demand_points": 33,
+      "existing_sites": 5,
+      "population_model": "census-tracts",
+      "road_download": {
+        "complete": true,
+        "from_prepared_dataset": true,
+        "network_requests": 0,
+        "provider": "https://ovp.dresel.systems/api-na/interpreter",
+        "seconds": 0.013,
+        "tiles_cached": 13,
+        "tiles_downloaded": 0,
+        "tiles_total": 13,
+        "workers": 4
+      },
+      "exports_ok": true,
+      "seconds": 1.115
+    },
+    {
+      "report": "website-smoke-walk.json",
+      "run_started_at": "2026-12-04T06:17:50.681745+00:00",
+      "mode": "walk",
+      "label": "example",
+      "query": null,
+      "passed": true,
+      "job_id": "858f35ad569a41debe44221e212b8066",
+      "demand_points": 60,
+      "existing_sites": 2,
+      "population_model": "example",
+      "road_download": null,
+      "exports_ok": true,
+      "seconds": 0.076
+    },
+    {
+      "report": "website-smoke-walk.json",
+      "run_started_at": "2026-12-04T06:17:50.681745+00:00",
+      "mode": "walk",
+      "label": "international",
+      "query": "Oxford, United Kingdom",
+      "passed": true,
+      "job_id": "4acb9186398d494ebcb14f89c7f7ba31",
+      "demand_points": 84,
+      "existing_sites": 1,
+      "population_model": "worldpop-grid",
+      "road_download": {
+        "complete": true,
+        "from_prepared_dataset": true,
+        "network_requests": 0,
+        "provider": "https://ovp.dresel.systems/api/interpreter",
+        "seconds": 0.008,
+        "tiles_cached": 13,
+        "tiles_downloaded": 0,
+        "tiles_total": 13,
+        "workers": 4
+      },
+      "exports_ok": true,
+      "seconds": 1.177
+    },
+    {
+      "report": "website-smoke-walk.json",
+      "run_started_at": "2026-12-04T06:17:50.681745+00:00",
+      "mode": "walk",
+      "label": "us",
+      "query": "Ann Arbor, Michigan",
+      "passed": true,
+      "job_id": "857029e8605e4587a000fe7b3d700f30",
+      "demand_points": 33,
+      "existing_sites": 5,
+      "population_model": "census-tracts",
+      "road_download": {
+        "complete": true,
+        "from_prepared_dataset": true,
+        "network_requests": 0,
+        "provider": "https://ovp.dresel.systems/api-na/interpreter",
+        "seconds": 0.01,
+        "tiles_cached": 13,
+        "tiles_downloaded": 0,
+        "tiles_total": 13,
+        "workers": 4
+      },
+      "exports_ok": true,
+      "seconds": 1.139
+    }
+  ],
+  "browser_checks": [
+    "Dark/light toggle switched correctly.",
+    "Theme persisted across Blog, Our approach, and How it works navigation."
+  ],
+  "fixed_regressions": [
+    "Reject non-finite population weights before optimization.",
+    "Do not reopen stale results or progress after area reset.",
+    "Show a readable HTTP error for non-JSON server responses."
+  ],
+  "limits": [
+    "Live system runs cover synthetic example, Ann Arbor, and Oxford in walking and driving modes.",
+    "No claim that every country, browser, mobile device, or public-API outage has been validated.",
+    "Component APIs are mocked; live system checks use real public data.",
+    "No load test at production deployment scale; this is a loopback research prototype."
+  ],
+  "passed": true
+}

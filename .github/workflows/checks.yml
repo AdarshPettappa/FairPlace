@@ -1,0 +1,32 @@
+name: FairPlace checks
+on:
+  push:
+    paths: ['fairplace/**', '.github/workflows/checks.yml']
+  pull_request:
+    paths: ['fairplace/**', '.github/workflows/checks.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: fairplace
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: fairplace/requirements.txt
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python -m pip install -r requirements.txt
+      - run: npm install --prefix .test-deps --no-save --ignore-scripts linkedom@0.18.12
+      - run: python -m unittest discover -s tests -v
+      - run: node --test tests/components.test.cjs
+      - run: python tests/probe_production.py
+      - run: docker build --tag fairplace:ci .
+      - run: docker run --rm --entrypoint python fairplace:ci -c "from pathlib import Path; assert not Path('/app/.env').exists()"

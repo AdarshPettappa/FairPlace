@@ -1,0 +1,16 @@
+**/.env
+**/.env.*
+.git
+.deps
+.test-deps
+.study-deps
+.venv
+**/__pycache__
+data/cache
+data/diagnostics
+data/studies/dearborn/revisions
+data/studies/dearborn/*snapshot.json
+data/studies/dearborn/*road-elements.json.gz
+tests
+tmp
+*.log

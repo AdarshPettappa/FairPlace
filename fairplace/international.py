@@ -15,6 +15,7 @@ import urllib.request
 import uuid
 
 from cache_limits import expiry_for, entry_is_fresh, mark_used, trim_cache
+from runtime_config import data_directory
 
 ROOT = Path(__file__).parent
 LOCAL_DEPS = ROOT/'.deps'
@@ -86,7 +87,7 @@ def population_asset(country_code):
 def raster_file(asset, directory=None):
     from providers import DataError
     import truststore
-    directory = Path(directory or ROOT/'data'/'cache'/'population-rasters')
+    directory = Path(directory or data_directory()/'cache'/'population-rasters')
     directory.mkdir(parents=True,exist_ok=True)
     fingerprint = hashlib.sha256(asset['url'].encode()).hexdigest()
     path = directory/(fingerprint+'.tif')

@@ -8,9 +8,10 @@ import json
 from pathlib import Path
 import time
 from cache_limits import PREPARED_CACHE_BYTES, mark_used, trim_cache, write_entry, expiry_for, entry_is_fresh
+from runtime_config import data_directory
 
 ROOT = Path(__file__).parent
-DIRECTORY = ROOT/'data'/'cache'/'prepared'
+DIRECTORY = data_directory()/'cache'/'prepared'
 TTL = 86400
 MAX_BYTES = PREPARED_CACHE_BYTES
 

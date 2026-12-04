@@ -46,6 +46,12 @@ class InternationalTests(unittest.TestCase):
                 self.assertEqual(network.call_count,2)
                 self.assertEqual(path.read_bytes(),b'fixture-grid')
 
+    def test_oversized_population_download_never_leaves_partial_cached_data(self):
+        class Response(io.BytesIO):headers={}
+        with tempfile.TemporaryDirectory() as directory,patch('international.RASTER_LIMIT',3),patch('international.urllib.request.urlopen',return_value=Response(b'oversized')):
+            with self.assertRaises(DataError):raster_file({'url':'https://data.worldpop.org/fixture.tif'},directory)
+            self.assertEqual(list(Path(directory).iterdir()),[])
+
     def test_worldwide_search_and_region_routing(self):
         row={'place_id':1,'display_name':'Oxford, United Kingdom','lat':'51.75','lon':'-1.25',
              'boundingbox':['51.7','51.8','-1.3','-1.2'],'geojson':AREA['geometry'],

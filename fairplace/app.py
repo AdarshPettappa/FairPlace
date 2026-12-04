@@ -11,6 +11,8 @@ from pathlib import Path
 import threading
 import time
 import uuid
+import hashlib
+import hmac
 
 from flask import Flask, jsonify, request, send_from_directory, Response
 from itsdangerous import URLSafeSerializer, BadSignature
@@ -23,17 +25,25 @@ from road_cache import ROAD_WORKERS
 from cache_limits import ROAD_CACHE_BYTES, PREPARED_CACHE_BYTES, TTL_JITTER_SECONDS
 from local_config import load_local_key
 from international import is_us
+from runtime_config import settings as runtime_settings
+from job_store import JobStore, InstanceLease
 
-load_local_key()
+RUNTIME=runtime_settings()
+if not RUNTIME['PRODUCTION']:
+    load_local_key()
 
 ROOT = Path(__file__).parent
 app = Flask(__name__, static_folder='static')
 app.config['MAX_CONTENT_LENGTH'] = 150_000
-signer = URLSafeSerializer(os.environ.get('FAIRPLACE_SECRET',os.urandom(32).hex()), salt='area')
+app.config.update(RUNTIME)
+signer = URLSafeSerializer(RUNTIME['SIGNING_SECRET'] or os.urandom(32).hex(), salt='area')
 executor = ThreadPoolExecutor(max_workers=1)
-jobs = {}
+jobs = JobStore(RUNTIME['DATA_DIR']/'jobs.sqlite3') if RUNTIME['PRODUCTION'] else {}
 jobs_lock = threading.Lock()
 logger = logging.getLogger(__name__)
+search_slots = threading.BoundedSemaphore(2)
+runtime_started = not RUNTIME['PRODUCTION']
+instance_lease = None
 
 
 class PreparationCancelled(Exception):
@@ -44,6 +54,9 @@ class PreparationCancelled(Exception):
 def headers(response):
     response.headers['X-Content-Type-Options'] = 'nosniff'
     response.headers['Referrer-Policy'] = 'strict-origin-when-cross-origin'
+    response.headers['X-Frame-Options'] = 'SAMEORIGIN'
+    if app.config['PRODUCTION'] and request.is_secure:
+        response.headers['Strict-Transport-Security'] = 'max-age=31536000'
     if request.path.startswith('/api/'):
         response.headers['Cache-Control'] = 'no-store'
     return response
@@ -51,13 +64,30 @@ def headers(response):
 
 @app.before_request
 def local_only():
-    # This development application has no authentication and is deliberately loopback-only.
-    if request.host.split(':')[0] not in ('127.0.0.1','localhost'):
-        return jsonify(error='Use the local FairPlace address.'),403
+    if request.host.split(':')[0].lower() not in app.config['ALLOWED_HOSTS']:
+        return jsonify(error='This hostname is not configured for FairPlace.'),403
+    local_health = request.path=='/api/health' and request.remote_addr in ('127.0.0.1','::1')
+    if app.config['REQUIRE_HTTPS'] and not request.is_secure and not local_health:
+        return jsonify(error='Use the HTTPS address for FairPlace.'),400
+    if app.config['PRODUCTION'] and not runtime_started:
+        return jsonify(error='The analysis worker is starting. Please retry.'),503
     if request.method == 'POST':
         origin = request.headers.get('Origin')
         if origin and origin != request.host_url.rstrip('/'):
             return jsonify(error='Cross-origin submissions are not supported.'),403
+        if request.headers.get('Sec-Fetch-Site')=='cross-site':
+            return jsonify(error='Cross-site submissions are not supported.'),403
+    if app.config['RATE_LIMITS_ENABLED'] and request.path.startswith('/api/') and request.path!='/api/health':
+        client=hmac.new(signer.secret_keys[-1],(request.remote_addr or 'unknown').encode(),hashlib.sha256).hexdigest()
+        policies=[('api:'+client,240)]
+        if request.path=='/api/areas/search':policies.extend([('search:'+client,6),('search:global',60)])
+        if request.method=='POST':policies.append(('submit:'+client,12))
+        for key,limit in policies:
+            retry=jobs.rate_limit(key,limit)
+            if retry:
+                response=jsonify(error='Too many requests. Please wait before trying again.')
+                response.status_code=429;response.headers['Retry-After']=str(retry)
+                return response
 
 
 @app.get('/')
@@ -68,6 +98,12 @@ def index():
 @app.get('/blog')
 def blog():
     return send_from_directory(app.static_folder,'blog.html')
+
+
+@app.get('/research/dearborn/')
+@app.get('/research/dearborn/<path:filename>')
+def dearborn_research(filename='report.html'):
+    return send_from_directory(ROOT/'data'/'studies'/'dearborn'/'results', filename)
 
 
 @app.get('/how-it-works')
@@ -84,7 +120,8 @@ def health():
                    road_sections=13,road_cache_max_bytes=ROAD_CACHE_BYTES,
                    prepared_cache_max_bytes=PREPARED_CACHE_BYTES,cache_ttl_jitter_seconds=TTL_JITTER_SECONDS,
                    international_analysis='experimental',international_population_year=2020,
-                   service_inventory='ann-arbor-directory-v1',prepared_data_cache=True,road_cache_days=1)
+                   service_inventory='ann-arbor-directory-v1',prepared_data_cache=True,road_cache_days=1,
+                   persistent_jobs=app.config['PRODUCTION'],request_limits=app.config['RATE_LIMITS_ENABLED'])
 
 
 @app.post('/api/services/preview')
@@ -130,11 +167,17 @@ def areas():
     query = request.args.get('q','').strip()
     if not 3 <= len(query) <= 120:
         return jsonify(error='Enter an area name between 3 and 120 characters.'),400
+    if not search_slots.acquire(blocking=False):
+        response=jsonify(error='Area search is busy. Please try again shortly.')
+        response.status_code=429;response.headers['Retry-After']='5'
+        return response
     try:
         found = search(query)
         return jsonify(areas=[{**area,'token':signer.dumps(area)} for area in found])
     except DataError as exc:
         return jsonify(error=str(exc)),502
+    finally:
+        search_slots.release()
 
 
 def validate(payload):
@@ -249,14 +292,21 @@ def submit_job(kind):
                 return jsonify(id=existing['id'],status=existing['status'],reused=True),202
         if sum(j['status'] in ('queued','running') for j in jobs.values())>=3:
             return jsonify(error='The local analysis queue is full. Please wait for the current analysis.'),429
-        # Bounded session memory. Results persist for this process; exports are downloadable.
+        if app.config['RATE_LIMITS_ENABLED']:
+            retry=jobs.rate_limit('new-jobs:global',30)
+            if retry:
+                response=jsonify(error='The analysis service is busy. Please retry shortly.')
+                response.status_code=429;response.headers['Retry-After']=str(retry)
+                return response
+        # Production results persist on the configured disk; local tests use memory.
         if len(jobs)>=100:
             for key in list(jobs):
-                if jobs[key]['status'] in ('complete','failed'):
+                if jobs[key]['status'] in ('complete','failed','cancelled'):
                     del jobs[key]
                     break
         job_id = uuid.uuid4().hex
-        jobs[job_id] = {'id':job_id,'kind':kind,'fingerprint':fingerprint,'status':'queued','stage':'queued','message':'Waiting for the analysis worker.'}
+        jobs[job_id] = {'id':job_id,'kind':kind,'fingerprint':fingerprint,'status':'queued','stage':'queued','message':'Waiting for the analysis worker.',
+                        'inputs':{'settings':settings,'area':area}}
     executor.submit(run_job,job_id,settings,area)
     return jsonify(id=job_id,status='queued'),202
 
@@ -266,8 +316,8 @@ def get_analysis(job_id):
     with jobs_lock:
         job = jobs.get(job_id)
         if not job:
-            return jsonify(error='Analysis not found. It may belong to an earlier server session.'),404
-        return jsonify({k:v for k,v in job.items() if k not in ('result','fingerprint','cancel_requested')})
+            return jsonify(error='Analysis not found. It may have expired; please submit it again.'),404
+        return jsonify({k:v for k,v in job.items() if k not in ('result','fingerprint','cancel_requested','inputs')})
 
 
 @app.get('/api/analyses/<job_id>/results')
@@ -300,7 +350,28 @@ def get_results(job_id):
     return response
 
 
+def start_runtime():
+    """Acquire one process lease and resume persisted jobs before accepting HTTP."""
+    global instance_lease,runtime_started
+    if runtime_started:return
+    instance_lease=InstanceLease(RUNTIME['DATA_DIR']/'worker.lock').acquire()
+    with jobs_lock:
+        for job in list(jobs.values()):
+            if job['status'] not in ('queued','running'):continue
+            if job.get('cancel_requested'):
+                job.update(status='cancelled',message='Preparation cancelled before restart.')
+                continue
+            if not job.get('inputs'):
+                job.update(status='failed',message='This older task cannot resume. Please submit it again.')
+                continue
+            job.update(status='queued',stage='queued',message='Resuming after server restart; cached downloads will be reused.')
+            executor.submit(run_job,job['id'],job['inputs']['settings'],job['inputs']['area'])
+    runtime_started=True
+
+
 if __name__=='__main__':
+    if RUNTIME['PRODUCTION']:
+        raise SystemExit('Use python serve.py for production; app.py is the local development server.')
     logging.basicConfig(level=logging.INFO)
     port = int(os.environ.get('PORT','5050'))
     print(f'\nFairPlace is ready at http://127.0.0.1:{port}\n',flush=True)

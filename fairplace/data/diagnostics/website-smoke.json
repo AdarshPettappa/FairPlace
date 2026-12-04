@@ -1,0 +1,88 @@
+{
+  "started_at": "2026-12-04T06:17:48.206416+00:00",
+  "mode": "drive",
+  "checks": [
+    {
+      "label": "example",
+      "query": null,
+      "passed": true,
+      "job_id": "7e9a999d1c964ee2954a64d7c156a24a",
+      "demand_points": 60,
+      "existing_sites": 2,
+      "population_model": "example",
+      "road_download": null,
+      "warnings": [
+        "All example populations, sites, boundary, and travel estimates are synthetic. These are not real Ann Arbor site recommendations.",
+        "Example times use straight-line distance \u00d7 1.35, assumed speed, and a 2-minute access allowance."
+      ],
+      "exports_ok": true,
+      "seconds": 0.071
+    },
+    {
+      "label": "international",
+      "query": "Oxford, United Kingdom",
+      "passed": true,
+      "job_id": "741b901e584f4af99bce2b4cb45e0e7c",
+      "demand_points": 84,
+      "existing_sites": 1,
+      "population_model": "worldpop-grid",
+      "road_download": {
+        "complete": true,
+        "from_prepared_dataset": true,
+        "network_requests": 0,
+        "provider": "https://ovp.dresel.systems/api/interpreter",
+        "seconds": 0.006,
+        "tiles_cached": 13,
+        "tiles_downloaded": 0,
+        "tiles_total": 13,
+        "workers": 4
+      },
+      "warnings": [
+        "OSM food-assistance listings may be incomplete or stale. All candidate sites need availability verification.",
+        "Road sections and prepared area snapshots use a dated local cache, with expiry randomized between 23 and 24 hours for each new entry.",
+        "WorldPop 2020 modelled population counts (~1 km) are clipped by cell-center inclusion and aggregated to at most 180 demand points. Boundary totals are approximate; 2020 estimates are not current population counts.",
+        "Times are static road-network estimates with assumed speeds, no traffic, transit, operating hours, or capacity constraints.",
+        "International analysis is experimental; road completeness and food-assistance inventories require local validation.",
+        "Comparable household vehicle-access data is unavailable; vehicle-access comparisons are not reported.",
+        "257 mapped candidates were reduced to 16 geographically spread sites. Optimality applies only to this subset.",
+        "Unreachable routes and routes of 240+ minutes receive a 240-minute optimization penalty. See penalized population in the comparison table."
+      ],
+      "exports_ok": true,
+      "seconds": 1.186
+    },
+    {
+      "label": "us",
+      "query": "Ann Arbor, Michigan",
+      "passed": true,
+      "job_id": "a42931c8c67e4496bab89cc186d2c914",
+      "demand_points": 33,
+      "existing_sites": 5,
+      "population_model": "census-tracts",
+      "road_download": {
+        "complete": true,
+        "from_prepared_dataset": true,
+        "network_requests": 0,
+        "provider": "https://ovp.dresel.systems/api-na/interpreter",
+        "seconds": 0.013,
+        "tiles_cached": 13,
+        "tiles_downloaded": 0,
+        "tiles_total": 13,
+        "workers": 4
+      },
+      "warnings": [
+        "OSM food-assistance listings may be incomplete or stale. All candidate sites need availability verification.",
+        "Road sections and prepared area snapshots use a dated local cache, with expiry randomized between 23 and 24 hours for each new entry.",
+        "Full tract populations are assigned to tract representative points inside the boundary; this is not an exact municipal population estimate.",
+        "Times are static road-network estimates with assumed speeds, no traffic, transit, operating hours, or capacity constraints.",
+        "The selected Ann Arbor inventory supplements OSM using a public directory reviewed on 2026-12-02. It is not exhaustive or field verified.",
+        "This study models grocery pickup. Prepared meals and university-restricted programs are shown for context and excluded from the general-population baseline.",
+        "Directory coordinates are geocoded address estimates, not surveyed entrances. Pantry schedules, periodic distributions, visit limits, and capacity are not modeled.",
+        "Some directory programs do not specify eligibility; public access is assumed for this pilot and must be confirmed.",
+        "92 mapped candidates were reduced to 16 geographically spread sites. Optimality applies only to this subset."
+      ],
+      "exports_ok": true,
+      "seconds": 1.115
+    }
+  ],
+  "completed_at": "2026-12-04T06:17:50.580853+00:00"
+}

@@ -15,8 +15,9 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+from runtime_config import data_directory
 
-CACHE = Path(__file__).parent / 'data' / 'cache'
+CACHE = data_directory() / 'cache'
 NOMINATIM = os.environ.get('NOMINATIM_URL', 'https://nominatim.openstreetmap.org/search')
 OVERPASS = os.environ.get('OVERPASS_URL', 'https://ovp.dresel.systems/api-na/interpreter')
 TIGER = 'https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_ACS2024/MapServer/8/query'
@@ -32,6 +33,8 @@ def fetch(url, params=None, post=False, ttl=86400):
     encoded = urllib.parse.urlencode(params or {})
     key = hashlib.sha256((url + encoded).encode()).hexdigest()
     CACHE.mkdir(parents=True, exist_ok=True)
+    from cache_limits import trim_cache, write_entry
+    trim_cache(CACHE,128_000_000)
     path = CACHE / (key + '.json')
     if path.exists() and time.time() - path.stat().st_mtime < ttl:
         return json.loads(path.read_text(encoding='utf-8'))
@@ -59,9 +62,7 @@ def fetch(url, params=None, post=False, ttl=86400):
                         'Please retry later, or use the offline example.') from exc
     if isinstance(value, dict) and ('error' in value or 'remark' in value):
         raise DataError('The public data service could not complete the request. Try a smaller area or retry later.')
-    temp = path.with_suffix('.tmp')
-    temp.write_text(json.dumps(value), encoding='utf-8')
-    temp.replace(path)
+    write_entry(path,json.dumps(value),128_000_000)
     return value
 
 
@@ -243,6 +244,10 @@ def build_graph(elements, mode):
         tags = way.get('tags',{})
         if way['type'] != 'way' or 'highway' not in tags or 'nodes' not in way:
             continue
+        # Golf gameplay paths can be disconnected from public streets. Do not
+        # treat their presence as pedestrian access without an explicit tag.
+        if mode=='walk' and tags.get('golf')=='cartpath' and tags.get('foot') not in ('yes','designated','permissive'):
+            continue
         permission = tags.get('foot' if mode=='walk' else 'motor_vehicle', tags.get('vehicle' if mode=='drive' else 'access',tags.get('access','yes')))
         if permission in ('no','private'):
             continue
@@ -285,7 +290,7 @@ def shortest_paths(graph, start):
     return distances
 
 
-def live_dataset(area, mode, progress):
+def live_dataset(area, mode, progress, *, candidate_filter=None, include_existing_matrix=False):
     if not area.get('supported'):
         raise DataError('This area is too large. Choose a city or a county under 2,500 km² (bounding box).')
     from international import is_us
@@ -328,6 +333,10 @@ def live_dataset(area, mode, progress):
         (existing if food else candidates).append(item)
     from service_inventory import merge_inventory
     existing,context_services,candidates = merge_inventory(area,existing,candidates)
+    # Research callers can screen documented closures before the bounded subset.
+    # The website's default candidate policy is unchanged.
+    if candidate_filter is not None:
+        candidates = [site for site in candidates if candidate_filter(site)]
     if not candidates:
         raise DataError('No potential community sites were mapped in this area. Try a larger nearby area.')
     if not existing:
@@ -373,6 +382,7 @@ def live_dataset(area, mode, progress):
         return node,offset / 4.8 * 60
     demand_snaps = [snap(d) for d in demand]
     matrix = [[] for _ in demand]
+    existing_matrix = [[] for _ in demand]
     baseline = [240.0 for _ in demand]
     # Reverse graph: distances from site equal distances TO site in the original directed graph.
     for idx,site in enumerate(candidates+existing):
@@ -385,7 +395,9 @@ def live_dataset(area, mode, progress):
             else:
                 county = site.get('eligible_county_prefix')
                 if county and not str(demand[i]['id']).startswith(county):
+                    existing_matrix[i].append(240.0)
                     continue
+                existing_matrix[i].append(value)
                 baseline[i] = min(baseline[i],value)
     if any(t>=240 for row in matrix for t in row) or any(t>=240 for t in baseline):
         warnings.append('Unreachable routes and routes of 240+ minutes receive a 240-minute optimization penalty. See penalized population in the comparison table.')
@@ -394,7 +406,8 @@ def live_dataset(area, mode, progress):
                           if international else [
                             {'name':'2024 ACS 5-year estimates: population and household vehicle access','url':'https://www.census.gov/programs-surveys/acs'},
                             {'name':'2024 TIGERweb census-tract representative points','url':TIGER.rsplit('/',1)[0]}])
-    return {'area':area,'demand':demand,'candidates':candidates,'existing':existing,
+    return {**({'existing_matrix':existing_matrix} if include_existing_matrix else {}),
+            'area':area,'demand':demand,'candidates':candidates,'existing':existing,
             'context_services':context_services,'baseline_service_type':'grocery_pickup',
             'road_download':road_data.get('download'),
             'matrix':matrix,'baseline':baseline, 'source_mode':'live',

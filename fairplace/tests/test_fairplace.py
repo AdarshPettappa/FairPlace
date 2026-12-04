@@ -94,6 +94,39 @@ class GeographyTests(unittest.TestCase):
         self.assertIn(1,shortest_paths(walk,2))
         self.assertGreater(shortest_paths(walk,1)[2],shortest_paths(drive,1)[2])
 
+    def test_golf_cart_paths_require_explicit_pedestrian_access(self):
+        nodes=[{'type':'node','id':1,'lat':42,'lon':-83},
+               {'type':'node','id':2,'lat':42,'lon':-82.999},
+               {'type':'node','id':3,'lat':42,'lon':-82.998}]
+        street={'type':'way','id':10,'nodes':[2,3],'tags':{'highway':'residential'}}
+        cart={'type':'way','id':11,'nodes':[1,2],'tags':{'highway':'path','golf':'cartpath'}}
+        graph,_=build_graph(nodes+[street,cart],'walk')
+        self.assertNotIn(1,graph)
+        for permission in ('yes','designated','permissive'):
+            allowed={**cart,'tags':{**cart['tags'],'foot':permission}}
+            graph,_=build_graph(nodes+[street,allowed],'walk')
+            self.assertIn(3,shortest_paths(graph,1))
+        denied={**cart,'tags':{**cart['tags'],'foot':'no'}}
+        graph,_=build_graph(nodes+[street,denied],'walk')
+        self.assertNotIn(1,graph)
+
+    def test_demand_does_not_snap_to_isolated_golf_cart_path(self):
+        area={'supported':True,'bbox':[41.99,-83.01,42.01,-82.98],
+              'geometry':{'type':'Polygon','coordinates':[[[-83.01,41.99],[-82.98,41.99],[-82.98,42.01],[-83.01,42.01],[-83.01,41.99]]]}}
+        demand=[{'id':'d','lat':42,'lon':-83,'population':100,'no_vehicle_share':.2}]
+        elements=[{'type':'node','id':1,'lat':42,'lon':-83},
+                  {'type':'node','id':2,'lat':42.0001,'lon':-83},
+                  {'type':'node','id':3,'lat':42,'lon':-82.9999},
+                  {'type':'node','id':4,'lat':42,'lon':-82.999,'tags':{'amenity':'library','name':'Library'}},
+                  {'type':'node','id':5,'lat':42,'lon':-82.998,'tags':{'social_facility':'food_bank','name':'Food bank'}},
+                  {'type':'way','id':10,'nodes':[1,2],'tags':{'highway':'path','golf':'cartpath'}},
+                  {'type':'way','id':11,'nodes':[3,4,5],'tags':{'highway':'residential'}}]
+        with patch('providers.census_demand',return_value=demand),patch('providers.osm_data',return_value={'elements':elements}):
+            result=live_dataset(area,'walk',lambda *_:None,include_existing_matrix=True)
+        self.assertLess(result['matrix'][0][0],240)
+        self.assertLess(result['baseline'][0],240)
+        self.assertEqual(result['existing_matrix'][0][0],result['baseline'][0])
+
     def test_live_adapter_routes_actual_fixture_and_never_synthesizes(self):
         area={'supported':True,'bbox':[41.99,-83.01,42.01,-82.98],
               'geometry':{'type':'Polygon','coordinates':[[[-83.01,41.99],[-82.98,41.99],[-82.98,42.01],[-83.01,42.01],[-83.01,41.99]]]}}

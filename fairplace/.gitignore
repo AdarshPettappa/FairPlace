@@ -5,3 +5,8 @@ data/cache/
 *.log
 .env.*
 .deps/
+.test-deps/
+.study-deps/
+.paper-deps/
+data/jobs.sqlite3*
+data/worker.lock
